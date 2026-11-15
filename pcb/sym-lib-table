@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "sh1106") (type "KiCad") (uri "${KIPRJMOD}/sh1106.kicad_sym") (options "") (descr ""))
+)
