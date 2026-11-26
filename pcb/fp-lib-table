@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "display-uc") (type "KiCad") (uri "${KIPRJMOD}/display-uc.pretty") (options "") (descr ""))
+)
