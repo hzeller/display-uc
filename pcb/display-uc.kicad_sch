@@ -5045,6 +5045,12 @@
 		(uuid "2f110306-78cd-4428-8d83-62ccf3bc96f3")
 	)
 	(junction
+		(at 106.68 73.66)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "310ae475-fcc1-4bff-8373-6bbf22d500a3")
+	)
+	(junction
 		(at 120.65 107.95)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5067,6 +5073,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "43332f0c-a9a5-4788-866f-c3ff51198e40")
+	)
+	(junction
+		(at 109.22 81.28)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "51bdeb64-de05-40a8-9d83-575aac451cca")
 	)
 	(junction
 		(at 92.71 67.31)
@@ -5562,6 +5574,16 @@
 	)
 	(wire
 		(pts
+			(xy 106.68 73.66) (xy 106.68 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "31fe5e1d-c990-4f32-a860-191459a1ef9f")
+	)
+	(wire
+		(pts
 			(xy 115.57 71.12) (xy 106.68 71.12)
 		)
 		(stroke
@@ -5729,6 +5751,16 @@
 			(type default)
 		)
 		(uuid "4ceb87f7-f54a-4676-859e-124f0ecb7839")
+	)
+	(wire
+		(pts
+			(xy 105.41 73.66) (xy 106.68 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4d32b932-15f4-4553-8eef-4a47ec906522")
 	)
 	(wire
 		(pts
@@ -5942,7 +5974,7 @@
 	)
 	(wire
 		(pts
-			(xy 106.68 71.12) (xy 106.68 111.76)
+			(xy 106.68 71.12) (xy 106.68 73.66)
 		)
 		(stroke
 			(width 0)
@@ -5952,7 +5984,7 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 77.47) (xy 109.22 114.3)
+			(xy 109.22 77.47) (xy 109.22 81.28)
 		)
 		(stroke
 			(width 0)
@@ -5989,6 +6021,16 @@
 			(type default)
 		)
 		(uuid "6929a9e4-b80d-4ccc-911c-678833ec057a")
+	)
+	(wire
+		(pts
+			(xy 86.36 39.37) (xy 86.36 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6a622725-847e-4147-93ab-98ee92b14b9f")
 	)
 	(wire
 		(pts
@@ -6142,6 +6184,16 @@
 	)
 	(wire
 		(pts
+			(xy 105.41 81.28) (xy 109.22 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "81aeb80d-ee75-4a9c-bf45-1392d18dfd83")
+	)
+	(wire
+		(pts
 			(xy 175.26 121.92) (xy 175.26 123.19)
 		)
 		(stroke
@@ -6159,16 +6211,6 @@
 			(type default)
 		)
 		(uuid "85dbdba6-d567-438e-a06c-80c39dc65415")
-	)
-	(wire
-		(pts
-			(xy 86.36 39.37) (xy 86.36 44.45)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8677092b-5e0d-4544-be4c-726f499d0602")
 	)
 	(wire
 		(pts
@@ -6279,6 +6321,16 @@
 			(type default)
 		)
 		(uuid "9ed32d6a-416a-4ca8-9fed-1b8891eb2c22")
+	)
+	(wire
+		(pts
+			(xy 109.22 81.28) (xy 109.22 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9f928ade-61dc-41fc-ba0d-f5e35e9b12b6")
 	)
 	(wire
 		(pts
@@ -8060,6 +8112,85 @@
 			(project "display-uc"
 				(path "/c755a0ee-88f9-4c5c-8e10-ec39a2860050"
 					(reference "U2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 105.41 73.66 90)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "23cae836-8b29-40da-8b81-f7ffb372880d")
+		(property "Reference" "TP3"
+			(at 103.632 75.438 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "SCL"
+			(at 101.6 72.39 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 105.41 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 105.41 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 105.41 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "470a661c-a1fe-40f1-830d-0f89717fc384")
+		)
+		(instances
+			(project "display-uc"
+				(path "/c755a0ee-88f9-4c5c-8e10-ec39a2860050"
+					(reference "TP3")
 					(unit 1)
 				)
 			)
@@ -11138,7 +11269,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "c22d73bb-b020-4bd6-856a-41af6df2af20")
 		(property "Reference" "#PWR04"
 			(at 95.25 73.66 0)
@@ -11152,7 +11282,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 95.25 72.39 0)
+			(at 99.06 68.58 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11201,6 +11331,85 @@
 			(project "display-uc"
 				(path "/c755a0ee-88f9-4c5c-8e10-ec39a2860050"
 					(reference "#PWR04")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 105.41 81.28 90)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c2e9695d-8ff3-4a26-a941-a983f8d3e3fd")
+		(property "Reference" "TP4"
+			(at 103.632 83.058 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "SDA"
+			(at 101.6 80.01 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 105.41 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 105.41 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 105.41 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f89ac97b-dbf6-4b93-9fc8-575c0c86d854")
+		)
+		(instances
+			(project "display-uc"
+				(path "/c755a0ee-88f9-4c5c-8e10-ec39a2860050"
+					(reference "TP4")
 					(unit 1)
 				)
 			)
@@ -11827,22 +12036,22 @@
 			)
 		)
 		(pin "5"
-			(uuid "c00b0040-cf2a-4453-a314-2a1f5e6ae282")
+			(uuid "c00b0040-cf2a-4453-a314-2a1f5e6ae283")
 		)
 		(pin "4"
-			(uuid "e05f0b14-2cf6-4ed6-9bfd-ae497368b9fd")
+			(uuid "e05f0b14-2cf6-4ed6-9bfd-ae497368b9fe")
 		)
 		(pin "1"
-			(uuid "760b1b71-8794-4308-bdae-3d8dba970742")
+			(uuid "760b1b71-8794-4308-bdae-3d8dba970743")
 		)
 		(pin "3"
-			(uuid "0c4a4413-adad-4df4-8f4c-2f5b9096191d")
+			(uuid "0c4a4413-adad-4df4-8f4c-2f5b9096191e")
 		)
 		(pin "2"
-			(uuid "9aa9d214-00b5-46e7-a555-3aa6852ddbc3")
+			(uuid "9aa9d214-00b5-46e7-a555-3aa6852ddbc4")
 		)
 		(pin "6"
-			(uuid "b8b39e54-44e9-457e-bb0f-481d8a6cee98")
+			(uuid "b8b39e54-44e9-457e-bb0f-481d8a6cee99")
 		)
 		(instances
 			(project "display-uc"
