@@ -8,7 +8,10 @@ all : $(FABZIP)
 	python ./kicad-scripts/kicad-fab.py $*
 	zip -r $@ $*
 
-%-fab.kicad_pcb : %.kicad_pcb
+%-rounded.kicad_pcb: %.kicad_pcb
+	echo "First, run rounded plugin; TODO: run as script in make" && exit 1
+
+%-fab.kicad_pcb : %-rounded.kicad_pcb
 	sed "s/%%gitversion%%/`git log --date=short --pretty=format:'%h@%cd' -n 1 $<`/" < $^ > $@
 
 clean:
