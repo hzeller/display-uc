@@ -8514,7 +8514,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "display-uc:UPDI2"
+	(footprint "display-uc:UPDI"
 		(layer "F.Cu")
 		(uuid "b3c8fa96-d05c-4dc9-a170-a251ec3f564c")
 		(at 140.025 62.975)

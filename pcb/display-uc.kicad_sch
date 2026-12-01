@@ -9366,7 +9366,7 @@
 				)
 			)
 		)
-		(property "Footprint" "display-uc:UPDI2"
+		(property "Footprint" "display-uc:UPDI"
 			(at 123.19 85.09 0)
 			(hide yes)
 			(show_name no)
