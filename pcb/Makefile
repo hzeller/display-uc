@@ -9,10 +9,10 @@ all : $(FABZIP)
 	zip -r $@ $*
 
 %-rounded.kicad_pcb: %.kicad_pcb
-	echo "First, run rounded plugin; TODO: run as script in make" && exit 1
+	echo "First, run rounded plugin and DRC; TODO: run as script in make" && exit 1
 
 %-fab.kicad_pcb : %-rounded.kicad_pcb
-	sed "s/%%gitversion%%/`git log --date=short --pretty=format:'%h@%cd' -n 1 $<`/" < $^ > $@
+	sed "s/%%gitversion%%/`git log --date=short --pretty=format:'%h@%cd' -n 1 $*.kicad_pcb`/" < $^ > $@
 
 clean:
 	rm -rf $(FABZIP) $(FABZIP:.zip=) *-rounded.kicad_* *-rounded-backups
