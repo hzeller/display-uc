@@ -15,4 +15,4 @@ all : $(FABZIP)
 	sed "s/%%gitversion%%/`git log --date=short --pretty=format:'%h@%cd' -n 1 $<`/" < $^ > $@
 
 clean:
-	rm -rf $(FABZIP) $(FABZIP:.zip=)
+	rm -rf $(FABZIP) $(FABZIP:.zip=) *-rounded.kicad_* *-rounded-backups

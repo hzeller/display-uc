@@ -1,0 +1,5 @@
+*~
+.direnv/
+.envrc
+*-rounded.kicad_*
+*-backups/
