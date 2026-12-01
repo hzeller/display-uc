@@ -3389,7 +3389,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Regulator_Linear:SPX3819M5-L-3-3"
+		(symbol "Regulator_Linear:XC6206PxxxMR"
 			(pin_names
 				(offset 0.254)
 			)
@@ -3399,7 +3399,7 @@
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "U"
-				(at -3.81 5.715 0)
+				(at -3.81 3.175 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -3408,8 +3408,8 @@
 					)
 				)
 			)
-			(property "Value" "SPX3819M5-L-3-3"
-				(at 0 5.715 0)
+			(property "Value" "XC6206PxxxMR"
+				(at 0 3.175 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -3419,18 +3419,19 @@
 					(justify left)
 				)
 			)
-			(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
-				(at 0 8.255 0)
+			(property "Footprint" "Package_TO_SOT_SMD:SOT-23-3"
+				(at 0 5.715 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
+						(italic yes)
 					)
 				)
 			)
-			(property "Datasheet" "https://www.exar.com/content/document.ashx?id=22106&languageid=1033&type=Datasheet&partnumber=SPX3819&filename=SPX3819.pdf&part=SPX3819"
+			(property "Datasheet" "https://www.torexsemi.com/file/xc6206/XC6206.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3441,7 +3442,7 @@
 					)
 				)
 			)
-			(property "Description" "500mA Low drop-out regulator, Fixed Output 3.3V, SOT-23-5"
+			(property "Description" "Positive 60-250mA Low Dropout Regulator, Fixed Output, SOT-23"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3452,7 +3453,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "REGULATOR LDO 3.3V"
+			(property "ki_keywords" "Torex LDO Voltage Regulator Fixed Positive"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3463,7 +3464,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "SOT?23*"
+			(property "ki_fp_filters" "SOT?23?3*"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3474,9 +3475,9 @@
 					)
 				)
 			)
-			(symbol "SPX3819M5-L-3-3_0_1"
+			(symbol "XC6206PxxxMR_0_1"
 				(rectangle
-					(start -5.08 4.445)
+					(start -5.08 1.905)
 					(end 5.08 -5.08)
 					(stroke
 						(width 0.254)
@@ -3487,11 +3488,11 @@
 					)
 				)
 			)
-			(symbol "SPX3819M5-L-3-3_1_1"
+			(symbol "XC6206PxxxMR_1_1"
 				(pin power_in line
-					(at -7.62 2.54 0)
+					(at 0 -7.62 90)
 					(length 2.54)
-					(name "IN"
+					(name "GND"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -3506,10 +3507,10 @@
 						)
 					)
 				)
-				(pin power_in line
-					(at 0 -7.62 90)
+				(pin power_out line
+					(at 7.62 0 180)
 					(length 2.54)
-					(name "GND"
+					(name "VO"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -3524,10 +3525,10 @@
 						)
 					)
 				)
-				(pin input line
+				(pin power_in line
 					(at -7.62 0 0)
 					(length 2.54)
-					(name "EN"
+					(name "VI"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -3535,42 +3536,6 @@
 						)
 					)
 					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at 7.62 0 180)
-					(length 2.54)
-					(name "BP"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_out line
-					(at 7.62 2.54 180)
-					(length 2.54)
-					(name "OUT"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -5365,6 +5330,17 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "or any 3.3V LDO with\nthis SOT23-3 pinout\n(e.g. ET5H133S)"
+		(exclude_from_sim no)
+		(at 220.98 62.23 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "6fb03bc3-9309-44bb-b640-24fea2a46b62")
+	)
 	(text "Brightness"
 		(exclude_from_sim no)
 		(at 158.242 109.474 0)
@@ -5396,17 +5372,6 @@
 		)
 		(uuid "a01f3283-d808-4070-8b6b-4e3e2a896f12")
 	)
-	(text "or e.g. MIC5207-3.3"
-		(exclude_from_sim no)
-		(at 222.25 59.69 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "a7c03481-ea1c-429a-9e7b-d7f55ba598ca")
-	)
 	(text "Display needs a regulated VDD of not more than 3.3V\n(VBAT would be up to 4.2V)"
 		(exclude_from_sim no)
 		(at 200.66 42.545 0)
@@ -5422,12 +5387,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "0416661d-9614-4411-9efc-dbc8545186e0")
-	)
-	(junction
-		(at 204.47 68.58)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "08ff0abc-7167-49b1-9bf7-909386daffcb")
 	)
 	(junction
 		(at 151.13 102.87)
@@ -5508,16 +5467,22 @@
 		(uuid "405a0740-0a52-4623-ada1-20dab52ed0ca")
 	)
 	(junction
-		(at 189.23 60.96)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "410c06ca-20bf-4888-95ef-17bff91d086e")
-	)
-	(junction
 		(at 49.53 63.5)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "43332f0c-a9a5-4788-866f-c3ff51198e40")
+	)
+	(junction
+		(at 182.88 60.96)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "44a8bca9-dd5e-42d5-9cc5-2dfbc2c6c369")
+	)
+	(junction
+		(at 204.47 68.58)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "503c09fb-45ad-4e6d-b80c-99ba9f65ec39")
 	)
 	(junction
 		(at 139.7 90.17)
@@ -5616,7 +5581,7 @@
 		(uuid "b83bdf0b-82a2-4835-840e-232007594542")
 	)
 	(junction
-		(at 215.9 58.42)
+		(at 215.9 60.96)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "bd9cc473-d63a-4e1f-a9a2-a6b751ce64fb")
@@ -5706,10 +5671,6 @@
 	(no_connect
 		(at 44.45 53.34)
 		(uuid "b87a027a-d982-4899-bf0e-0cf7af14e0dc")
-	)
-	(no_connect
-		(at 212.09 60.96)
-		(uuid "dae412c6-9ac7-4d81-803e-1fba470ccba9")
 	)
 	(wire
 		(pts
@@ -6123,17 +6084,7 @@
 	)
 	(wire
 		(pts
-			(xy 189.23 60.96) (xy 189.23 63.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3b01e3e1-b615-48f0-a453-7b318db7fdc3")
-	)
-	(wire
-		(pts
-			(xy 215.9 58.42) (xy 212.09 58.42)
+			(xy 215.9 60.96) (xy 212.09 60.96)
 		)
 		(stroke
 			(width 0)
@@ -6150,16 +6101,6 @@
 			(type default)
 		)
 		(uuid "3d8491d5-70f8-48a1-9425-70e6e0baedf7")
-	)
-	(wire
-		(pts
-			(xy 215.9 53.34) (xy 215.9 58.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3dd0b8ed-8e12-4ce9-b6e8-47d815c44721")
 	)
 	(wire
 		(pts
@@ -6393,7 +6334,7 @@
 	)
 	(wire
 		(pts
-			(xy 196.85 58.42) (xy 189.23 58.42)
+			(xy 182.88 60.96) (xy 196.85 60.96)
 		)
 		(stroke
 			(width 0)
@@ -6603,16 +6544,6 @@
 	)
 	(wire
 		(pts
-			(xy 189.23 63.5) (xy 182.88 63.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7ba9c7e8-d279-4f1d-b71f-e4c4981162f3")
-	)
-	(wire
-		(pts
 			(xy 146.05 78.74) (xy 146.05 80.01)
 		)
 		(stroke
@@ -6773,16 +6704,6 @@
 	)
 	(wire
 		(pts
-			(xy 189.23 58.42) (xy 189.23 60.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9da6072f-887c-4757-b0ae-8f08e2ba5a88")
-	)
-	(wire
-		(pts
 			(xy 162.56 116.84) (xy 160.02 116.84)
 		)
 		(stroke
@@ -6813,7 +6734,7 @@
 	)
 	(wire
 		(pts
-			(xy 215.9 58.42) (xy 215.9 62.23)
+			(xy 215.9 53.34) (xy 215.9 62.23)
 		)
 		(stroke
 			(width 0)
@@ -7290,16 +7211,6 @@
 			(type default)
 		)
 		(uuid "d66a188a-a254-404a-97c5-392c0545c32c")
-	)
-	(wire
-		(pts
-			(xy 189.23 60.96) (xy 196.85 60.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d66a2e8d-fdea-486f-a1d8-2e2ca69731ab")
 	)
 	(wire
 		(pts
@@ -10413,6 +10324,90 @@
 		)
 	)
 	(symbol
+		(lib_id "Regulator_Linear:XC6206PxxxMR")
+		(at 204.47 60.96 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "7707bea9-e591-41fc-bb8d-9c33f4881cd2")
+		(property "Reference" "U3"
+			(at 204.47 54.61 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "AP2127N-3.3"
+			(at 204.47 57.15 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-3"
+			(at 204.47 55.245 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.torexsemi.com/file/xc6206/XC6206.pdf"
+			(at 204.47 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Positive 60-250mA Low Dropout Regulator, Fixed Output, SOT-23"
+			(at 204.47 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "8e288e00-e002-4987-bd85-1f5d8792d058")
+		)
+		(pin "1"
+			(uuid "04b0305a-3c23-4526-86de-d14bd88d5c03")
+		)
+		(pin "3"
+			(uuid "de6684ee-b1be-4cdc-8ea6-e503fea78868")
+		)
+		(instances
+			(project "display-uc"
+				(path "/c755a0ee-88f9-4c5c-8e10-ec39a2860050"
+					(reference "U3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Connector:USB_C_Receptacle_PowerOnly_6P")
 		(at 29.21 45.72 0)
 		(unit 1)
@@ -11519,94 +11514,6 @@
 			(project "display-uc"
 				(path "/c755a0ee-88f9-4c5c-8e10-ec39a2860050"
 					(reference "#PWR012")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Regulator_Linear:SPX3819M5-L-3-3")
-		(at 204.47 60.96 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "a559ee10-b0d0-4f89-aba2-39ad1d9b5d0b")
-		(property "Reference" "U4"
-			(at 204.47 52.07 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "SPX3819M5-L-3-3"
-			(at 204.47 54.61 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
-			(at 204.47 52.705 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.mouser.de/datasheet/3/728/1/SPX3819.pdf"
-			(at 204.47 60.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "500mA Low drop-out regulator, Fixed Output 3.3V, SOT-23-5"
-			(at 204.47 60.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "5"
-			(uuid "8c324aa3-7aaf-407b-8e16-d82df0079d75")
-		)
-		(pin "4"
-			(uuid "6ed816f7-fda7-4fc4-89aa-e4e8f4984dd1")
-		)
-		(pin "2"
-			(uuid "e2992fef-d5d4-450d-be99-db3a12de9d34")
-		)
-		(pin "3"
-			(uuid "60bc79fd-71a3-4f7c-ac17-16955edae294")
-		)
-		(pin "1"
-			(uuid "a4fb0bd9-c3da-4c95-a0c5-9fbe26468fac")
-		)
-		(instances
-			(project "display-uc"
-				(path "/c755a0ee-88f9-4c5c-8e10-ec39a2860050"
-					(reference "U4")
 					(unit 1)
 				)
 			)
