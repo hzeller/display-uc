@@ -4699,11 +4699,11 @@
 	(footprint "display-uc:VQFN-20-1EP_3x3mm_P0.4mm_EP1.7x1.7mm"
 		(layer "F.Cu")
 		(uuid "5bfdc69f-b49a-4bbb-9518-67537aa8c492")
-		(at 140.45 59 180)
+		(at 140.35 60.85 180)
 		(descr "VQFN, 20 Pin (http://ww1.microchip.com/downloads/en/DeviceDoc/20%20Lead%20VQFN%203x3x0_9mm_1_7EP%20U2B%20C04-21496a.pdf)")
 		(tags "VQFN NoLead")
 		(property "Reference" "U5"
-			(at -2.55 1 90)
+			(at -2.725 1 90)
 			(layer "F.SilkS")
 			(uuid "4368d5c3-312c-47af-822c-b5fdf32b1613")
 			(effects
@@ -5423,7 +5423,41 @@
 			(uuid "a2bcea4e-5523-41df-a267-1178c5116fef")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/VQFN-20-1EP_3x3mm_P0.4mm_EP1.7x1.7mm.stpZ"
+		(model "${KICAD10_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/VQFN-20-1EP_3x3mm_P0.45mm_EP1.55x1.55mm.step"
+			(opacity 0.7800)
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz -0 -0 -0)
+			)
+		)
+		(model "${KICAD10_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/QFN-20-1EP_4x4mm_P0.5mm_EP2.5x2.5mm.stpZ"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+		(model "${KICAD10_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/QFN-16-1EP_3x3mm_P0.5mm_EP1.8x1.8mm.stpZ"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+		(model "${KICAD10_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/QFN-20-1EP_4x4mm_P0.5mm.stpZ"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -9644,14 +9678,6 @@
 		(uuid "0d685bc5-4dfd-437d-9446-cbbc8f65303c")
 	)
 	(segment
-		(start 143.7611 59.697321)
-		(end 143.7611 60.097321)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "GND")
-		(uuid "0e663e76-bced-4897-a08b-f943c3d4262d")
-	)
-	(segment
 		(start 133.25 67.7375)
 		(end 133.25 69.5)
 		(width 0.4)
@@ -9674,14 +9700,6 @@
 		(layer "F.Cu")
 		(net "GND")
 		(uuid "152b43c5-6432-44af-82da-f4444344180c")
-	)
-	(segment
-		(start 144 61.1)
-		(end 146.175 61.1)
-		(width 0.4)
-		(layer "F.Cu")
-		(net "GND")
-		(uuid "152b5e54-10de-4119-b92a-0b4b4d71be3f")
 	)
 	(segment
 		(start 131.65 57.275)
@@ -9722,6 +9740,14 @@
 		(layer "F.Cu")
 		(net "GND")
 		(uuid "1c4ca692-d1a8-4b13-bd88-222e1bfae15c")
+	)
+	(segment
+		(start 135.175 60.8)
+		(end 136.075 59.9)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "GND")
+		(uuid "2059b46f-3343-4cc4-bb5a-1b25e59f89f4")
 	)
 	(segment
 		(start 123.35 72.975)
@@ -9876,6 +9902,14 @@
 		(uuid "4018bd7c-a95d-46d4-b648-d79bb53cd937")
 	)
 	(segment
+		(start 143.2 60.85)
+		(end 143.725 61.375)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "GND")
+		(uuid "405e2392-184d-440a-ad65-fce220baf389")
+	)
+	(segment
 		(start 127.6 55.4)
 		(end 127.2 55)
 		(width 0.5)
@@ -9986,14 +10020,6 @@
 		(layer "F.Cu")
 		(net "GND")
 		(uuid "5acaba14-51c2-4b94-aaa4-bbd51c72807b")
-	)
-	(segment
-		(start 144 61.1)
-		(end 143.7611 60.8611)
-		(width 0.4)
-		(layer "F.Cu")
-		(net "GND")
-		(uuid "5afe09dd-15e5-4418-ad04-10dab2449ea2")
 	)
 	(segment
 		(start 120.55 75.7)
@@ -10156,6 +10182,14 @@
 		(uuid "75d2a6fb-342f-48ee-a1be-72bcafa806d1")
 	)
 	(segment
+		(start 141.8 60.85)
+		(end 143.2 60.85)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "GND")
+		(uuid "7971f0c8-a635-459e-8ce3-a3f4543e412e")
+	)
+	(segment
 		(start 132.45 72.975)
 		(end 132.45 75.55)
 		(width 0.2)
@@ -10178,14 +10212,6 @@
 		(layer "F.Cu")
 		(net "GND")
 		(uuid "7ef07173-ee74-4cdf-acff-fc0b9bc254f4")
-	)
-	(segment
-		(start 141.9 59)
-		(end 140.45 59)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "GND")
-		(uuid "7f67b964-ae6a-4714-b099-ff6269a7985d")
 	)
 	(segment
 		(start 124.75 75.75)
@@ -10250,14 +10276,6 @@
 		(layer "F.Cu")
 		(net "GND")
 		(uuid "947a8e9b-ad69-4772-aa39-4c35a1820c43")
-	)
-	(segment
-		(start 143.063779 59)
-		(end 143.7611 59.697321)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "GND")
-		(uuid "94a24ade-263c-42cd-8763-b21d23a5f3be")
 	)
 	(segment
 		(start 124.05 72.975)
@@ -10330,14 +10348,6 @@
 		(layer "F.Cu")
 		(net "GND")
 		(uuid "a2b66bb2-670d-4b0e-94d5-5dc76b4c2f3c")
-	)
-	(segment
-		(start 141.9 59)
-		(end 143.063779 59)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "GND")
-		(uuid "a3b3ea27-507a-452f-86ab-93fc43f089ea")
 	)
 	(segment
 		(start 133.85 75.65)
@@ -10433,7 +10443,7 @@
 		(width 0.2)
 		(layer "F.Cu")
 		(net "GND")
-		(uuid "c51bfbcd-dd1f-4d8b-8d65-b23daace24d0")
+		(uuid "c121663e-5edf-4b54-9cd6-c98a4237792d")
 	)
 	(segment
 		(start 132.35 56.575)
@@ -10466,6 +10476,14 @@
 		(layer "F.Cu")
 		(net "GND")
 		(uuid "ca60437d-67bc-49db-bb9a-a4013af1c023")
+	)
+	(segment
+		(start 140.35 60.85)
+		(end 141.8 60.85)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "GND")
+		(uuid "ca940da2-a9b5-4f0c-bedb-833f28dbcacd")
 	)
 	(segment
 		(start 146.305 58.475)
@@ -10508,28 +10526,12 @@
 		(uuid "d2fbf5ae-bd12-4f4e-b261-1e100158b2d2")
 	)
 	(segment
-		(start 143.7611 60.8611)
-		(end 143.7611 60.097321)
-		(width 0.4)
-		(layer "F.Cu")
-		(net "GND")
-		(uuid "d452474e-e5ba-416c-862d-b724084530ee")
-	)
-	(segment
 		(start 131.049999 58.825)
 		(end 130.5375 58.825)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "GND")
 		(uuid "d683ed30-e250-4510-8cc3-68d8e248b05b")
-	)
-	(segment
-		(start 146.175 61.1)
-		(end 146.375 60.9)
-		(width 0.4)
-		(layer "F.Cu")
-		(net "GND")
-		(uuid "d74eb5ee-6cc9-4b0e-a210-13860df2a454")
 	)
 	(segment
 		(start 116 81.9)
@@ -10550,7 +10552,7 @@
 	(segment
 		(start 146.375 60.9)
 		(end 146.375 60)
-		(width 0.4)
+		(width 0.2)
 		(layer "F.Cu")
 		(net "GND")
 		(uuid "dcf5df2f-d839-44e8-b442-a7e5b1ec66e0")
@@ -10570,6 +10572,14 @@
 		(layer "F.Cu")
 		(net "GND")
 		(uuid "deffd4b7-2425-43a6-b116-a0695e0d3af8")
+	)
+	(segment
+		(start 145.9 61.375)
+		(end 146.375 60.9)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "GND")
+		(uuid "e47cf7e5-b04f-4071-b60b-c777bee44e29")
 	)
 	(segment
 		(start 128.75 75.75)
@@ -10644,20 +10654,20 @@
 		(uuid "f7713046-e77f-46ac-983a-4d5c7330cedd")
 	)
 	(segment
-		(start 135.175 60.8)
-		(end 136.075 59.9)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "GND")
-		(uuid "fa6cae95-0fe3-4bfd-9d27-d3a9a09d50a8")
-	)
-	(segment
 		(start 146.375 60)
 		(end 146.375 58.37)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "GND")
 		(uuid "fbc6a513-9a19-4502-bf78-499c16b31f42")
+	)
+	(segment
+		(start 143.725 61.375)
+		(end 145.9 61.375)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "GND")
+		(uuid "fc265260-501b-46f6-b8d6-e8f81bec0b73")
 	)
 	(segment
 		(start 121.65 67.2)
@@ -10839,14 +10849,6 @@
 		(uuid "7150a43b-8f2b-4ab9-a1ef-44455871a060")
 	)
 	(via
-		(at 143.7611 60.097321)
-		(size 0.6)
-		(drill 0.3)
-		(layers "F.Cu" "B.Cu")
-		(net "GND")
-		(uuid "78e9c80d-a53a-4ca0-9c62-f8cbdecf6365")
-	)
-	(via
 		(at 128.975 56.575)
 		(size 0.6)
 		(drill 0.3)
@@ -10923,6 +10925,25 @@
 		(uuid "ac7bd283-30aa-41ea-b5c8-739900227ec8")
 	)
 	(via
+		(at 143.725 61.375)
+		(size 0.6)
+		(drill 0.3)
+		(layers "F.Cu" "B.Cu")
+		(teardrops
+			(best_length_ratio 0.5)
+			(max_length 1)
+			(best_width_ratio 1)
+			(max_width 2)
+			(curved_edges no)
+			(filter_ratio 0.9)
+			(enabled yes)
+			(allow_two_segments yes)
+			(prefer_zone_connections yes)
+		)
+		(net "GND")
+		(uuid "dcd23361-7156-4f63-9bef-4658524b4917")
+	)
+	(via
 		(at 117.525 60.4)
 		(size 0.6)
 		(drill 0.3)
@@ -10990,6 +11011,14 @@
 		(uuid "e625a7ad-f45c-4295-9406-7ceaa3291a35")
 	)
 	(segment
+		(start 140.35 63.2)
+		(end 140.65 63.5)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "Net-(Q4B-C2)")
+		(uuid "2ae1a502-3d32-461d-9110-32d5fd2b314c")
+	)
+	(segment
 		(start 128.8625 58.825)
 		(end 128.8625 59.4875)
 		(width 0.2)
@@ -11006,14 +11035,6 @@
 		(uuid "56535477-1f1e-45a3-8ddb-0cb097b08795")
 	)
 	(segment
-		(start 140.45 61.65)
-		(end 140.2 61.9)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "Net-(Q4B-C2)")
-		(uuid "79d5c41e-94de-4c76-8e2f-0a8c244a5af1")
-	)
-	(segment
 		(start 129.1375 59.7375)
 		(end 129.125 59.75)
 		(width 0.2)
@@ -11022,15 +11043,15 @@
 		(uuid "8a1194f9-88df-419a-b12f-bc51146cfb8d")
 	)
 	(segment
-		(start 140.45 60.45)
-		(end 140.45 61.65)
+		(start 140.35 62.3)
+		(end 140.35 63.2)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "Net-(Q4B-C2)")
-		(uuid "b52c1d79-f0bb-4882-933d-95a3a2d6f3f9")
+		(uuid "a1ebbb79-91fe-4060-8942-ea80a12d3126")
 	)
 	(via
-		(at 140.2 61.9)
+		(at 140.65 63.5)
 		(size 0.6)
 		(drill 0.3)
 		(layers "F.Cu" "B.Cu")
@@ -11046,7 +11067,7 @@
 			(prefer_zone_connections yes)
 		)
 		(net "Net-(Q4B-C2)")
-		(uuid "d60daaf1-9a7e-45a3-9f23-2f557667d6c9")
+		(uuid "068a3cf7-30c0-4976-9e14-334242300d97")
 	)
 	(via
 		(at 129.125 59.75)
@@ -11068,14 +11089,6 @@
 		(uuid "e156fbb6-53eb-4833-bac0-17462d9292f8")
 	)
 	(segment
-		(start 139.45 59.75)
-		(end 140.2 60.5)
-		(width 0.2)
-		(layer "B.Cu")
-		(net "Net-(Q4B-C2)")
-		(uuid "0bc4670e-8edc-43a7-ae19-2525f3f11494")
-	)
-	(segment
 		(start 129.125 59.75)
 		(end 139.45 59.75)
 		(width 0.2)
@@ -11084,12 +11097,20 @@
 		(uuid "2928fd53-3eb7-4e7e-a239-25fb75952c4e")
 	)
 	(segment
-		(start 140.2 60.5)
-		(end 140.2 61.9)
+		(start 140.65 60.95)
+		(end 139.45 59.75)
 		(width 0.2)
 		(layer "B.Cu")
 		(net "Net-(Q4B-C2)")
-		(uuid "7f71b330-b480-41b7-92d6-d79dbf555525")
+		(uuid "85ab3180-171e-405c-9a9f-ffc01901963a")
+	)
+	(segment
+		(start 140.65 63.5)
+		(end 140.65 60.95)
+		(width 0.2)
+		(layer "B.Cu")
+		(net "Net-(Q4B-C2)")
+		(uuid "eef8f7df-839b-4ae5-bc64-02c613f54efc")
 	)
 	(segment
 		(start 131.049999 58.175)
@@ -11132,12 +11153,20 @@
 		(uuid "0dc9d8f5-d899-46fa-84c2-8fc33f8b4b9d")
 	)
 	(segment
-		(start 140.05 60.45)
-		(end 140.05 61.259958)
+		(start 139.95 63.35)
+		(end 139.8 63.5)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "Net-(Q4A-C1)")
-		(uuid "3fff5d4e-5b4c-4672-97dd-e3ce363e808b")
+		(uuid "245d785a-d44f-42e9-9d18-f09a36f4f87e")
+	)
+	(segment
+		(start 139.95 62.3)
+		(end 139.95 63.35)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "Net-(Q4A-C1)")
+		(uuid "5ef726b9-4b18-4e89-99cb-8487995c4459")
 	)
 	(segment
 		(start 129.75 60.375)
@@ -11148,28 +11177,12 @@
 		(uuid "99d150e7-3025-4c58-9014-a42f4cb8db68")
 	)
 	(segment
-		(start 139.999416 61.310542)
-		(end 139.587592 61.310542)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "Net-(Q4A-C1)")
-		(uuid "ecfba482-8d65-4360-a4f5-74cc933a51b5")
-	)
-	(segment
 		(start 130.025001 57.525)
 		(end 130.5375 57.525)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "Net-(Q4A-C1)")
 		(uuid "ecfbf0d9-9bcd-4e10-ab32-e3be6080f211")
-	)
-	(segment
-		(start 140.05 61.259958)
-		(end 139.999416 61.310542)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "Net-(Q4A-C1)")
-		(uuid "f2406262-3eed-4188-a907-972fd257ee24")
 	)
 	(via
 		(at 129.75 60.375)
@@ -11191,7 +11204,7 @@
 		(uuid "3d44161c-61d6-4cb1-839e-b94923e66817")
 	)
 	(via
-		(at 139.587592 61.310542)
+		(at 139.8 63.5)
 		(size 0.6)
 		(drill 0.3)
 		(layers "F.Cu" "B.Cu")
@@ -11207,7 +11220,7 @@
 			(prefer_zone_connections yes)
 		)
 		(net "Net-(Q4A-C1)")
-		(uuid "b620cab3-44a2-412c-b9f0-81d3684eb7c5")
+		(uuid "702a2758-e0bd-4b97-9641-911d57c6815d")
 	)
 	(segment
 		(start 129.75 60.375)
@@ -11218,6 +11231,14 @@
 		(uuid "23d58607-67b7-4f2b-8686-0ddd2c9d5d66")
 	)
 	(segment
+		(start 139.8 63.5)
+		(end 139.8 61.410042)
+		(width 0.2)
+		(layer "B.Cu")
+		(net "Net-(Q4A-C1)")
+		(uuid "9217ee3f-6a68-44c8-b4ed-979e5759b53e")
+	)
+	(segment
 		(start 130.025 60.1)
 		(end 138.489958 60.1)
 		(width 0.2)
@@ -11226,20 +11247,12 @@
 		(uuid "bea37f74-cf77-4165-9383-211392a547be")
 	)
 	(segment
-		(start 139.587592 61.197634)
-		(end 139.587592 61.310542)
+		(start 139.8 61.410042)
+		(end 138.489958 60.1)
 		(width 0.2)
 		(layer "B.Cu")
 		(net "Net-(Q4A-C1)")
-		(uuid "f403eded-a761-465f-87fd-54ae9ebe7ba2")
-	)
-	(segment
-		(start 138.489958 60.1)
-		(end 139.587592 61.197634)
-		(width 0.2)
-		(layer "B.Cu")
-		(net "Net-(Q4A-C1)")
-		(uuid "fdb1c1a6-b162-4cfc-8c70-2f7f8368be8f")
+		(uuid "f12c8fb2-5765-449d-8a29-fa79d2b53c1f")
 	)
 	(segment
 		(start 139.6 69.75)
@@ -11466,28 +11479,12 @@
 		(uuid "26f5a248-fd3b-4038-967e-05741265999b")
 	)
 	(segment
-		(start 136.7 61.7)
-		(end 135.9 62.5)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "/~{DispReset}")
-		(uuid "2a8a91b4-4762-4451-b039-e83299ad9f3c")
-	)
-	(segment
 		(start 132.3 68.05)
 		(end 131 69.35)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "/~{DispReset}")
 		(uuid "378b50cc-149e-4f49-903e-079bc7b032bc")
-	)
-	(segment
-		(start 137.905026 61.7)
-		(end 136.7 61.7)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "/~{DispReset}")
-		(uuid "480b7433-0235-44b1-a820-af0780db645e")
 	)
 	(segment
 		(start 131 69.35)
@@ -11498,14 +11495,6 @@
 		(uuid "4c4f23f8-689b-4ba9-8aad-3539d138e837")
 	)
 	(segment
-		(start 139 59.8)
-		(end 139 60.605026)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "/~{DispReset}")
-		(uuid "870ec729-b8a3-455a-a5e3-c1f591debcee")
-	)
-	(segment
 		(start 131.05 69.8)
 		(end 131 69.75)
 		(width 0.2)
@@ -11514,12 +11503,12 @@
 		(uuid "accecfd1-bbb4-483b-afc7-c7827f294367")
 	)
 	(segment
-		(start 139 60.605026)
-		(end 137.905026 61.7)
+		(start 138.9 61.65)
+		(end 136.75 61.65)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "/~{DispReset}")
-		(uuid "bab6ced5-13e6-48bc-a9b3-6406bc44665d")
+		(uuid "c3b3b7ff-fbbe-4713-b894-7168e49305fe")
 	)
 	(segment
 		(start 131.05 72.975)
@@ -11528,6 +11517,14 @@
 		(layer "F.Cu")
 		(net "/~{DispReset}")
 		(uuid "dbc8f55b-fc95-4bcd-8c50-07e76ebbfba9")
+	)
+	(segment
+		(start 136.75 61.65)
+		(end 135.9 62.5)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "/~{DispReset}")
+		(uuid "eb73a944-2501-4c02-ada4-463deb0e4114")
 	)
 	(segment
 		(start 135.9 62.5)
@@ -11562,14 +11559,6 @@
 		(uuid "0e1ba17f-ba1f-4717-a831-71a010f166a7")
 	)
 	(segment
-		(start 138.3 59.4)
-		(end 137.85 59.85)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "/DispSCL")
-		(uuid "28f56a38-cbe6-44fa-bb53-763fb484b7c6")
-	)
-	(segment
 		(start 131.225 64.45)
 		(end 130.1 65.575)
 		(width 0.2)
@@ -11578,12 +11567,20 @@
 		(uuid "4cf684d1-48f5-4e78-8f03-1292c6752905")
 	)
 	(segment
-		(start 137.85 60.9)
-		(end 137.525 61.225)
+		(start 138.9 61.25)
+		(end 136.45 61.25)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "/DispSCL")
-		(uuid "53c7ae8d-64b3-48bf-8642-f4b087ffdc6f")
+		(uuid "55e01f1a-167a-435b-bf9a-4e26634917a7")
+	)
+	(segment
+		(start 136.45 61.25)
+		(end 135.7 62)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "/DispSCL")
+		(uuid "69cde8e7-0105-4eee-8662-9b884062187c")
 	)
 	(segment
 		(start 131.225 64.45)
@@ -11626,22 +11623,6 @@
 		(uuid "821c5f41-1c4e-4013-9c81-211ede0c97b5")
 	)
 	(segment
-		(start 139 59.4)
-		(end 138.3 59.4)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "/DispSCL")
-		(uuid "9ad92a81-9a30-4462-a4b8-e975e643bab7")
-	)
-	(segment
-		(start 137.85 59.85)
-		(end 137.85 60.9)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "/DispSCL")
-		(uuid "a8aeb404-cfbb-48db-bc2b-3a471fc3a39e")
-	)
-	(segment
 		(start 130.1 68.9)
 		(end 129.25 69.75)
 		(width 0.2)
@@ -11666,20 +11647,12 @@
 		(uuid "cbb7633d-b869-4b48-b8d4-cc7b3f09b655")
 	)
 	(segment
-		(start 137.525 61.225)
-		(end 136.475 61.225)
+		(start 138.9 60.85)
+		(end 136.15 60.85)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "/DispSCL")
-		(uuid "db6c0f66-013f-4893-9ebb-82b26f2a72d9")
-	)
-	(segment
-		(start 136.475 61.225)
-		(end 135.7 62)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "/DispSCL")
-		(uuid "ed3cbe2f-1873-42b9-b9f1-d5b46554425e")
+		(net "/DispSDA")
+		(uuid "0ed2b2aa-97bf-4471-97e7-c5cfbe4ee93c")
 	)
 	(segment
 		(start 128.2 69.3)
@@ -11688,14 +11661,6 @@
 		(layer "F.Cu")
 		(net "/DispSDA")
 		(uuid "3125cd34-3a69-421b-8a1c-b39def11c94a")
-	)
-	(segment
-		(start 137.375 60.65)
-		(end 137.2375 60.7875)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "/DispSDA")
-		(uuid "35079e94-e548-4fed-b74a-76e342297ee3")
 	)
 	(segment
 		(start 127.75 69.75)
@@ -11712,38 +11677,6 @@
 		(layer "F.Cu")
 		(net "/DispSDA")
 		(uuid "5cbd07d1-86ed-4f59-acae-7f12ada17136")
-	)
-	(segment
-		(start 137.2375 60.7875)
-		(end 136.2125 60.7875)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "/DispSDA")
-		(uuid "84803261-131d-42cb-b545-bdd2535cdc12")
-	)
-	(segment
-		(start 136.2125 60.7875)
-		(end 135.4 61.6)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "/DispSDA")
-		(uuid "8f41e0cd-b560-4d08-ade3-2be2685eee86")
-	)
-	(segment
-		(start 138 59)
-		(end 137.375 59.625)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "/DispSDA")
-		(uuid "b119e14f-a353-4b87-a289-236c0ff57cbe")
-	)
-	(segment
-		(start 139 59)
-		(end 138 59)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "/DispSDA")
-		(uuid "b348f443-a8c1-4a7a-8255-8596f4c07601")
 	)
 	(segment
 		(start 126.85 72.975)
@@ -11778,12 +11711,12 @@
 		(uuid "d2861924-70b8-4ae1-b79d-517bea3449dd")
 	)
 	(segment
-		(start 137.375 59.625)
-		(end 137.375 60.65)
+		(start 136.15 60.85)
+		(end 135.4 61.6)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "/DispSDA")
-		(uuid "f40109c8-b010-4694-b02a-5dd3f81024ad")
+		(uuid "edd35386-43bd-46f9-911d-71f207e0cf48")
 	)
 	(segment
 		(start 135.4 61.6)
@@ -11858,36 +11791,52 @@
 		(uuid "d6b8ff89-3163-49b7-9154-fc0a41a03ea3")
 	)
 	(segment
-		(start 139.65 60.45)
-		(end 138.0625 62.0375)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "/~{DispPowerOn}")
-		(uuid "0ef16a1d-2031-4805-ab1f-e6d961b9c1cd")
-	)
-	(segment
-		(start 138.0625 62.0375)
+		(start 138.9 64.6125)
 		(end 138.0625 65.45)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "/~{DispPowerOn}")
-		(uuid "2acbab69-cb0f-440a-9d57-7bf2be0cc95d")
+		(uuid "0955d1e1-bf2c-48d8-ba87-a5939bc67620")
 	)
 	(segment
-		(start 143.6 58.691253)
-		(end 144.825 59.916253)
+		(start 139.55 62.85)
+		(end 138.9 63.5)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "/~{DispPowerOn}")
+		(uuid "5fa93119-1385-41e0-9473-ee653d9dce57")
+	)
+	(segment
+		(start 139.55 62.3)
+		(end 139.55 62.85)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "/~{DispPowerOn}")
+		(uuid "b8e5ea8d-6585-4853-913b-7bc336dadcda")
+	)
+	(segment
+		(start 138.9 63.5)
+		(end 138.9 64.6125)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "/~{DispPowerOn}")
+		(uuid "f5ee845b-b4f4-4050-9880-f811b9a0294c")
+	)
+	(segment
+		(start 144.375 60.45)
+		(end 144.825 60)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "+BATT")
-		(uuid "1248a1b2-4908-444b-b3c7-57facdc8912d")
+		(uuid "09860d19-ff06-459e-8ec9-c9d9172ec57c")
 	)
 	(segment
-		(start 143.6 58.4)
-		(end 143.6 58.691253)
+		(start 143.65 60.45)
+		(end 144.375 60.45)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "+BATT")
-		(uuid "1b901fe6-8a84-4482-bcd9-586392bd6d26")
+		(uuid "3350c6e8-3f02-4ba5-8d50-885c1f1969d2")
 	)
 	(segment
 		(start 144.825 59.916253)
@@ -11922,6 +11871,14 @@
 		(uuid "a10aa240-6c94-429a-9038-af9b4641cf50")
 	)
 	(segment
+		(start 141.8 60.45)
+		(end 143.65 60.45)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "+BATT")
+		(uuid "c302a537-d208-4813-998f-e88aa2340c49")
+	)
+	(segment
 		(start 122.3 60.55)
 		(end 122.7125 60.55)
 		(width 0.5)
@@ -11938,14 +11895,6 @@
 		(uuid "d68f4fcd-8683-44ea-9a3b-78c6a9a3ae09")
 	)
 	(segment
-		(start 143.4 58.6)
-		(end 143.6 58.4)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "+BATT")
-		(uuid "efdf6630-5e57-45eb-bfc1-64559afeb118")
-	)
-	(segment
 		(start 122.3 60.55)
 		(end 122.3 62.975)
 		(width 0.5)
@@ -11954,20 +11903,31 @@
 		(uuid "f98f4f6e-eab6-40fc-ae85-69a3c68045c4")
 	)
 	(segment
-		(start 141.9 58.6)
-		(end 143.4 58.6)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "+BATT")
-		(uuid "fe8083cc-9d4f-4e14-b914-a553595fc84d")
-	)
-	(segment
 		(start 122.7125 60.55)
 		(end 123.2625 60)
 		(width 0.5)
 		(layer "F.Cu")
 		(net "+BATT")
 		(uuid "ff4eba90-5b3c-478d-8f35-4c840fcc4d3d")
+	)
+	(via
+		(at 143.65 60.45)
+		(size 0.6)
+		(drill 0.3)
+		(layers "F.Cu" "B.Cu")
+		(teardrops
+			(best_length_ratio 0.5)
+			(max_length 1)
+			(best_width_ratio 1)
+			(max_width 2)
+			(curved_edges no)
+			(filter_ratio 0.9)
+			(enabled yes)
+			(allow_two_segments yes)
+			(prefer_zone_connections yes)
+		)
+		(net "+BATT")
+		(uuid "002c5670-fc48-48c9-aac3-74d1e7a15ae0")
 	)
 	(via
 		(at 122.3 59)
@@ -11987,25 +11947,6 @@
 		)
 		(net "+BATT")
 		(uuid "1322e252-197d-4a6d-9b1a-7d61cf2f8773")
-	)
-	(via
-		(at 143.6 58.4)
-		(size 0.6)
-		(drill 0.3)
-		(layers "F.Cu" "B.Cu")
-		(teardrops
-			(best_length_ratio 0.5)
-			(max_length 1)
-			(best_width_ratio 1)
-			(max_width 2)
-			(curved_edges no)
-			(filter_ratio 0.9)
-			(enabled yes)
-			(allow_two_segments yes)
-			(prefer_zone_connections yes)
-		)
-		(net "+BATT")
-		(uuid "3d7f6aa7-829f-4e90-8ba0-ea2806d0d886")
 	)
 	(via
 		(at 141.6 67.3)
@@ -12035,28 +11976,12 @@
 		(uuid "e20996d0-6e61-4f0b-ae6c-ea6b851a8f69")
 	)
 	(segment
-		(start 142 59.4)
-		(end 142 66.9)
+		(start 143.65 60.45)
+		(end 142.2 59)
 		(width 0.5)
 		(layer "B.Cu")
 		(net "+BATT")
-		(uuid "1d66b7de-8c9c-40ad-8974-a806f6b658e9")
-	)
-	(segment
-		(start 143 59)
-		(end 141.6 59)
-		(width 0.5)
-		(layer "B.Cu")
-		(net "+BATT")
-		(uuid "35eb08d7-3344-4055-9909-af8a02d90f61")
-	)
-	(segment
-		(start 142 59.4)
-		(end 141.6 59)
-		(width 0.5)
-		(layer "B.Cu")
-		(net "+BATT")
-		(uuid "39370c64-a2f8-43b2-8b2d-d15b117db574")
+		(uuid "48ef73f0-7624-4535-865a-446d67677248")
 	)
 	(segment
 		(start 122.3 59)
@@ -12067,12 +11992,12 @@
 		(uuid "6fc7836f-ea15-4c33-aac6-993b8eeb0d61")
 	)
 	(segment
-		(start 141.6 59)
-		(end 122.3 59)
+		(start 142.2 59)
+		(end 142 59)
 		(width 0.5)
 		(layer "B.Cu")
 		(net "+BATT")
-		(uuid "7ac03da2-3e99-439e-94e5-75eea883c415")
+		(uuid "7a2de94f-40f0-4e54-8623-845ce1c62ea5")
 	)
 	(segment
 		(start 142 66.9)
@@ -12083,12 +12008,20 @@
 		(uuid "8b440796-aaae-47f9-aacc-ed1ec297b26e")
 	)
 	(segment
-		(start 143.6 58.4)
-		(end 143 59)
+		(start 142 66.9)
+		(end 142 59)
 		(width 0.5)
 		(layer "B.Cu")
 		(net "+BATT")
-		(uuid "e4f46ab4-72b1-4ce1-aad6-04c64f85d817")
+		(uuid "e82e8870-2eb3-4244-a608-0fdcd2a1dfa4")
+	)
+	(segment
+		(start 142 59)
+		(end 122.3 59)
+		(width 0.5)
+		(layer "B.Cu")
+		(net "+BATT")
+		(uuid "fe0f922d-72ce-4bc4-88be-2af264ef17b3")
 	)
 	(segment
 		(start 120.6 53.65)
@@ -12241,6 +12174,30 @@
 		(uuid "0fe7bf93-f9d4-4e31-ad76-ef68b6139900")
 	)
 	(segment
+		(start 135.05 56.25)
+		(end 135.05 53.35)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "PB4")
+		(uuid "2e1f8d21-2152-433d-9912-73ba26404350")
+	)
+	(segment
+		(start 139.55 58.75)
+		(end 137.475 56.675)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "PB4")
+		(uuid "32575477-65d1-4afb-a440-402e3b9f5bfb")
+	)
+	(segment
+		(start 136.5 56.675)
+		(end 135.475 56.675)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "PB4")
+		(uuid "4d21371a-194e-4e89-9b52-41aa7e52acc5")
+	)
+	(segment
 		(start 114.2 80.275)
 		(end 115.825 80.275)
 		(width 1)
@@ -12249,12 +12206,12 @@
 		(uuid "8cb8ecf2-782a-4e5d-ad04-312785873d80")
 	)
 	(segment
-		(start 139.325 56.675)
-		(end 136.575 56.675)
+		(start 135.475 56.675)
+		(end 135.05 56.25)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "PB4")
-		(uuid "a0edfca0-0c37-4d2b-a290-0f004cefcea8")
+		(uuid "a37ca171-74a9-45ed-91db-bed6c49d9a44")
 	)
 	(segment
 		(start 116.175 80.275)
@@ -12265,20 +12222,12 @@
 		(uuid "a7fe62c7-ebf5-4ff2-8570-ebf51810a6d5")
 	)
 	(segment
-		(start 139.65 57)
-		(end 139.325 56.675)
+		(start 137.475 56.675)
+		(end 136.5 56.675)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "PB4")
-		(uuid "b62a11d7-9604-40ad-87aa-c40f65872ceb")
-	)
-	(segment
-		(start 139.65 57.55)
-		(end 139.65 57)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "PB4")
-		(uuid "c8636576-8eb0-40ba-be59-b88d778f857e")
+		(uuid "b7dfdeed-7f21-4f9a-9def-8892000f9f2e")
 	)
 	(segment
 		(start 115.825 80.275)
@@ -12289,31 +12238,15 @@
 		(uuid "de3af337-b878-49d1-9b34-fe68fa0574bb")
 	)
 	(segment
-		(start 136.575 56.675)
-		(end 135.475 56.675)
+		(start 139.55 59.4)
+		(end 139.55 58.75)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "PB4")
-		(uuid "e381c71e-3cd2-4de7-9b4e-14c6b925753c")
-	)
-	(segment
-		(start 135.475 56.675)
-		(end 135.05 56.25)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "PB4")
-		(uuid "f9bd3960-a4c4-4780-92b9-0b19f35c5cfc")
-	)
-	(segment
-		(start 135.05 56.25)
-		(end 135.05 53.35)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "PB4")
-		(uuid "fc70eacd-df52-4cda-bfd2-289aa4bd6d18")
+		(uuid "fd72c748-2f5d-48c4-9f05-ccf46ffb159a")
 	)
 	(via
-		(at 136.575 56.675)
+		(at 136.5 56.675)
 		(size 0.6)
 		(drill 0.3)
 		(layers "F.Cu" "B.Cu")
@@ -12329,7 +12262,7 @@
 			(prefer_zone_connections yes)
 		)
 		(net "PB4")
-		(uuid "a61326ba-7e92-4a54-867c-f7fffc59f4c4")
+		(uuid "6e10fccc-3814-404f-abc0-8e18cf4636dc")
 	)
 	(segment
 		(start 114.075 68.275)
@@ -12340,12 +12273,12 @@
 		(uuid "2914d15a-479a-41ae-94a0-235655f758a5")
 	)
 	(segment
-		(start 136.575 56.675)
+		(start 136.5 56.675)
 		(end 135.05 56.675)
 		(width 0.2)
 		(layer "B.Cu")
 		(net "PB4")
-		(uuid "67976dd7-5a16-4cf5-87b9-682b32024500")
+		(uuid "2d2c3fca-bc87-47fa-9e0c-bf2c8ab7d17e")
 	)
 	(segment
 		(start 135.05 56.675)
@@ -12396,84 +12329,68 @@
 		(uuid "d5b530a3-2e6e-4fc8-afab-5d82ab0f9e56")
 	)
 	(segment
-		(start 140.05 56.675)
-		(end 139.675 56.3)
+		(start 139.95 59.4)
+		(end 139.95 58.45)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "PB5")
-		(uuid "3ef9496d-3e6b-498c-8f82-1a6524d4c3ce")
+		(uuid "6822d50f-bdf5-409d-9e3a-30be7fe108c4")
 	)
 	(segment
-		(start 139.675 56.3)
-		(end 137.525 56.3)
+		(start 139.95 58.45)
+		(end 137.05 55.55)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "PB5")
-		(uuid "3f14fc77-aa98-4dec-99db-5e75e65664fb")
+		(uuid "a29958a4-277e-4bc7-b7af-35877ced2478")
 	)
 	(segment
-		(start 140.05 57.55)
-		(end 140.05 56.675)
+		(start 137.05 55.55)
+		(end 137.05 53.35)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "PB5")
-		(uuid "8579d0fb-3014-498c-a17c-46777eea6b00")
+		(uuid "afcce8bf-e5e3-47a6-9d45-adc53ba19ccc")
 	)
 	(segment
-		(start 137.05 53.35)
-		(end 137.05 55.849999)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "PB5")
-		(uuid "bf95b826-38ac-4428-a145-efafc465a4eb")
-	)
-	(segment
-		(start 137.525 56.3)
-		(end 137.512501 56.312499)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "PB5")
-		(uuid "da6ac078-5863-4767-af8e-c4419769cd51")
-	)
-	(segment
-		(start 137.05 55.849999)
-		(end 137.512501 56.312499)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "PB5")
-		(uuid "dc4d803c-af49-4f94-95d3-1882539c6b35")
-	)
-	(segment
-		(start 140.45 57.55)
-		(end 140.45 56.425)
+		(start 140.35 59.4)
+		(end 140.35 57.65)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "PA7")
-		(uuid "00f5feb8-bc4b-41b9-a405-9ab595f91c41")
+		(uuid "3b1a0280-309f-4524-9ba7-0da3d96a95e0")
 	)
 	(segment
-		(start 139.05 55.025)
+		(start 140.35 57.65)
+		(end 139.05 56.35)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "PA7")
+		(uuid "c158c59d-f925-4c0a-bccc-b49718cd692e")
+	)
+	(segment
+		(start 139.05 56.35)
 		(end 139.05 53.35)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "PA7")
-		(uuid "98669887-bf61-449b-a274-fa40a18e4eaf")
+		(uuid "f352f92f-87af-48c1-a98e-034ba550b81a")
 	)
 	(segment
-		(start 140.45 56.425)
-		(end 139.05 55.025)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "PA7")
-		(uuid "b9042c4f-3373-4617-a359-e4458d17a63d")
-	)
-	(segment
-		(start 140.85 53.55)
-		(end 140.85 57.55)
+		(start 140.75 57.1)
+		(end 141.05 56.8)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "PA6")
-		(uuid "0fe52c54-9972-4418-afff-ea15f7b5e08f")
+		(uuid "528e9c74-9860-42f9-96df-d210a8824945")
+	)
+	(segment
+		(start 141.05 56.8)
+		(end 141.05 53.35)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "PA6")
+		(uuid "76edf6f5-8638-4a40-b6c2-5214394ea0ff")
 	)
 	(segment
 		(start 141.05 53.35)
@@ -12484,12 +12401,12 @@
 		(uuid "bf95cc45-118e-4e56-98de-5494cf029c29")
 	)
 	(segment
-		(start 141.575 56.55)
-		(end 142.225 56.55)
+		(start 140.75 59.4)
+		(end 140.75 57.1)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "PA5")
-		(uuid "06067c0b-6de6-477a-8000-873aee3bd5c3")
+		(net "PA6")
+		(uuid "e75cd8a6-1974-49c1-8ab8-1ca3637ed8ad")
 	)
 	(segment
 		(start 144.855 69.475)
@@ -12508,44 +12425,28 @@
 		(uuid "2d021b3a-1b42-45df-859c-2e8fc7732c56")
 	)
 	(segment
-		(start 143.05 53.35)
-		(end 143.05 55.075)
+		(start 141.15 59.4)
+		(end 141.15 58.55)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "PA5")
-		(uuid "2fb8d3a7-0554-45b4-8d06-f407ee73b2bc")
+		(uuid "7260c6bd-254b-491d-a79c-e84da5f1911a")
 	)
 	(segment
-		(start 142.225 56.55)
-		(end 142.875 57.2)
+		(start 143.05 56.65)
+		(end 143.05 53.35)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "PA5")
-		(uuid "4fe6a5b0-185c-4210-b0a5-4e38bb7716ca")
+		(uuid "bef872a9-84e7-4dba-a1ec-1a65fbf1c7e1")
 	)
 	(segment
-		(start 141.25 56.875)
-		(end 141.25 57.55)
+		(start 141.15 58.55)
+		(end 143.05 56.65)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "PA5")
-		(uuid "6717d2c5-342d-47c8-b737-a666c484595c")
-	)
-	(segment
-		(start 143.05 55.075)
-		(end 141.575 56.55)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "PA5")
-		(uuid "8448feb0-d6a6-407b-8655-07b0cd8518d4")
-	)
-	(segment
-		(start 141.575 56.55)
-		(end 141.25 56.875)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "PA5")
-		(uuid "c48bbc46-0fe4-4a97-81ac-8f02f24ad28a")
+		(uuid "cf292ff5-cec9-41a5-9e1e-8c8ee657b778")
 	)
 	(segment
 		(start 144.68 69.3)
@@ -12564,7 +12465,7 @@
 		(uuid "fc8f01fa-6fa4-4595-9ac4-ffc4d2b4bb8d")
 	)
 	(via
-		(at 142.875 57.2)
+		(at 143.05 56.65)
 		(size 0.6)
 		(drill 0.3)
 		(layers "F.Cu" "B.Cu")
@@ -12580,31 +12481,23 @@
 			(prefer_zone_connections yes)
 		)
 		(net "PA5")
-		(uuid "bfbed82a-1704-446c-824a-92aa66c61785")
+		(uuid "624d3f7f-1b41-4afd-a10d-799717a12a97")
 	)
 	(segment
-		(start 143.175 57.5)
-		(end 144 57.5)
+		(start 143.15 56.65)
+		(end 143.05 56.65)
 		(width 0.2)
 		(layer "B.Cu")
 		(net "PA5")
-		(uuid "1d97e776-d1e7-43db-855c-998f8b1c99c0")
+		(uuid "254d4786-57a2-418c-acb7-2669e7b91e67")
 	)
 	(segment
-		(start 142.875 57.2)
-		(end 143.175 57.5)
+		(start 144.68 58.18)
+		(end 143.15 56.65)
 		(width 0.2)
 		(layer "B.Cu")
 		(net "PA5")
-		(uuid "28a146a3-f980-479d-91d0-14a80e03c944")
-	)
-	(segment
-		(start 144 57.5)
-		(end 144.68 58.18)
-		(width 0.2)
-		(layer "B.Cu")
-		(net "PA5")
-		(uuid "99c165a3-4529-452c-ab0f-26d06b111a45")
+		(uuid "687c8ccb-3771-46ed-89c9-c05cf5f04af2")
 	)
 	(segment
 		(start 144.68 58.18)
@@ -12703,20 +12596,36 @@
 		(uuid "d7fe2fde-091e-4d73-aa47-05b56702d944")
 	)
 	(segment
-		(start 136.7 58.2)
-		(end 136.55 58.35)
+		(start 138.325 60.05)
+		(end 138.05 59.775)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "Net-(U5-PB3)")
-		(uuid "14a82ce5-f3dc-4e2d-970f-c266126fd73a")
+		(uuid "28070bcc-6d95-401e-9a06-d0ce9048a742")
 	)
 	(segment
-		(start 139 58.2)
-		(end 136.7 58.2)
+		(start 138.05 59.075)
+		(end 138.05 59.775)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "Net-(U5-PB3)")
-		(uuid "78977001-a5d9-4094-b41e-e1281f677aca")
+		(uuid "53261dcf-8b53-43b8-966e-b99505f75ede")
+	)
+	(segment
+		(start 138.9 60.05)
+		(end 138.325 60.05)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "Net-(U5-PB3)")
+		(uuid "9b9bacfb-2d2d-470e-b3cb-9d954bc04f71")
+	)
+	(segment
+		(start 137.325 58.35)
+		(end 138.05 59.075)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "Net-(U5-PB3)")
+		(uuid "ac1ff06d-f914-4787-8850-605826f4f051")
 	)
 	(segment
 		(start 135.075 58.25)
@@ -12727,44 +12636,52 @@
 		(uuid "b98f0f8b-4099-42cf-a6f0-329aa01963b3")
 	)
 	(segment
-		(start 136.525 58.25)
-		(end 136.625 58.35)
+		(start 136.625 58.35)
+		(end 137.325 58.35)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "Net-(U5-PB3)")
-		(uuid "e82ffe39-704c-4b25-a13d-cc060860301d")
+		(uuid "d4298304-1cd4-4078-b157-cf27ab1ce961")
 	)
 	(segment
-		(start 132.575 59.575)
-		(end 135.7 59.575)
+		(start 137.125 59.125)
+		(end 136.140948 59.125)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "Net-(U5-PB2)")
-		(uuid "10ae0ac9-4be6-451d-bfbd-ce18f0a6216b")
+		(uuid "2c40937d-d82e-49af-ac70-73ca9862ac89")
+	)
+	(segment
+		(start 136.140948 59.125)
+		(end 135.7 59.565948)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "Net-(U5-PB2)")
+		(uuid "3e64ecd4-ee40-4e6b-a022-972843dbe5be")
 	)
 	(segment
 		(start 135.7 59.575)
-		(end 136.125 59.15)
+		(end 132.575 59.575)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "Net-(U5-PB2)")
-		(uuid "650badff-0271-4460-976f-7190c44691e2")
+		(uuid "69d68a93-e82c-43e9-aff5-3169decde5a4")
 	)
 	(segment
-		(start 136.125 59.15)
-		(end 137.1 59.15)
+		(start 137.475 59.475)
+		(end 137.125 59.125)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "Net-(U5-PB2)")
-		(uuid "71bd2378-8f7f-484d-985f-83479cdfb6ea")
+		(uuid "79c0f8c6-9ad4-45be-9185-14a02f9c02d2")
 	)
 	(segment
-		(start 137.1 59.15)
-		(end 137.65 58.6)
+		(start 138.15 60.45)
+		(end 137.475 59.775)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "Net-(U5-PB2)")
-		(uuid "7302e917-642a-47a6-8fab-b081a23e1cb8")
+		(uuid "7fbfcafd-e3ac-4241-8642-8ba333db7189")
 	)
 	(segment
 		(start 132.55 60.55)
@@ -12775,12 +12692,20 @@
 		(uuid "82cda999-1e7f-497b-9899-8a5413f527c9")
 	)
 	(segment
-		(start 137.65 58.6)
-		(end 139 58.6)
+		(start 137.475 59.775)
+		(end 137.475 59.475)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "Net-(U5-PB2)")
-		(uuid "88ea76a3-b05c-4d1c-8642-0ac1a1334873")
+		(uuid "c4cbfc1e-a395-4537-ab6a-4a701e627bc5")
+	)
+	(segment
+		(start 138.9 60.45)
+		(end 138.15 60.45)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "Net-(U5-PB2)")
+		(uuid "d7a00b45-1607-460b-b885-4ef618b7078f")
 	)
 	(segment
 		(start 132.55 58.275)
@@ -12799,36 +12724,28 @@
 		(uuid "0a39291c-b03e-499a-8aef-acf62b0d10a9")
 	)
 	(segment
-		(start 143.446585 62.646585)
+		(start 141.8 61.65)
+		(end 142.796585 62.646585)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "/RxD")
+		(uuid "90746cd2-2775-47c8-b74b-dc373afb126e")
+	)
+	(segment
+		(start 142.796585 62.646585)
 		(end 145.371765 62.646585)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "/RxD")
-		(uuid "0b0215b7-6774-4c0f-be35-07d050a01787")
+		(uuid "eaf6a58e-4586-4c5d-8aad-50e37c41a9c8")
 	)
 	(segment
-		(start 141.9 61.1)
-		(end 143.446585 62.646585)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "/RxD")
-		(uuid "2ea65079-bf9b-404c-87eb-0cf15fce3301")
-	)
-	(segment
-		(start 141.9 59.8)
-		(end 141.9 61.1)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "/RxD")
-		(uuid "b163e512-7e0c-4e0f-b004-37a9ee07311a")
-	)
-	(segment
-		(start 142.5 59.4)
-		(end 142.848696 59.748696)
+		(start 141.8 61.25)
+		(end 142.5 61.25)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "SW1")
-		(uuid "09656513-896b-401f-954e-25079e53a148")
+		(uuid "1152e7f8-451d-437b-b730-4e83118178b9")
 	)
 	(segment
 		(start 142.2 80.275)
@@ -12855,22 +12772,6 @@
 		(uuid "5acf36ca-fb0f-4e96-a13a-896eb60df3e2")
 	)
 	(segment
-		(start 141.9 59.4)
-		(end 142.5 59.4)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "SW1")
-		(uuid "82d49454-5d0c-4158-a854-ae73b49f2a36")
-	)
-	(segment
-		(start 142.848696 59.748696)
-		(end 142.848696 59.960986)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "SW1")
-		(uuid "a3aa29f9-83dd-497b-a99f-9ded6892fa5f")
-	)
-	(segment
 		(start 144 80.1)
 		(end 144.175 80.275)
 		(width 1)
@@ -12878,8 +12779,16 @@
 		(net "SW1")
 		(uuid "cc36c47b-d444-4dbe-99ab-387f4bcf3310")
 	)
+	(segment
+		(start 142.5 61.25)
+		(end 142.85 61.6)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "SW1")
+		(uuid "e17a95d6-9c2d-4c12-b6ac-3083b6a7d03b")
+	)
 	(via
-		(at 142.848696 59.960986)
+		(at 142.85 61.6)
 		(size 0.6)
 		(drill 0.3)
 		(layers "F.Cu" "B.Cu")
@@ -12895,7 +12804,23 @@
 			(prefer_zone_connections yes)
 		)
 		(net "SW1")
-		(uuid "f4996283-3c7c-447c-958a-e2b9769e71a4")
+		(uuid "6a3e4074-b633-4f45-a8e0-9a32865a8eed")
+	)
+	(segment
+		(start 142.848696 61.601304)
+		(end 142.848696 78.948696)
+		(width 0.2)
+		(layer "B.Cu")
+		(net "SW1")
+		(uuid "57f6d210-b4be-4f1a-aa0b-72ef3747a458")
+	)
+	(segment
+		(start 142.85 61.6)
+		(end 142.848696 61.601304)
+		(width 0.2)
+		(layer "B.Cu")
+		(net "SW1")
+		(uuid "9d83328c-9eaa-411b-a12e-d88587207cca")
 	)
 	(segment
 		(start 144 80.1)
@@ -12906,36 +12831,20 @@
 		(uuid "b5bc34d9-b4b6-4a45-8963-2fe78c95a77f")
 	)
 	(segment
-		(start 142.848696 78.948696)
-		(end 142.848696 59.960986)
-		(width 0.2)
-		(layer "B.Cu")
-		(net "SW1")
-		(uuid "e8ef9b80-be1a-42f3-8d8b-db860ad166ef")
-	)
-	(segment
-		(start 141.9 58.2)
-		(end 142.98 58.2)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "SW2")
-		(uuid "05722765-e979-41bf-ba1b-f4d04c47bc8e")
-	)
-	(segment
-		(start 142.98 58.2)
-		(end 144.68 56.5)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "SW2")
-		(uuid "52a3ca12-db54-4149-a7a9-5b79dff90289")
-	)
-	(segment
 		(start 144.855 56.675)
 		(end 144.68 56.5)
 		(width 1)
 		(layer "F.Cu")
 		(net "SW2")
 		(uuid "5627a94a-248a-4573-bb7f-5eb5fa7fca05")
+	)
+	(segment
+		(start 143.105 60.05)
+		(end 144.855 58.3)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "SW2")
+		(uuid "590cee20-3077-4b66-97b7-f8238698a669")
 	)
 	(segment
 		(start 144.68 56.5)
@@ -12970,20 +12879,20 @@
 		(uuid "ad710118-a5d8-4845-bb55-4a261c62929c")
 	)
 	(segment
+		(start 141.8 60.05)
+		(end 143.105 60.05)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "SW2")
+		(uuid "c0e9d6ae-3c9a-4c2a-a797-e13a7994da0a")
+	)
+	(segment
 		(start 144.855 58.3)
 		(end 144.855 56.675)
 		(width 1)
 		(layer "F.Cu")
 		(net "SW2")
 		(uuid "d4943b3f-7fda-474c-9c2d-eccdc52ced22")
-	)
-	(segment
-		(start 140.85 60.45)
-		(end 140.85 62.85)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "/UPDI")
-		(uuid "0c947295-eff9-4638-b560-b5e876562d34")
 	)
 	(segment
 		(start 143.4 75.7)
@@ -12994,12 +12903,12 @@
 		(uuid "26139553-df70-46eb-9ce5-b7d3ad5bf42a")
 	)
 	(segment
-		(start 140.85 62.85)
+		(start 140.75 62.75)
 		(end 143.4 65.4)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "/UPDI")
-		(uuid "27de7f55-08a0-4dd3-94ff-944ad951e266")
+		(uuid "2e0ad4df-a1ed-4a49-bf98-4886dda5b1f5")
 	)
 	(segment
 		(start 143.6 75.9)
@@ -13008,6 +12917,14 @@
 		(layer "F.Cu")
 		(net "/UPDI")
 		(uuid "5af6d8d8-e63a-4328-8fc8-5c685168d1fb")
+	)
+	(segment
+		(start 140.75 62.3)
+		(end 140.75 62.75)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "/UPDI")
+		(uuid "9f4386a3-7c83-4ff1-a338-253ceac14b8d")
 	)
 	(segment
 		(start 143.4 65.4)
@@ -13026,28 +12943,20 @@
 		(uuid "042dbf9b-47a1-424f-98af-faf246e93a54")
 	)
 	(segment
-		(start 141.25 60.45)
-		(end 141.25 62.35)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "/TxD")
-		(uuid "87f0c660-927f-451b-b96d-da98a63be0e8")
-	)
-	(segment
-		(start 141.25 62.35)
-		(end 143.546585 64.646585)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "/TxD")
-		(uuid "a89fc518-60bd-4083-be34-dbb7569fc057")
-	)
-	(segment
-		(start 143.546585 64.646585)
+		(start 143.496585 64.646585)
 		(end 145.371765 64.646585)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "/TxD")
-		(uuid "cb75749f-adf3-4391-a9e8-e488b87c1180")
+		(uuid "34023cc9-c9de-4288-a9cd-281d71274c65")
+	)
+	(segment
+		(start 141.15 62.3)
+		(end 143.496585 64.646585)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "/TxD")
+		(uuid "e519e0e7-408a-49fb-b68d-6f4139d365ac")
 	)
 	(segment
 		(start 113.7625 73.225)
@@ -13069,6 +12978,147 @@
 		(net "GND")
 		(layer "F.Cu")
 		(hatch none 0.1)
+		(priority 30012)
+		(attr
+			(teardrop
+				(type padvia)
+			)
+		)
+		(connect_pads yes
+			(clearance 0)
+		)
+		(min_thickness 0.0254)
+		(fill
+			(island_removal_mode 1)
+		)
+		(polygon
+			(pts
+				(xy 133.513349 64.694492) (xy 133.230508 64.411651) (xy 133.108579 64.533579) (xy 133.05 64.675)
+				(xy 132.952567 65.060842) (xy 133.25 65.103567) (xy 133.547433 65.060842) (xy 133.45 64.675)
+			)
+		)
+	)
+	(zone
+		(net "GND")
+		(layer "F.Cu")
+		(hatch none 0.1)
+		(priority 30017)
+		(attr
+			(teardrop
+				(type padvia)
+			)
+		)
+		(connect_pads yes
+			(clearance 0)
+		)
+		(min_thickness 0.0254)
+		(fill
+			(island_removal_mode 1)
+		)
+		(polygon
+			(pts
+				(xy 144.322433 61.475) (xy 144.322433 61.275) (xy 143.839805 61.097836) (xy 143.721433 61.375) (xy 143.839805 61.652164)
+			)
+		)
+	)
+	(zone
+		(net "GND")
+		(layer "F.Cu")
+		(hatch none 0.1)
+		(priority 30028)
+		(attr
+			(teardrop
+				(type padvia)
+			)
+		)
+		(connect_pads yes
+			(clearance 0)
+		)
+		(min_thickness 0.0254)
+		(fill
+			(island_removal_mode 1)
+		)
+		(polygon
+			(pts
+				(xy 132.477567 56.475) (xy 132.477567 56.675) (xy 132.960195 56.852164) (xy 133.078567 56.575) (xy 132.960195 56.297836)
+			)
+		)
+	)
+	(zone
+		(net "GND")
+		(layer "F.Cu")
+		(hatch none 0.1)
+		(priority 30015)
+		(attr
+			(teardrop
+				(type padvia)
+			)
+		)
+		(connect_pads yes
+			(clearance 0)
+		)
+		(min_thickness 0.0254)
+		(fill
+			(island_removal_mode 1)
+		)
+		(polygon
+			(pts
+				(xy 124.85 75.152567) (xy 124.65 75.152567) (xy 124.472836 75.635195) (xy 124.75 75.753567) (xy 125.027164 75.635195)
+			)
+		)
+	)
+	(zone
+		(net "+BATT")
+		(layer "F.Cu")
+		(hatch none 0.1)
+		(priority 30005)
+		(attr
+			(teardrop
+				(type padvia)
+			)
+		)
+		(connect_pads yes
+			(clearance 0)
+		)
+		(min_thickness 0.0254)
+		(fill
+			(island_removal_mode 1)
+		)
+		(polygon
+			(pts
+				(xy 122.526922 59.617975) (xy 122.880475 59.264422) (xy 122.538006 58.817372) (xy 122.278728 59.016228)
+				(xy 122.117372 59.238006)
+			)
+		)
+	)
+	(zone
+		(net "PA5")
+		(layer "F.Cu")
+		(hatch none 0.1)
+		(priority 30040)
+		(attr
+			(teardrop
+				(type padvia)
+			)
+		)
+		(connect_pads yes
+			(clearance 0)
+		)
+		(min_thickness 0.0254)
+		(fill
+			(island_removal_mode 1)
+		)
+		(polygon
+			(pts
+				(xy 142.556841 57.001738) (xy 142.698262 57.143159) (xy 143.164805 56.927164) (xy 143.052522 56.647478)
+				(xy 142.772836 56.535195)
+			)
+		)
+	)
+	(zone
+		(net "GND")
+		(layer "F.Cu")
+		(hatch none 0.1)
 		(priority 30029)
 		(attr
 			(teardrop
@@ -13084,7 +13134,30 @@
 		)
 		(polygon
 			(pts
-				(xy 131.152567 75.65) (xy 131.152567 75.85) (xy 131.635195 76.027164) (xy 131.753567 75.75) (xy 131.635195 75.472836)
+				(xy 128.875 57.172433) (xy 129.075 57.172433) (xy 129.252164 56.689805) (xy 128.975 56.571433) (xy 128.697836 56.689805)
+			)
+		)
+	)
+	(zone
+		(net "GND")
+		(layer "F.Cu")
+		(hatch none 0.1)
+		(priority 30036)
+		(attr
+			(teardrop
+				(type padvia)
+			)
+		)
+		(connect_pads yes
+			(clearance 0)
+		)
+		(min_thickness 0.0254)
+		(fill
+			(island_removal_mode 1)
+		)
+		(polygon
+			(pts
+				(xy 131.225 60.377567) (xy 131.025 60.377567) (xy 130.847836 60.860195) (xy 131.125 60.978567) (xy 131.402164 60.860195)
 			)
 		)
 	)
@@ -13115,7 +13188,7 @@
 		(net "GND")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30034)
+		(priority 30000)
 		(attr
 			(teardrop
 				(type padvia)
@@ -13130,8 +13203,78 @@
 		)
 		(polygon
 			(pts
-				(xy 124.398262 75.256841) (xy 124.256841 75.398262) (xy 124.472836 75.864805) (xy 124.752522 75.752522)
-				(xy 124.864805 75.472836)
+				(xy 123.844528 61.65) (xy 123.844528 61.15) (xy 123.289158 61.052567) (xy 123.243528 61.4) (xy 123.210842 61.647433)
+			)
+		)
+	)
+	(zone
+		(net "Net-(Q4B-C2)")
+		(layer "F.Cu")
+		(hatch none 0.1)
+		(priority 30048)
+		(attr
+			(teardrop
+				(type padvia)
+			)
+		)
+		(connect_pads yes
+			(clearance 0)
+		)
+		(min_thickness 0.0254)
+		(fill
+			(island_removal_mode 1)
+		)
+		(polygon
+			(pts
+				(xy 140.45 63.026831) (xy 140.25 63.026831) (xy 140.25 63.2) (xy 140.279289 63.270711) (xy 140.372836 63.614805)
+				(xy 140.652522 63.502522) (xy 140.764805 63.222836) (xy 140.420711 63.129289)
+			)
+		)
+	)
+	(zone
+		(net "+BATT")
+		(layer "F.Cu")
+		(hatch none 0.1)
+		(priority 30031)
+		(attr
+			(teardrop
+				(type padvia)
+			)
+		)
+		(connect_pads yes
+			(clearance 0)
+		)
+		(min_thickness 0.0254)
+		(fill
+			(island_removal_mode 1)
+		)
+		(polygon
+			(pts
+				(xy 143.052567 60.35) (xy 143.052567 60.55) (xy 143.535195 60.727164) (xy 143.653567 60.45) (xy 143.535195 60.172836)
+			)
+		)
+	)
+	(zone
+		(net "GND")
+		(layer "F.Cu")
+		(hatch none 0.1)
+		(priority 30046)
+		(attr
+			(teardrop
+				(type padvia)
+			)
+		)
+		(connect_pads yes
+			(clearance 0)
+		)
+		(min_thickness 0.0254)
+		(fill
+			(island_removal_mode 1)
+		)
+		(polygon
+			(pts
+				(xy 132.347433 75.85) (xy 132.347433 75.65) (xy 132.25 75.65) (xy 131.864805 75.472836) (xy 131.746433 75.75)
+				(xy 131.864805 76.027164) (xy 132.25 75.85)
 			)
 		)
 	)
@@ -13159,10 +13302,10 @@
 		)
 	)
 	(zone
-		(net "+BATT")
+		(net "GND")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30043)
+		(priority 30018)
 		(attr
 			(teardrop
 				(type padvia)
@@ -13177,8 +13320,7 @@
 		)
 		(polygon
 			(pts
-				(xy 143.747601 58.980275) (xy 143.889022 58.838854) (xy 143.897433 58.439158) (xy 143.393341 58.484594)
-				(xy 143.361994 58.582628)
+				(xy 124.152567 75.65) (xy 124.152567 75.85) (xy 124.635195 76.027164) (xy 124.753567 75.75) (xy 124.635195 75.472836)
 			)
 		)
 	)
@@ -13186,126 +13328,7 @@
 		(net "Net-(Q4A-C1)")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30047)
-		(attr
-			(teardrop
-				(type padvia)
-			)
-		)
-		(connect_pads yes
-			(clearance 0)
-		)
-		(min_thickness 0.0254)
-		(fill
-			(island_removal_mode 1)
-		)
-		(polygon
-			(pts
-				(xy 140.12071 61.330669) (xy 139.979289 61.189248) (xy 139.928705 61.239831) (xy 139.999416 61.210542)
-				(xy 139.77022 61.072536) (xy 139.584025 61.310542) (xy 139.77022 61.548548) (xy 139.999416 61.410542)
-				(xy 140.070127 61.381253)
-			)
-		)
-	)
-	(zone
-		(net "GND")
-		(layer "F.Cu")
-		(hatch none 0.1)
-		(priority 30042)
-		(attr
-			(teardrop
-				(type padvia)
-			)
-		)
-		(connect_pads yes
-			(clearance 0)
-		)
-		(min_thickness 0.0254)
-		(fill
-			(island_removal_mode 1)
-		)
-		(polygon
-			(pts
-				(xy 132.347433 75.85) (xy 132.347433 75.65) (xy 132.25 75.65) (xy 131.864805 75.472836) (xy 131.746433 75.75)
-				(xy 131.864805 76.027164) (xy 132.25 75.85)
-			)
-		)
-	)
-	(zone
-		(net "VDD")
-		(layer "F.Cu")
-		(hatch none 0.1)
-		(priority 30037)
-		(attr
-			(teardrop
-				(type padvia)
-			)
-		)
-		(connect_pads yes
-			(clearance 0)
-		)
-		(min_thickness 0.0254)
-		(fill
-			(island_removal_mode 1)
-		)
-		(polygon
-			(pts
-				(xy 135.14575 69.51283) (xy 135.28717 69.65425) (xy 135.320711 69.620711) (xy 135.35 69.55) (xy 135.527164 69.114805)
-				(xy 135.25 68.996433) (xy 134.972836 69.114805) (xy 135.15 69.55) (xy 135.179289 69.479289)
-			)
-		)
-	)
-	(zone
-		(net "VDD")
-		(layer "F.Cu")
-		(hatch none 0.1)
-		(priority 30009)
-		(attr
-			(teardrop
-				(type padvia)
-			)
-		)
-		(connect_pads yes
-			(clearance 0)
-		)
-		(min_thickness 0.0254)
-		(fill
-			(island_removal_mode 1)
-		)
-		(polygon
-			(pts
-				(xy 135.45 68.402567) (xy 135.05 68.402567) (xy 134.952567 68.960842) (xy 135.25 69.003567) (xy 135.547433 68.960842)
-			)
-		)
-	)
-	(zone
-		(net "GND")
-		(layer "F.Cu")
-		(hatch none 0.1)
-		(priority 30039)
-		(attr
-			(teardrop
-				(type padvia)
-			)
-		)
-		(connect_pads yes
-			(clearance 0)
-		)
-		(min_thickness 0.0254)
-		(fill
-			(island_removal_mode 1)
-		)
-		(polygon
-			(pts
-				(xy 120.65 75.155472) (xy 120.45 75.155472) (xy 120.3 75.526393) (xy 120.55 75.756472) (xy 120.8 75.75)
-			)
-		)
-	)
-	(zone
-		(net "Net-(Q4A-C1)")
-		(layer "F.Cu")
-		(hatch none 0.1)
-		(priority 30026)
+		(priority 30027)
 		(attr
 			(teardrop
 				(type padvia)
@@ -13328,7 +13351,7 @@
 		(net "GND")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30030)
+		(priority 30045)
 		(attr
 			(teardrop
 				(type padvia)
@@ -13343,216 +13366,7 @@
 		)
 		(polygon
 			(pts
-				(xy 117.65 75.097433) (xy 117.85 75.097433) (xy 118.027164 74.614805) (xy 117.75 74.496433) (xy 117.472836 74.614805)
-			)
-		)
-	)
-	(zone
-		(net "GND")
-		(layer "F.Cu")
-		(hatch none 0.1)
-		(priority 30025)
-		(attr
-			(teardrop
-				(type padvia)
-			)
-		)
-		(connect_pads yes
-			(clearance 0)
-		)
-		(min_thickness 0.0254)
-		(fill
-			(island_removal_mode 1)
-		)
-		(polygon
-			(pts
-				(xy 137.152567 75.65) (xy 137.152567 75.85) (xy 137.635195 76.027164) (xy 137.753567 75.75) (xy 137.635195 75.472836)
-			)
-		)
-	)
-	(zone
-		(net "GND")
-		(layer "F.Cu")
-		(hatch none 0.1)
-		(priority 30028)
-		(attr
-			(teardrop
-				(type padvia)
-			)
-		)
-		(connect_pads yes
-			(clearance 0)
-		)
-		(min_thickness 0.0254)
-		(fill
-			(island_removal_mode 1)
-		)
-		(polygon
-			(pts
-				(xy 128.875 57.172433) (xy 129.075 57.172433) (xy 129.252164 56.689805) (xy 128.975 56.571433) (xy 128.697836 56.689805)
-			)
-		)
-	)
-	(zone
-		(net "GND")
-		(layer "F.Cu")
-		(hatch none 0.1)
-		(priority 30031)
-		(attr
-			(teardrop
-				(type padvia)
-			)
-		)
-		(connect_pads yes
-			(clearance 0)
-		)
-		(min_thickness 0.0254)
-		(fill
-			(island_removal_mode 1)
-		)
-		(polygon
-			(pts
-				(xy 128.347433 75.85) (xy 128.347433 75.65) (xy 127.864805 75.472836) (xy 127.746433 75.75) (xy 127.864805 76.027164)
-			)
-		)
-	)
-	(zone
-		(net "GND")
-		(layer "F.Cu")
-		(hatch none 0.1)
-		(priority 30000)
-		(attr
-			(teardrop
-				(type padvia)
-			)
-		)
-		(connect_pads yes
-			(clearance 0)
-		)
-		(min_thickness 0.0254)
-		(fill
-			(island_removal_mode 1)
-		)
-		(polygon
-			(pts
-				(xy 123.844528 61.65) (xy 123.844528 61.15) (xy 123.289158 61.052567) (xy 123.243528 61.4) (xy 123.210842 61.647433)
-			)
-		)
-	)
-	(zone
-		(net "VDD")
-		(layer "F.Cu")
-		(hatch none 0.1)
-		(priority 30015)
-		(attr
-			(teardrop
-				(type padvia)
-			)
-		)
-		(connect_pads yes
-			(clearance 0)
-		)
-		(min_thickness 0.0254)
-		(fill
-			(island_removal_mode 1)
-		)
-		(polygon
-			(pts
-				(xy 132.274171 69.603968) (xy 132.474171 69.603968) (xy 132.651335 69.12134) (xy 132.374171 69.002968)
-				(xy 132.097007 69.12134)
-			)
-		)
-	)
-	(zone
-		(net "GND")
-		(layer "F.Cu")
-		(hatch none 0.1)
-		(priority 30022)
-		(attr
-			(teardrop
-				(type padvia)
-			)
-		)
-		(connect_pads yes
-			(clearance 0)
-		)
-		(min_thickness 0.0254)
-		(fill
-			(island_removal_mode 1)
-		)
-		(polygon
-			(pts
-				(xy 125.347433 75.85) (xy 125.347433 75.65) (xy 124.864805 75.472836) (xy 124.746433 75.75) (xy 124.864805 76.027164)
-			)
-		)
-	)
-	(zone
-		(net "GND")
-		(layer "F.Cu")
-		(hatch none 0.1)
-		(priority 30027)
-		(attr
-			(teardrop
-				(type padvia)
-			)
-		)
-		(connect_pads yes
-			(clearance 0)
-		)
-		(min_thickness 0.0254)
-		(fill
-			(island_removal_mode 1)
-		)
-		(polygon
-			(pts
-				(xy 132.477567 56.475) (xy 132.477567 56.675) (xy 132.960195 56.852164) (xy 133.078567 56.575) (xy 132.960195 56.297836)
-			)
-		)
-	)
-	(zone
-		(net "VDD")
-		(layer "F.Cu")
-		(hatch none 0.1)
-		(priority 30033)
-		(attr
-			(teardrop
-				(type padvia)
-			)
-		)
-		(connect_pads yes
-			(clearance 0)
-		)
-		(min_thickness 0.0254)
-		(fill
-			(island_removal_mode 1)
-		)
-		(polygon
-			(pts
-				(xy 126.848262 66.606841) (xy 126.706841 66.748262) (xy 126.922836 67.214805) (xy 127.202522 67.102522)
-				(xy 127.314805 66.822836)
-			)
-		)
-	)
-	(zone
-		(net "GND")
-		(layer "F.Cu")
-		(hatch none 0.1)
-		(priority 30023)
-		(attr
-			(teardrop
-				(type padvia)
-			)
-		)
-		(connect_pads yes
-			(clearance 0)
-		)
-		(min_thickness 0.0254)
-		(fill
-			(island_removal_mode 1)
-		)
-		(polygon
-			(pts
-				(xy 127.152567 75.65) (xy 127.152567 75.85) (xy 127.635195 76.027164) (xy 127.753567 75.75) (xy 127.635195 75.472836)
+				(xy 117.9 73.905472) (xy 117.7 73.905472) (xy 117.55 74.276393) (xy 117.8 74.506472) (xy 118.05 74.5)
 			)
 		)
 	)
@@ -13580,10 +13394,10 @@
 		)
 	)
 	(zone
-		(net "GND")
+		(net "PB4")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30017)
+		(priority 30033)
 		(attr
 			(teardrop
 				(type padvia)
@@ -13598,30 +13412,7 @@
 		)
 		(polygon
 			(pts
-				(xy 131.85 75.152567) (xy 131.65 75.152567) (xy 131.472836 75.635195) (xy 131.75 75.753567) (xy 132.027164 75.635195)
-			)
-		)
-	)
-	(zone
-		(net "GND")
-		(layer "F.Cu")
-		(hatch none 0.1)
-		(priority 30032)
-		(attr
-			(teardrop
-				(type padvia)
-			)
-		)
-		(connect_pads yes
-			(clearance 0)
-		)
-		(min_thickness 0.0254)
-		(fill
-			(island_removal_mode 1)
-		)
-		(polygon
-			(pts
-				(xy 131.225 60.377567) (xy 131.025 60.377567) (xy 130.847836 60.860195) (xy 131.125 60.978567) (xy 131.402164 60.860195)
+				(xy 137.097433 56.775) (xy 137.097433 56.575) (xy 136.614805 56.397836) (xy 136.496433 56.675) (xy 136.614805 56.952164)
 			)
 		)
 	)
@@ -13644,12 +13435,12 @@
 		)
 		(polygon
 			(pts
-				(xy 135.977567 56.575) (xy 135.977567 56.775) (xy 136.460195 56.952164) (xy 136.578567 56.675) (xy 136.460195 56.397836)
+				(xy 135.902567 56.575) (xy 135.902567 56.775) (xy 136.385195 56.952164) (xy 136.503567 56.675) (xy 136.385195 56.397836)
 			)
 		)
 	)
 	(zone
-		(net "Net-(Q4B-C2)")
+		(net "VDD")
 		(layer "F.Cu")
 		(hatch none 0.1)
 		(priority 30044)
@@ -13667,8 +13458,7 @@
 		)
 		(polygon
 			(pts
-				(xy 128.9625 59.261298) (xy 128.7625 59.261298) (xy 128.7625 59.4875) (xy 128.791789 59.558211)
-				(xy 128.827567 59.789158) (xy 129.127522 59.752522) (xy 129.164158 59.452567) (xy 128.933211 59.416789)
+				(xy 129.15 67.694528) (xy 129.35 67.694528) (xy 129.5 67.1) (xy 129.25 67.093528) (xy 129 67.323607)
 			)
 		)
 	)
@@ -13676,7 +13466,30 @@
 		(net "GND")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30035)
+		(priority 30043)
+		(attr
+			(teardrop
+				(type padvia)
+			)
+		)
+		(connect_pads yes
+			(clearance 0)
+		)
+		(min_thickness 0.0254)
+		(fill
+			(island_removal_mode 1)
+		)
+		(polygon
+			(pts
+				(xy 120.65 75.155472) (xy 120.45 75.155472) (xy 120.3 75.526393) (xy 120.55 75.756472) (xy 120.8 75.75)
+			)
+		)
+	)
+	(zone
+		(net "GND")
+		(layer "F.Cu")
+		(hatch none 0.1)
+		(priority 30037)
 		(attr
 			(teardrop
 				(type padvia)
@@ -13700,7 +13513,7 @@
 		(net "VDD")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30040)
+		(priority 30009)
 		(attr
 			(teardrop
 				(type padvia)
@@ -13715,7 +13528,53 @@
 		)
 		(polygon
 			(pts
-				(xy 129.15 67.694528) (xy 129.35 67.694528) (xy 129.5 67.1) (xy 129.25 67.093528) (xy 129 67.323607)
+				(xy 135.45 68.402567) (xy 135.05 68.402567) (xy 134.952567 68.960842) (xy 135.25 69.003567) (xy 135.547433 68.960842)
+			)
+		)
+	)
+	(zone
+		(net "VDD")
+		(layer "F.Cu")
+		(hatch none 0.1)
+		(priority 30022)
+		(attr
+			(teardrop
+				(type padvia)
+			)
+		)
+		(connect_pads yes
+			(clearance 0)
+		)
+		(min_thickness 0.0254)
+		(fill
+			(island_removal_mode 1)
+		)
+		(polygon
+			(pts
+				(xy 130.9 67.697433) (xy 131.1 67.697433) (xy 131.277164 67.214805) (xy 131 67.096433) (xy 130.722836 67.214805)
+			)
+		)
+	)
+	(zone
+		(net "+BATT")
+		(layer "F.Cu")
+		(hatch none 0.1)
+		(priority 30020)
+		(attr
+			(teardrop
+				(type padvia)
+			)
+		)
+		(connect_pads yes
+			(clearance 0)
+		)
+		(min_thickness 0.0254)
+		(fill
+			(island_removal_mode 1)
+		)
+		(polygon
+			(pts
+				(xy 144.247433 60.55) (xy 144.247433 60.35) (xy 143.764805 60.172836) (xy 143.646433 60.45) (xy 143.764805 60.727164)
 			)
 		)
 	)
@@ -13723,7 +13582,7 @@
 		(net "GND")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30007)
+		(priority 30039)
 		(attr
 			(teardrop
 				(type padvia)
@@ -13738,8 +13597,122 @@
 		)
 		(polygon
 			(pts
-				(xy 127.35 55.431748) (xy 127.85 55.431748) (xy 127.85 55.4) (xy 127.776777 55.223223) (xy 127.438006 54.817372)
-				(xy 127.197478 54.997478) (xy 127.017372 55.238006) (xy 127.423223 55.576777) (xy 127.35 55.4)
+				(xy 143.373262 60.881841) (xy 143.231841 61.023262) (xy 143.447836 61.489805) (xy 143.727522 61.377522)
+				(xy 143.839805 61.097836)
+			)
+		)
+	)
+	(zone
+		(net "VDD")
+		(layer "F.Cu")
+		(hatch none 0.1)
+		(priority 30042)
+		(attr
+			(teardrop
+				(type padvia)
+			)
+		)
+		(connect_pads yes
+			(clearance 0)
+		)
+		(min_thickness 0.0254)
+		(fill
+			(island_removal_mode 1)
+		)
+		(polygon
+			(pts
+				(xy 135.14575 69.51283) (xy 135.28717 69.65425) (xy 135.320711 69.620711) (xy 135.35 69.55) (xy 135.527164 69.114805)
+				(xy 135.25 68.996433) (xy 134.972836 69.114805) (xy 135.15 69.55) (xy 135.179289 69.479289)
+			)
+		)
+	)
+	(zone
+		(net "GND")
+		(layer "F.Cu")
+		(hatch none 0.1)
+		(priority 30023)
+		(attr
+			(teardrop
+				(type padvia)
+			)
+		)
+		(connect_pads yes
+			(clearance 0)
+		)
+		(min_thickness 0.0254)
+		(fill
+			(island_removal_mode 1)
+		)
+		(polygon
+			(pts
+				(xy 125.347433 75.85) (xy 125.347433 75.65) (xy 124.864805 75.472836) (xy 124.746433 75.75) (xy 124.864805 76.027164)
+			)
+		)
+	)
+	(zone
+		(net "GND")
+		(layer "F.Cu")
+		(hatch none 0.1)
+		(priority 30024)
+		(attr
+			(teardrop
+				(type padvia)
+			)
+		)
+		(connect_pads yes
+			(clearance 0)
+		)
+		(min_thickness 0.0254)
+		(fill
+			(island_removal_mode 1)
+		)
+		(polygon
+			(pts
+				(xy 127.152567 75.65) (xy 127.152567 75.85) (xy 127.635195 76.027164) (xy 127.753567 75.75) (xy 127.635195 75.472836)
+			)
+		)
+	)
+	(zone
+		(net "GND")
+		(layer "F.Cu")
+		(hatch none 0.1)
+		(priority 30030)
+		(attr
+			(teardrop
+				(type padvia)
+			)
+		)
+		(connect_pads yes
+			(clearance 0)
+		)
+		(min_thickness 0.0254)
+		(fill
+			(island_removal_mode 1)
+		)
+		(polygon
+			(pts
+				(xy 131.152567 75.65) (xy 131.152567 75.85) (xy 131.635195 76.027164) (xy 131.753567 75.75) (xy 131.635195 75.472836)
+			)
+		)
+	)
+	(zone
+		(net "GND")
+		(layer "F.Cu")
+		(uuid "91db7cb0-3f4e-4a24-8b2e-66ce3f5f9559")
+		(hatch edge 0.5)
+		(priority 1)
+		(connect_pads
+			(clearance 0.3)
+		)
+		(min_thickness 0.25)
+		(fill
+			(thermal_gap 0.5)
+			(thermal_bridge_width 0.5)
+			(island_removal_mode 0)
+		)
+		(polygon
+			(pts
+				(xy 118.275095 70.950824) (xy 141.549991 70.924375) (xy 141.650018 78.026247) (xy 118.325078 77.973356)
 			)
 		)
 	)
@@ -13768,98 +13741,7 @@
 		)
 	)
 	(zone
-		(net "GND")
-		(layer "F.Cu")
-		(hatch none 0.1)
-		(priority 30016)
-		(attr
-			(teardrop
-				(type padvia)
-			)
-		)
-		(connect_pads yes
-			(clearance 0)
-		)
-		(min_thickness 0.0254)
-		(fill
-			(island_removal_mode 1)
-		)
-		(polygon
-			(pts
-				(xy 124.85 75.152567) (xy 124.65 75.152567) (xy 124.472836 75.635195) (xy 124.75 75.753567) (xy 125.027164 75.635195)
-			)
-		)
-	)
-	(zone
-		(net "SW1")
-		(layer "F.Cu")
-		(hatch none 0.1)
-		(priority 30048)
-		(attr
-			(teardrop
-				(type padvia)
-			)
-		)
-		(connect_pads yes
-			(clearance 0)
-		)
-		(min_thickness 0.0254)
-		(fill
-			(island_removal_mode 1)
-		)
-		(polygon
-			(pts
-				(xy 142.63185 59.390429) (xy 142.490429 59.53185) (xy 142.636722 59.748696) (xy 142.98611 59.88611)
-				(xy 143.060828 59.748854)
-			)
-		)
-	)
-	(zone
-		(net "GND")
-		(layer "F.Cu")
-		(hatch none 0.1)
-		(priority 30024)
-		(attr
-			(teardrop
-				(type padvia)
-			)
-		)
-		(connect_pads yes
-			(clearance 0)
-		)
-		(min_thickness 0.0254)
-		(fill
-			(island_removal_mode 1)
-		)
-		(polygon
-			(pts
-				(xy 138.347433 75.85) (xy 138.347433 75.65) (xy 137.864805 75.472836) (xy 137.746433 75.75) (xy 137.864805 76.027164)
-			)
-		)
-	)
-	(zone
-		(net "GND")
-		(layer "F.Cu")
-		(uuid "91db7cb0-3f4e-4a24-8b2e-66ce3f5f9559")
-		(hatch edge 0.5)
-		(priority 1)
-		(connect_pads
-			(clearance 0.3)
-		)
-		(min_thickness 0.25)
-		(fill
-			(thermal_gap 0.5)
-			(thermal_bridge_width 0.5)
-			(island_removal_mode 0)
-		)
-		(polygon
-			(pts
-				(xy 118.275095 70.950824) (xy 141.549991 70.924375) (xy 141.650018 78.026247) (xy 118.325078 77.973356)
-			)
-		)
-	)
-	(zone
-		(net "+BATT")
+		(net "VDD")
 		(layer "F.Cu")
 		(hatch none 0.1)
 		(priority 30038)
@@ -13877,7 +13759,8 @@
 		)
 		(polygon
 			(pts
-				(xy 143.079366 58.5) (xy 143.079366 58.7) (xy 143.639158 58.697433) (xy 143.680366 58.6) (xy 143.417372 58.161994)
+				(xy 126.848262 66.606841) (xy 126.706841 66.748262) (xy 126.922836 67.214805) (xy 127.202522 67.102522)
+				(xy 127.314805 66.822836)
 			)
 		)
 	)
@@ -13885,7 +13768,7 @@
 		(net "GND")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30012)
+		(priority 30035)
 		(attr
 			(teardrop
 				(type padvia)
@@ -13900,171 +13783,7 @@
 		)
 		(polygon
 			(pts
-				(xy 133.513349 64.694492) (xy 133.230508 64.411651) (xy 133.108579 64.533579) (xy 133.05 64.675)
-				(xy 132.952567 65.060842) (xy 133.25 65.103567) (xy 133.547433 65.060842) (xy 133.45 64.675)
-			)
-		)
-	)
-	(zone
-		(net "+BATT")
-		(layer "F.Cu")
-		(hatch none 0.1)
-		(priority 30005)
-		(attr
-			(teardrop
-				(type padvia)
-			)
-		)
-		(connect_pads yes
-			(clearance 0)
-		)
-		(min_thickness 0.0254)
-		(fill
-			(island_removal_mode 1)
-		)
-		(polygon
-			(pts
-				(xy 122.526922 59.617975) (xy 122.880475 59.264422) (xy 122.538006 58.817372) (xy 122.278728 59.016228)
-				(xy 122.117372 59.238006)
-			)
-		)
-	)
-	(zone
-		(net "GND")
-		(layer "F.Cu")
-		(hatch none 0.1)
-		(priority 30008)
-		(attr
-			(teardrop
-				(type padvia)
-			)
-		)
-		(connect_pads yes
-			(clearance 0)
-		)
-		(min_thickness 0.0254)
-		(fill
-			(island_removal_mode 1)
-		)
-		(polygon
-			(pts
-				(xy 133.05 66.997433) (xy 133.45 66.997433) (xy 133.547433 66.439158) (xy 133.25 66.396433) (xy 132.952567 66.439158)
-			)
-		)
-	)
-	(zone
-		(net "/LiPo 1")
-		(layer "F.Cu")
-		(hatch none 0.1)
-		(priority 30003)
-		(attr
-			(teardrop
-				(type padvia)
-			)
-		)
-		(connect_pads yes
-			(clearance 0)
-		)
-		(min_thickness 0.0254)
-		(fill
-			(island_removal_mode 1)
-		)
-		(polygon
-			(pts
-				(xy 126.202567 56.75) (xy 126.202567 57.25) (xy 126.760842 57.297433) (xy 126.803567 57) (xy 126.760842 56.702567)
-			)
-		)
-	)
-	(zone
-		(net "GND")
-		(layer "F.Cu")
-		(hatch none 0.1)
-		(priority 30002)
-		(attr
-			(teardrop
-				(type padvia)
-			)
-		)
-		(connect_pads yes
-			(clearance 0)
-		)
-		(min_thickness 0.0254)
-		(fill
-			(island_removal_mode 1)
-		)
-		(polygon
-			(pts
-				(xy 126.602567 54.75) (xy 126.602567 55.25) (xy 127.160842 55.297433) (xy 127.203567 55) (xy 127.160842 54.702567)
-			)
-		)
-	)
-	(zone
-		(net "GND")
-		(layer "F.Cu")
-		(hatch none 0.1)
-		(priority 30020)
-		(attr
-			(teardrop
-				(type padvia)
-			)
-		)
-		(connect_pads yes
-			(clearance 0)
-		)
-		(min_thickness 0.0254)
-		(fill
-			(island_removal_mode 1)
-		)
-		(polygon
-			(pts
-				(xy 133.15 55.977567) (xy 132.95 55.977567) (xy 132.797836 56.460195) (xy 133.05 56.578567) (xy 133.352164 56.460195)
-			)
-		)
-	)
-	(zone
-		(net "VDD")
-		(layer "F.Cu")
-		(hatch none 0.1)
-		(priority 30021)
-		(attr
-			(teardrop
-				(type padvia)
-			)
-		)
-		(connect_pads yes
-			(clearance 0)
-		)
-		(min_thickness 0.0254)
-		(fill
-			(island_removal_mode 1)
-		)
-		(polygon
-			(pts
-				(xy 130.9 67.697433) (xy 131.1 67.697433) (xy 131.277164 67.214805) (xy 131 67.096433) (xy 130.722836 67.214805)
-			)
-		)
-	)
-	(zone
-		(net "PA5")
-		(layer "F.Cu")
-		(hatch none 0.1)
-		(priority 30036)
-		(attr
-			(teardrop
-				(type padvia)
-			)
-		)
-		(connect_pads yes
-			(clearance 0)
-		)
-		(min_thickness 0.0254)
-		(fill
-			(island_removal_mode 1)
-		)
-		(polygon
-			(pts
-				(xy 142.523262 56.706841) (xy 142.381841 56.848262) (xy 142.597836 57.314805) (xy 142.877522 57.202522)
-				(xy 142.989805 56.922836)
+				(xy 128.347433 75.85) (xy 128.347433 75.65) (xy 127.864805 75.472836) (xy 127.746433 75.75) (xy 127.864805 76.027164)
 			)
 		)
 	)
@@ -14072,7 +13791,7 @@
 		(net "Net-(Q4B-C2)")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30046)
+		(priority 30049)
 		(attr
 			(teardrop
 				(type padvia)
@@ -14087,54 +13806,8 @@
 		)
 		(polygon
 			(pts
-				(xy 140.55 61.40612) (xy 140.35 61.40612) (xy 140.379289 61.579289) (xy 140.160842 61.602567) (xy 140.197478 61.902522)
-				(xy 140.497433 61.939158) (xy 140.520711 61.720711) (xy 140.55 61.65)
-			)
-		)
-	)
-	(zone
-		(net "GND")
-		(layer "F.Cu")
-		(hatch none 0.1)
-		(priority 30018)
-		(attr
-			(teardrop
-				(type padvia)
-			)
-		)
-		(connect_pads yes
-			(clearance 0)
-		)
-		(min_thickness 0.0254)
-		(fill
-			(island_removal_mode 1)
-		)
-		(polygon
-			(pts
-				(xy 124.152567 75.65) (xy 124.152567 75.85) (xy 124.635195 76.027164) (xy 124.753567 75.75) (xy 124.635195 75.472836)
-			)
-		)
-	)
-	(zone
-		(net "PB4")
-		(layer "F.Cu")
-		(hatch none 0.1)
-		(priority 30014)
-		(attr
-			(teardrop
-				(type padvia)
-			)
-		)
-		(connect_pads yes
-			(clearance 0)
-		)
-		(min_thickness 0.0254)
-		(fill
-			(island_removal_mode 1)
-		)
-		(polygon
-			(pts
-				(xy 137.172433 56.775) (xy 137.172433 56.575) (xy 136.689805 56.397836) (xy 136.571433 56.675) (xy 136.689805 56.952164)
+				(xy 128.9625 59.261298) (xy 128.7625 59.261298) (xy 128.7625 59.4875) (xy 128.791789 59.558211)
+				(xy 128.827567 59.789158) (xy 129.127522 59.752522) (xy 129.164158 59.452567) (xy 128.933211 59.416789)
 			)
 		)
 	)
@@ -14157,31 +13830,8 @@
 		)
 		(polygon
 			(pts
-				(xy 117.9 73.905472) (xy 117.7 73.905472) (xy 117.55 74.276393) (xy 117.8 74.506472) (xy 118.05 74.5)
-			)
-		)
-	)
-	(zone
-		(net "GND")
-		(layer "F.Cu")
-		(hatch none 0.1)
-		(priority 30045)
-		(attr
-			(teardrop
-				(type padvia)
-			)
-		)
-		(connect_pads yes
-			(clearance 0)
-		)
-		(min_thickness 0.0254)
-		(fill
-			(island_removal_mode 1)
-		)
-		(polygon
-			(pts
-				(xy 134.68112 60.45) (xy 134.68112 60.65) (xy 134.854289 60.620711) (xy 134.877567 60.839158) (xy 135.177522 60.802522)
-				(xy 135.214158 60.502567) (xy 134.995711 60.479289) (xy 134.925 60.45)
+				(xy 124.398262 75.256841) (xy 124.256841 75.398262) (xy 124.472836 75.864805) (xy 124.752522 75.752522)
+				(xy 124.864805 75.472836)
 			)
 		)
 	)
@@ -14209,6 +13859,53 @@
 		)
 	)
 	(zone
+		(net "PA5")
+		(layer "F.Cu")
+		(hatch none 0.1)
+		(priority 30034)
+		(attr
+			(teardrop
+				(type padvia)
+			)
+		)
+		(connect_pads yes
+			(clearance 0)
+		)
+		(min_thickness 0.0254)
+		(fill
+			(island_removal_mode 1)
+		)
+		(polygon
+			(pts
+				(xy 143.15 56.052567) (xy 142.95 56.052567) (xy 142.772836 56.535195) (xy 143.05 56.653567) (xy 143.327164 56.535195)
+			)
+		)
+	)
+	(zone
+		(net "GND")
+		(layer "F.Cu")
+		(hatch none 0.1)
+		(priority 30050)
+		(attr
+			(teardrop
+				(type padvia)
+			)
+		)
+		(connect_pads yes
+			(clearance 0)
+		)
+		(min_thickness 0.0254)
+		(fill
+			(island_removal_mode 1)
+		)
+		(polygon
+			(pts
+				(xy 134.68112 60.45) (xy 134.68112 60.65) (xy 134.854289 60.620711) (xy 134.877567 60.839158) (xy 135.177522 60.802522)
+				(xy 135.214158 60.502567) (xy 134.995711 60.479289) (xy 134.925 60.45)
+			)
+		)
+	)
+	(zone
 		(net "/LiPo 1")
 		(layer "F.Cu")
 		(hatch none 0.1)
@@ -14232,10 +13929,10 @@
 		)
 	)
 	(zone
-		(net "PA5")
-		(layer "B.Cu")
+		(net "GND")
+		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30017)
+		(priority 30025)
 		(attr
 			(teardrop
 				(type padvia)
@@ -14250,14 +13947,13 @@
 		)
 		(polygon
 			(pts
-				(xy 143.348169 57.6) (xy 143.348169 57.4) (xy 143.245711 57.429289) (xy 143.152164 57.085195) (xy 142.872478 57.197478)
-				(xy 142.760195 57.477164) (xy 143.104289 57.570711) (xy 143.175 57.6)
+				(xy 138.347433 75.85) (xy 138.347433 75.65) (xy 137.864805 75.472836) (xy 137.746433 75.75) (xy 137.864805 76.027164)
 			)
 		)
 	)
 	(zone
-		(net "SW1")
-		(layer "B.Cu")
+		(net "GND")
+		(layer "F.Cu")
 		(hatch none 0.1)
 		(priority 30007)
 		(attr
@@ -14274,16 +13970,16 @@
 		)
 		(polygon
 			(pts
-				(xy 142.748696 60.558419) (xy 142.948696 60.558419) (xy 143.12586 60.075791) (xy 142.848696 59.957419)
-				(xy 142.571532 60.075791)
+				(xy 127.35 55.431748) (xy 127.85 55.431748) (xy 127.85 55.4) (xy 127.776777 55.223223) (xy 127.438006 54.817372)
+				(xy 127.197478 54.997478) (xy 127.017372 55.238006) (xy 127.423223 55.576777) (xy 127.35 55.4)
 			)
 		)
 	)
 	(zone
-		(net "+BATT")
-		(layer "B.Cu")
+		(net "GND")
+		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30001)
+		(priority 30026)
 		(attr
 			(teardrop
 				(type padvia)
@@ -14298,15 +13994,155 @@
 		)
 		(polygon
 			(pts
-				(xy 122.897433 59.25) (xy 122.897433 58.75) (xy 122.339158 58.702567) (xy 122.296433 59) (xy 122.339158 59.297433)
+				(xy 137.152567 75.65) (xy 137.152567 75.85) (xy 137.635195 76.027164) (xy 137.753567 75.75) (xy 137.635195 75.472836)
+			)
+		)
+	)
+	(zone
+		(net "GND")
+		(layer "F.Cu")
+		(hatch none 0.1)
+		(priority 30032)
+		(attr
+			(teardrop
+				(type padvia)
+			)
+		)
+		(connect_pads yes
+			(clearance 0)
+		)
+		(min_thickness 0.0254)
+		(fill
+			(island_removal_mode 1)
+		)
+		(polygon
+			(pts
+				(xy 117.65 75.097433) (xy 117.85 75.097433) (xy 118.027164 74.614805) (xy 117.75 74.496433) (xy 117.472836 74.614805)
+			)
+		)
+	)
+	(zone
+		(net "SW1")
+		(layer "F.Cu")
+		(hatch none 0.1)
+		(priority 30047)
+		(attr
+			(teardrop
+				(type padvia)
+			)
+		)
+		(connect_pads yes
+			(clearance 0)
+		)
+		(min_thickness 0.0254)
+		(fill
+			(island_removal_mode 1)
+		)
+		(polygon
+			(pts
+				(xy 142.397542 61.15) (xy 142.397542 61.35) (xy 142.429289 61.320711) (xy 142.572836 61.714805)
+				(xy 142.852522 61.602522) (xy 142.964805 61.322836) (xy 142.570711 61.179289) (xy 142.5 61.15)
+			)
+		)
+	)
+	(zone
+		(net "GND")
+		(layer "F.Cu")
+		(hatch none 0.1)
+		(priority 30016)
+		(attr
+			(teardrop
+				(type padvia)
+			)
+		)
+		(connect_pads yes
+			(clearance 0)
+		)
+		(min_thickness 0.0254)
+		(fill
+			(island_removal_mode 1)
+		)
+		(polygon
+			(pts
+				(xy 131.85 75.152567) (xy 131.65 75.152567) (xy 131.472836 75.635195) (xy 131.75 75.753567) (xy 132.027164 75.635195)
+			)
+		)
+	)
+	(zone
+		(net "VDD")
+		(layer "F.Cu")
+		(hatch none 0.1)
+		(priority 30014)
+		(attr
+			(teardrop
+				(type padvia)
+			)
+		)
+		(connect_pads yes
+			(clearance 0)
+		)
+		(min_thickness 0.0254)
+		(fill
+			(island_removal_mode 1)
+		)
+		(polygon
+			(pts
+				(xy 132.274171 69.603968) (xy 132.474171 69.603968) (xy 132.651335 69.12134) (xy 132.374171 69.002968)
+				(xy 132.097007 69.12134)
+			)
+		)
+	)
+	(zone
+		(net "GND")
+		(layer "F.Cu")
+		(hatch none 0.1)
+		(priority 30021)
+		(attr
+			(teardrop
+				(type padvia)
+			)
+		)
+		(connect_pads yes
+			(clearance 0)
+		)
+		(min_thickness 0.0254)
+		(fill
+			(island_removal_mode 1)
+		)
+		(polygon
+			(pts
+				(xy 133.15 55.977567) (xy 132.95 55.977567) (xy 132.797836 56.460195) (xy 133.05 56.578567) (xy 133.352164 56.460195)
+			)
+		)
+	)
+	(zone
+		(net "GND")
+		(layer "F.Cu")
+		(hatch none 0.1)
+		(priority 30002)
+		(attr
+			(teardrop
+				(type padvia)
+			)
+		)
+		(connect_pads yes
+			(clearance 0)
+		)
+		(min_thickness 0.0254)
+		(fill
+			(island_removal_mode 1)
+		)
+		(polygon
+			(pts
+				(xy 126.602567 54.75) (xy 126.602567 55.25) (xy 127.160842 55.297433) (xy 127.203567 55) (xy 127.160842 54.702567)
 			)
 		)
 	)
 	(zone
 		(net "Net-(Q4A-C1)")
-		(layer "B.Cu")
+		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30019)
+		(priority 30051)
 		(attr
 			(teardrop
 				(type padvia)
@@ -14321,84 +14157,13 @@
 		)
 		(polygon
 			(pts
-				(xy 130.233524 60.2) (xy 130.233524 60) (xy 130.025 60) (xy 129.954289 60.029289) (xy 129.710842 60.077567)
-				(xy 129.747478 60.377522) (xy 130.047433 60.414158) (xy 130.095711 60.170711)
-			)
-		)
-	)
-	(zone
-		(net "Net-(Q4B-C2)")
-		(layer "B.Cu")
-		(hatch none 0.1)
-		(priority 30015)
-		(attr
-			(teardrop
-				(type padvia)
-			)
-		)
-		(connect_pads yes
-			(clearance 0)
-		)
-		(min_thickness 0.0254)
-		(fill
-			(island_removal_mode 1)
-		)
-		(polygon
-			(pts
-				(xy 129.722433 59.85) (xy 129.722433 59.65) (xy 129.239805 59.472836) (xy 129.121433 59.75) (xy 129.239805 60.027164)
-			)
-		)
-	)
-	(zone
-		(net "Net-(Q4B-C2)")
-		(layer "B.Cu")
-		(hatch none 0.1)
-		(priority 30011)
-		(attr
-			(teardrop
-				(type padvia)
-			)
-		)
-		(connect_pads yes
-			(clearance 0)
-		)
-		(min_thickness 0.0254)
-		(fill
-			(island_removal_mode 1)
-		)
-		(polygon
-			(pts
-				(xy 140.3 61.302567) (xy 140.1 61.302567) (xy 139.922836 61.785195) (xy 140.2 61.903567) (xy 140.477164 61.785195)
-			)
-		)
-	)
-	(zone
-		(net "Net-(Q4A-C1)")
-		(layer "B.Cu")
-		(hatch none 0.1)
-		(priority 30018)
-		(attr
-			(teardrop
-				(type padvia)
-			)
-		)
-		(connect_pads yes
-			(clearance 0)
-		)
-		(min_thickness 0.0254)
-		(fill
-			(island_removal_mode 1)
-		)
-		(polygon
-			(pts
-				(xy 139.300015 60.768636) (xy 139.158594 60.910057) (xy 139.300872 61.22227) (xy 139.654275 61.264317)
-				(xy 139.799724 61.09841)
+				(xy 140.05 62.943156) (xy 139.85 62.943156) (xy 139.8 63.2) (xy 139.95 63.544156) (xy 140.1 63.5)
 			)
 		)
 	)
 	(zone
 		(net "/LiPo 1")
-		(layer "B.Cu")
+		(layer "F.Cu")
 		(hatch none 0.1)
 		(priority 30003)
 		(attr
@@ -14416,6 +14181,144 @@
 		(polygon
 			(pts
 				(xy 126.202567 56.75) (xy 126.202567 57.25) (xy 126.760842 57.297433) (xy 126.803567 57) (xy 126.760842 56.702567)
+			)
+		)
+	)
+	(zone
+		(net "GND")
+		(layer "F.Cu")
+		(hatch none 0.1)
+		(priority 30008)
+		(attr
+			(teardrop
+				(type padvia)
+			)
+		)
+		(connect_pads yes
+			(clearance 0)
+		)
+		(min_thickness 0.0254)
+		(fill
+			(island_removal_mode 1)
+		)
+		(polygon
+			(pts
+				(xy 133.05 66.997433) (xy 133.45 66.997433) (xy 133.547433 66.439158) (xy 133.25 66.396433) (xy 132.952567 66.439158)
+			)
+		)
+	)
+	(zone
+		(net "VDD")
+		(layer "B.Cu")
+		(hatch none 0.1)
+		(priority 30020)
+		(attr
+			(teardrop
+				(type padvia)
+			)
+		)
+		(connect_pads yes
+			(clearance 0)
+		)
+		(min_thickness 0.0254)
+		(fill
+			(island_removal_mode 1)
+		)
+		(polygon
+			(pts
+				(xy 131.002567 67.2) (xy 131.002567 67) (xy 130.702567 67.139158) (xy 130.701 67.1) (xy 130.702567 67.139158)
+			)
+		)
+	)
+	(zone
+		(net "VDD")
+		(layer "B.Cu")
+		(hatch none 0.1)
+		(priority 30006)
+		(attr
+			(teardrop
+				(type padvia)
+			)
+		)
+		(connect_pads yes
+			(clearance 0)
+		)
+		(min_thickness 0.0254)
+		(fill
+			(island_removal_mode 1)
+		)
+		(polygon
+			(pts
+				(xy 130.402567 67) (xy 130.402567 67.2) (xy 130.885195 67.377164) (xy 131.003567 67.1) (xy 130.885195 66.822836)
+			)
+		)
+	)
+	(zone
+		(net "VDD")
+		(layer "B.Cu")
+		(hatch none 0.1)
+		(priority 30011)
+		(attr
+			(teardrop
+				(type padvia)
+			)
+		)
+		(connect_pads yes
+			(clearance 0)
+		)
+		(min_thickness 0.0254)
+		(fill
+			(island_removal_mode 1)
+		)
+		(polygon
+			(pts
+				(xy 134.652567 68.9) (xy 134.652567 69.1) (xy 135.135195 69.277164) (xy 135.253567 69) (xy 135.135195 68.722836)
+			)
+		)
+	)
+	(zone
+		(net "Net-(Q4A-C1)")
+		(layer "B.Cu")
+		(hatch none 0.1)
+		(priority 30015)
+		(attr
+			(teardrop
+				(type padvia)
+			)
+		)
+		(connect_pads yes
+			(clearance 0)
+		)
+		(min_thickness 0.0254)
+		(fill
+			(island_removal_mode 1)
+		)
+		(polygon
+			(pts
+				(xy 139.9 62.902567) (xy 139.7 62.902567) (xy 139.522836 63.385195) (xy 139.8 63.503567) (xy 140.077164 63.385195)
+			)
+		)
+	)
+	(zone
+		(net "PB4")
+		(layer "B.Cu")
+		(hatch none 0.1)
+		(priority 30009)
+		(attr
+			(teardrop
+				(type padvia)
+			)
+		)
+		(connect_pads yes
+			(clearance 0)
+		)
+		(min_thickness 0.0254)
+		(fill
+			(island_removal_mode 1)
+		)
+		(polygon
+			(pts
+				(xy 135.902567 56.575) (xy 135.902567 56.775) (xy 136.385195 56.952164) (xy 136.503567 56.675) (xy 136.385195 56.397836)
 			)
 		)
 	)
@@ -14439,145 +14342,6 @@
 		(polygon
 			(pts
 				(xy 122.272433 57.25) (xy 122.272433 56.75) (xy 121.714158 56.702567) (xy 121.671433 57) (xy 121.714158 57.297433)
-			)
-		)
-	)
-	(zone
-		(net "VDD")
-		(layer "B.Cu")
-		(hatch none 0.1)
-		(priority 30010)
-		(attr
-			(teardrop
-				(type padvia)
-			)
-		)
-		(connect_pads yes
-			(clearance 0)
-		)
-		(min_thickness 0.0254)
-		(fill
-			(island_removal_mode 1)
-		)
-		(polygon
-			(pts
-				(xy 134.652567 68.9) (xy 134.652567 69.1) (xy 135.135195 69.277164) (xy 135.253567 69) (xy 135.135195 68.722836)
-			)
-		)
-	)
-	(zone
-		(net "VDD")
-		(layer "B.Cu")
-		(hatch none 0.1)
-		(priority 30008)
-		(attr
-			(teardrop
-				(type padvia)
-			)
-		)
-		(connect_pads yes
-			(clearance 0)
-		)
-		(min_thickness 0.0254)
-		(fill
-			(island_removal_mode 1)
-		)
-		(polygon
-			(pts
-				(xy 127.797433 67.2) (xy 127.797433 67) (xy 127.314805 66.822836) (xy 127.196433 67.1) (xy 127.314805 67.377164)
-			)
-		)
-	)
-	(zone
-		(net "+BATT")
-		(layer "B.Cu")
-		(hatch none 0.1)
-		(priority 30002)
-		(attr
-			(teardrop
-				(type padvia)
-			)
-		)
-		(connect_pads yes
-			(clearance 0)
-		)
-		(min_thickness 0.0254)
-		(fill
-			(island_removal_mode 1)
-		)
-		(polygon
-			(pts
-				(xy 122.05 59.597433) (xy 122.55 59.597433) (xy 122.597433 59.039158) (xy 122.3 58.996433) (xy 122.002567 59.039158)
-			)
-		)
-	)
-	(zone
-		(net "PB4")
-		(layer "B.Cu")
-		(hatch none 0.1)
-		(priority 30014)
-		(attr
-			(teardrop
-				(type padvia)
-			)
-		)
-		(connect_pads yes
-			(clearance 0)
-		)
-		(min_thickness 0.0254)
-		(fill
-			(island_removal_mode 1)
-		)
-		(polygon
-			(pts
-				(xy 135.977567 56.575) (xy 135.977567 56.775) (xy 136.460195 56.952164) (xy 136.578567 56.675) (xy 136.460195 56.397836)
-			)
-		)
-	)
-	(zone
-		(net "VDD")
-		(layer "B.Cu")
-		(hatch none 0.1)
-		(priority 30013)
-		(attr
-			(teardrop
-				(type padvia)
-			)
-		)
-		(connect_pads yes
-			(clearance 0)
-		)
-		(min_thickness 0.0254)
-		(fill
-			(island_removal_mode 1)
-		)
-		(polygon
-			(pts
-				(xy 128.602567 67) (xy 128.602567 67.2) (xy 129.085195 67.377164) (xy 129.203567 67.1) (xy 129.085195 66.822836)
-			)
-		)
-	)
-	(zone
-		(net "+BATT")
-		(layer "B.Cu")
-		(hatch none 0.1)
-		(priority 30004)
-		(attr
-			(teardrop
-				(type padvia)
-			)
-		)
-		(connect_pads yes
-			(clearance 0)
-		)
-		(min_thickness 0.0254)
-		(fill
-			(island_removal_mode 1)
-		)
-		(polygon
-			(pts
-				(xy 143.000775 58.645672) (xy 143.354328 58.999225) (xy 143.782628 58.638006) (xy 143.602522 58.397478)
-				(xy 143.361994 58.217372)
 			)
 		)
 	)
@@ -14623,58 +14387,35 @@
 		)
 		(polygon
 			(pts
-				(xy 130.402567 67) (xy 130.402567 67.2) (xy 130.885195 67.377164) (xy 131.003567 67.1) (xy 130.885195 66.822836)
-			)
-		)
-	)
-	(zone
-		(net "VDD")
-		(layer "B.Cu")
-		(hatch none 0.1)
-		(priority 30009)
-		(attr
-			(teardrop
-				(type padvia)
-			)
-		)
-		(connect_pads yes
-			(clearance 0)
-		)
-		(min_thickness 0.0254)
-		(fill
-			(island_removal_mode 1)
-		)
-		(polygon
-			(pts
-				(xy 132.971604 69.1) (xy 132.971604 68.9) (xy 132.488976 68.729371) (xy 132.370604 69) (xy 132.488976 69.283699)
-			)
-		)
-	)
-	(zone
-		(net "VDD")
-		(layer "B.Cu")
-		(hatch none 0.1)
-		(priority 30006)
-		(attr
-			(teardrop
-				(type padvia)
-			)
-		)
-		(connect_pads yes
-			(clearance 0)
-		)
-		(min_thickness 0.0254)
-		(fill
-			(island_removal_mode 1)
-		)
-		(polygon
-			(pts
 				(xy 131.597433 67.2) (xy 131.597433 67) (xy 131.114805 66.822836) (xy 130.996433 67.1) (xy 131.114805 67.377164)
 			)
 		)
 	)
 	(zone
-		(net "VDD")
+		(net "+BATT")
+		(layer "B.Cu")
+		(hatch none 0.1)
+		(priority 30003)
+		(attr
+			(teardrop
+				(type padvia)
+			)
+		)
+		(connect_pads yes
+			(clearance 0)
+		)
+		(min_thickness 0.0254)
+		(fill
+			(island_removal_mode 1)
+		)
+		(polygon
+			(pts
+				(xy 122.897433 59.25) (xy 122.897433 58.75) (xy 122.339158 58.702567) (xy 122.296433 59) (xy 122.339158 59.297433)
+			)
+		)
+	)
+	(zone
+		(net "Net-(Q4B-C2)")
 		(layer "B.Cu")
 		(hatch none 0.1)
 		(priority 30016)
@@ -14692,8 +14433,149 @@
 		)
 		(polygon
 			(pts
+				(xy 140.75 62.902567) (xy 140.55 62.902567) (xy 140.372836 63.385195) (xy 140.65 63.503567) (xy 140.927164 63.385195)
+			)
+		)
+	)
+	(zone
+		(net "VDD")
+		(layer "B.Cu")
+		(hatch none 0.1)
+		(priority 30017)
+		(attr
+			(teardrop
+				(type padvia)
+			)
+		)
+		(connect_pads yes
+			(clearance 0)
+		)
+		(min_thickness 0.0254)
+		(fill
+			(island_removal_mode 1)
+		)
+		(polygon
+			(pts
 				(xy 132.1 68.564089) (xy 131.9 68.564089) (xy 131.9 68.632364) (xy 131.929289 68.703075) (xy 132.097007 69.12134)
 				(xy 132.376693 69.009057) (xy 132.488976 68.729371) (xy 132.070711 68.561653) (xy 132.1 68.632364)
+			)
+		)
+	)
+	(zone
+		(net "SW1")
+		(layer "B.Cu")
+		(hatch none 0.1)
+		(priority 30008)
+		(attr
+			(teardrop
+				(type padvia)
+			)
+		)
+		(connect_pads yes
+			(clearance 0)
+		)
+		(min_thickness 0.0254)
+		(fill
+			(island_removal_mode 1)
+		)
+		(polygon
+			(pts
+				(xy 142.748696 62.197433) (xy 142.948696 62.197433) (xy 143.127164 61.714805) (xy 142.848696 61.596433)
+				(xy 142.572836 61.714805)
+			)
+		)
+	)
+	(zone
+		(net "+BATT")
+		(layer "B.Cu")
+		(hatch none 0.1)
+		(priority 30004)
+		(attr
+			(teardrop
+				(type padvia)
+			)
+		)
+		(connect_pads yes
+			(clearance 0)
+		)
+		(min_thickness 0.0254)
+		(fill
+			(island_removal_mode 1)
+		)
+		(polygon
+			(pts
+				(xy 143.404328 59.850775) (xy 143.050775 60.204328) (xy 143.411994 60.632628) (xy 143.652522 60.452522)
+				(xy 143.832628 60.211994)
+			)
+		)
+	)
+	(zone
+		(net "Net-(Q4B-C2)")
+		(layer "B.Cu")
+		(hatch none 0.1)
+		(priority 30014)
+		(attr
+			(teardrop
+				(type padvia)
+			)
+		)
+		(connect_pads yes
+			(clearance 0)
+		)
+		(min_thickness 0.0254)
+		(fill
+			(island_removal_mode 1)
+		)
+		(polygon
+			(pts
+				(xy 129.722433 59.85) (xy 129.722433 59.65) (xy 129.239805 59.472836) (xy 129.121433 59.75) (xy 129.239805 60.027164)
+			)
+		)
+	)
+	(zone
+		(net "VDD")
+		(layer "B.Cu")
+		(hatch none 0.1)
+		(priority 30013)
+		(attr
+			(teardrop
+				(type padvia)
+			)
+		)
+		(connect_pads yes
+			(clearance 0)
+		)
+		(min_thickness 0.0254)
+		(fill
+			(island_removal_mode 1)
+		)
+		(polygon
+			(pts
+				(xy 128.602567 67) (xy 128.602567 67.2) (xy 129.085195 67.377164) (xy 129.203567 67.1) (xy 129.085195 66.822836)
+			)
+		)
+	)
+	(zone
+		(net "Net-(Q4A-C1)")
+		(layer "B.Cu")
+		(hatch none 0.1)
+		(priority 30019)
+		(attr
+			(teardrop
+				(type padvia)
+			)
+		)
+		(connect_pads yes
+			(clearance 0)
+		)
+		(min_thickness 0.0254)
+		(fill
+			(island_removal_mode 1)
+		)
+		(polygon
+			(pts
+				(xy 130.233524 60.2) (xy 130.233524 60) (xy 130.025 60) (xy 129.954289 60.029289) (xy 129.710842 60.077567)
+				(xy 129.747478 60.377522) (xy 130.047433 60.414158) (xy 130.095711 60.170711)
 			)
 		)
 	)
@@ -14721,6 +14603,76 @@
 		)
 	)
 	(zone
+		(net "VDD")
+		(layer "B.Cu")
+		(hatch none 0.1)
+		(priority 30007)
+		(attr
+			(teardrop
+				(type padvia)
+			)
+		)
+		(connect_pads yes
+			(clearance 0)
+		)
+		(min_thickness 0.0254)
+		(fill
+			(island_removal_mode 1)
+		)
+		(polygon
+			(pts
+				(xy 127.797433 67.2) (xy 127.797433 67) (xy 127.314805 66.822836) (xy 127.196433 67.1) (xy 127.314805 67.377164)
+			)
+		)
+	)
+	(zone
+		(net "PA5")
+		(layer "B.Cu")
+		(hatch none 0.1)
+		(priority 30018)
+		(attr
+			(teardrop
+				(type padvia)
+			)
+		)
+		(connect_pads yes
+			(clearance 0)
+		)
+		(min_thickness 0.0254)
+		(fill
+			(island_removal_mode 1)
+		)
+		(polygon
+			(pts
+				(xy 143.44576 57.087181) (xy 143.587181 56.94576) (xy 143.262132 56.437868) (xy 143.0915 56.5915)
+				(xy 143.117941 56.942205)
+			)
+		)
+	)
+	(zone
+		(net "VDD")
+		(layer "B.Cu")
+		(hatch none 0.1)
+		(priority 30010)
+		(attr
+			(teardrop
+				(type padvia)
+			)
+		)
+		(connect_pads yes
+			(clearance 0)
+		)
+		(min_thickness 0.0254)
+		(fill
+			(island_removal_mode 1)
+		)
+		(polygon
+			(pts
+				(xy 132.971604 69.1) (xy 132.971604 68.9) (xy 132.488976 68.729371) (xy 132.370604 69) (xy 132.488976 69.283699)
+			)
+		)
+	)
+	(zone
 		(net "GND")
 		(layer "B.Cu")
 		(uuid "f73088d6-cf7d-4872-b3e7-d57be8600f83")
@@ -14741,10 +14693,10 @@
 		)
 	)
 	(zone
-		(net "VDD")
+		(net "+BATT")
 		(layer "B.Cu")
 		(hatch none 0.1)
-		(priority 30020)
+		(priority 30001)
 		(attr
 			(teardrop
 				(type padvia)
@@ -14759,7 +14711,30 @@
 		)
 		(polygon
 			(pts
-				(xy 131.002567 67.2) (xy 131.002567 67) (xy 130.702567 67.139158) (xy 130.701 67.1) (xy 130.702567 67.139158)
+				(xy 122.05 59.597433) (xy 122.55 59.597433) (xy 122.597433 59.039158) (xy 122.3 58.996433) (xy 122.002567 59.039158)
+			)
+		)
+	)
+	(zone
+		(net "/LiPo 1")
+		(layer "B.Cu")
+		(hatch none 0.1)
+		(priority 30002)
+		(attr
+			(teardrop
+				(type padvia)
+			)
+		)
+		(connect_pads yes
+			(clearance 0)
+		)
+		(min_thickness 0.0254)
+		(fill
+			(island_removal_mode 1)
+		)
+		(polygon
+			(pts
+				(xy 126.202567 56.75) (xy 126.202567 57.25) (xy 126.760842 57.297433) (xy 126.803567 57) (xy 126.760842 56.702567)
 			)
 		)
 	)
