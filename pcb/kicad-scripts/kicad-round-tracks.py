@@ -550,6 +550,58 @@ def _kicad_cli_supports_api_server():
         return False
 
 
+def _wait_for_api_board(kipy, proc, sock_path, timeout=15.0):
+    """Wait until `kicad-cli api-server` binds sock_path and finishes loading the PCB."""
+    from kipy.errors import ApiError, ConnectionError as KipyConnectionError
+    from kipy.proto.common import ApiStatusCode
+    from kipy.proto.common.types import DocumentType
+
+    def _check_alive():
+        if proc.poll() is not None:
+            stdout, stderr = proc.communicate()
+            raise RuntimeError(
+                f"kicad-cli api-server exited early (code {proc.returncode}):\n"
+                f"{stdout}{stderr}"
+            )
+
+    deadline = time.monotonic() + timeout
+    while not os.path.exists(sock_path):
+        _check_alive()
+        if time.monotonic() > deadline:
+            raise TimeoutError(
+                f"Timed out waiting for kicad-cli api-server socket {sock_path}"
+            )
+        time.sleep(0.05)
+
+    # The socket file can appear before KiCad finishes initializing and loading
+    # the pre-loaded PCB; poll until the API is ready to reply.
+    socket_uri = f"ipc://{sock_path}"
+    kc = kipy.KiCad(socket_path=socket_uri, timeout_ms=10000)
+    last_err = None
+    while time.monotonic() <= deadline:
+        _check_alive()
+        try:
+            if kc.get_open_documents(DocumentType.DOCTYPE_PCB):
+                return kc, kc.get_board()
+            last_err = "board not yet open"
+        except KipyConnectionError as err:
+            last_err = err
+            kc = kipy.KiCad(socket_path=socket_uri, timeout_ms=10000)
+        except ApiError as err:
+            if err.code not in (
+                ApiStatusCode.AS_NOT_READY,
+                ApiStatusCode.AS_BUSY,
+                ApiStatusCode.AS_TIMEOUT,
+            ):
+                raise
+            last_err = err
+        time.sleep(0.05)
+
+    raise TimeoutError(
+        f"Timed out waiting for kicad-cli api-server to become ready: {last_err}"
+    )
+
+
 @contextmanager
 def _open_kicad_api_board(kipy, pcb_path):
     """Run headless `kicad-cli api-server` for pcb_path and yield (kicad, board)."""
@@ -562,22 +614,7 @@ def _open_kicad_api_board(kipy, pcb_path):
         text=True,
     )
     try:
-        deadline = time.monotonic() + 15.0
-        while not os.path.exists(sock_path):
-            if proc.poll() is not None:
-                stdout, stderr = proc.communicate()
-                raise RuntimeError(
-                    f"kicad-cli api-server exited early (code {proc.returncode}):\n"
-                    f"{stdout}{stderr}"
-                )
-            if time.monotonic() > deadline:
-                raise TimeoutError(
-                    f"Timed out waiting for kicad-cli api-server socket {sock_path}"
-                )
-            time.sleep(0.05)
-
-        kc = kipy.KiCad(socket_path=f"ipc://{sock_path}")
-        yield kc, kc.get_board()
+        yield _wait_for_api_board(kipy, proc, sock_path)
     finally:
         if proc.poll() is None:
             proc.terminate()
