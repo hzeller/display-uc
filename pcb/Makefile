@@ -7,7 +7,8 @@ FABZIP=$(PROJECT_NAME)-fab.zip
 all : $(FABZIP)
 
 %.zip : %.kicad_pcb
-	python ./kicad-scripts/kicad-fab.py $*
+	./kicad-scripts/kicad-fab.sh $*
+	rm -f $@
 	zip -r $@ $*
 
 .SECONDARY: $(PROJECT_NAME)-rounded.kicad_pcb
@@ -19,4 +20,4 @@ all : $(FABZIP)
 	sed "s/%%gitversion%%/`git log --date=short --pretty=format:'%h@%cd' -n 1 $*.kicad_pcb`/" < $^ > $@
 
 clean:
-	rm -rf $(FABZIP) $(FABZIP:.zip=)/ *-rounded.kicad_* *-rounded-backups
+	rm -rf $(FABZIP) $(FABZIP:.zip=)/ *-rounded.kicad_* *-rounded-backups *-fab.kicad_*
