@@ -8,8 +8,13 @@ all : $(FABZIP)
 	python ./kicad-scripts/kicad-fab.py $*
 	zip -r $@ $*
 
-%-rounded.kicad_pcb: %.kicad_pcb
-	@echo -e "Manually: run \n\t(1) rounded tracks plugin\n\t(2) DRC\n\t(3) save\nTODO: run as script in make." && exit 1
+ROUNDED=$(FABZIP:-fab.zip=-rounded.kicad_pcb)
+.SECONDARY: $(ROUNDED)
+
+%-rounded.kicad_pcb: %.kicad_pcb %.kicad_pro
+	python ./kicad-scripts/kicad-round-tracks.py $< $@
+
+$(ROUNDED): $(wildcard $(FABZIP:-fab.zip=.round-tracks-config))
 
 %-fab.kicad_pcb : %-rounded.kicad_pcb
 	sed "s/%%gitversion%%/`git log --date=short --pretty=format:'%h@%cd' -n 1 $*.kicad_pcb`/" < $^ > $@
