@@ -1,11 +1,15 @@
 #!/usr/bin/env python3
 """Headless track rounding and DRC verification for KiCad PCBs.
 
-Starts a headless `kicad-cli api-server` for the input `.kicad_pcb`, adapts the
-KiCad IPC API (`kipy`) so the installed mitxela `kicad-round-tracks` plugin can
-run without legacy SWIG `pcbnew` bindings, refills copper zones and runs DRC via
-`kicad-cli`, and writes the resulting board only if DRC reports zero errors
-(warnings are permitted).
+Loads a `.kicad_pcb` file, runs the installed mitxela `kicad-round-tracks`
+plugin using the project's `.round-tracks-config` (if present), refills copper
+zones and runs DRC via `kicad-cli`, and writes the resulting board only if DRC
+reports zero errors (warnings are permitted).
+
+Supports both:
+  - KiCad <= 10: via the legacy SWIG `pcbnew` Python module.
+  - KiCad 10.99 / 11+: via headless `kicad-cli api-server` + `kipy`
+    (`kicad-python`) using an in-process `pcbnew` compatibility shim.
 """
 
 import argparse
@@ -22,16 +26,11 @@ import tempfile
 import time
 import types
 
-import kipy
-from kipy import board_types
-from kipy.geometry import Vector2
-from kipy.proto.board import board_types_pb2
-
 
 PLUGIN_DIR_NAME = "com_github_mitxela_kicad-round-tracks"
 
 # ---------------------------------------------------------------------------
-# pcbnew-over-kipy compatibility shim
+# pcbnew-over-kipy compatibility shim (used on KiCad 10.99 / 11+)
 #
 # Why this exists:
 #   Starting with KiCad 10.99 / 11, upstream removed the legacy SWIG `pcbnew`
@@ -42,7 +41,10 @@ PLUGIN_DIR_NAME = "com_github_mitxela_kicad-round-tracks"
 #   small subset of `pcbnew` that `round_tracks_action.py` and
 #   `round_tracks_utils.py` actually touch, backed by a live `kipy` session.
 #
-# How it works:
+#   On KiCad <= 10 (where `kicad-cli api-server` does not exist), this shim is
+#   bypassed and the script uses the real SWIG `pcbnew` module directly.
+#
+# How the shim works:
 #   1. `_open_kicad_api_board()` starts a headless `kicad-cli api-server` on a
 #      temporary Unix socket for the input board and connects a `kipy.KiCad`
 #      client to it.
@@ -66,20 +68,20 @@ PLUGIN_DIR_NAME = "com_github_mitxela_kicad-round-tracks"
 #      KiCad in three batched IPC calls and writes the result via `save_as()`.
 # ---------------------------------------------------------------------------
 
-_BL_F_CU = board_types_pb2.BoardLayer.BL_F_Cu
-_BL_B_CU = board_types_pb2.BoardLayer.BL_B_Cu
 
-
-def _kipy_to_swig_layer(layer):
-    if _BL_F_CU <= layer <= _BL_B_CU:
-        return layer - _BL_F_CU
-    return layer
-
-
-def _swig_to_kipy_layer(layer):
-    if 0 <= layer <= 31:
-        return layer + _BL_F_CU
-    return layer
+def _import_kipy():
+    """Lazily import kipy modules (only needed for the KiCad 11+ IPC backend)."""
+    try:
+        import kipy
+        from kipy import board_types
+        from kipy.geometry import Vector2
+        from kipy.proto.board import board_types_pb2
+    except ImportError as exc:
+        raise RuntimeError(
+            "KiCad IPC API backend requires the 'kicad-python' ('kipy') Python "
+            f"package, which could not be imported: {exc}"
+        ) from exc
+    return kipy, board_types, Vector2, board_types_pb2
 
 
 class _Vector2I:
@@ -132,15 +134,21 @@ class _NetShim:
 
 
 class _TrackShim:
-    def __init__(self, board=None, kipy_track=None, netcode=0):
+    def __init__(self, board=None, kipy_track=None, netcode=0, bl_f_cu=3, bl_b_cu=34):
         self._kipy_item = kipy_track
+        self._bl_f_cu = bl_f_cu
+        self._bl_b_cu = bl_b_cu
         self._modified = False
         self._selected = False
         if kipy_track is not None:
             self._start = _Vector2I(kipy_track.start.x, kipy_track.start.y)
             self._end = _Vector2I(kipy_track.end.x, kipy_track.end.y)
             self._width = int(kipy_track.width)
-            self._layer = _kipy_to_swig_layer(kipy_track.layer)
+            self._layer = (
+                kipy_track.layer - bl_f_cu
+                if bl_f_cu <= kipy_track.layer <= bl_b_cu
+                else kipy_track.layer
+            )
             self._netcode = netcode
         else:
             self._start = _Vector2I()
@@ -199,7 +207,7 @@ class _TrackShim:
     def SetSelected(self, selected=True):
         self._selected = bool(selected)
 
-    def to_kipy(self, kipy_net_by_code):
+    def to_kipy(self, kipy_net_by_code, board_types, Vector2):
         if self._kipy_item is not None:
             self._kipy_item.start = Vector2.from_xy(self._start.x, self._start.y)
             self._kipy_item.end = Vector2.from_xy(self._end.x, self._end.y)
@@ -208,15 +216,17 @@ class _TrackShim:
         t.start = Vector2.from_xy(self._start.x, self._start.y)
         t.end = Vector2.from_xy(self._end.x, self._end.y)
         t.width = self._width
-        t.layer = _swig_to_kipy_layer(self._layer)
+        t.layer = self._layer + self._bl_f_cu if 0 <= self._layer <= 31 else self._layer
         if self._netcode in kipy_net_by_code:
             t.net = kipy_net_by_code[self._netcode]
         return t
 
 
 class _ArcShim:
-    def __init__(self, board=None, kipy_arc=None, netcode=0):
+    def __init__(self, board=None, kipy_arc=None, netcode=0, bl_f_cu=3, bl_b_cu=34):
         self._kipy_item = kipy_arc
+        self._bl_f_cu = bl_f_cu
+        self._bl_b_cu = bl_b_cu
         self._modified = False
         self._selected = False
         if kipy_arc is not None:
@@ -224,7 +234,11 @@ class _ArcShim:
             self._mid = _Vector2I(kipy_arc.mid.x, kipy_arc.mid.y)
             self._end = _Vector2I(kipy_arc.end.x, kipy_arc.end.y)
             self._width = int(kipy_arc.width)
-            self._layer = _kipy_to_swig_layer(kipy_arc.layer)
+            self._layer = (
+                kipy_arc.layer - bl_f_cu
+                if bl_f_cu <= kipy_arc.layer <= bl_b_cu
+                else kipy_arc.layer
+            )
             self._netcode = netcode
         else:
             self._start = _Vector2I()
@@ -288,7 +302,7 @@ class _ArcShim:
     def SetSelected(self, selected=True):
         self._selected = bool(selected)
 
-    def to_kipy(self, kipy_net_by_code):
+    def to_kipy(self, kipy_net_by_code, board_types, Vector2):
         if self._kipy_item is not None:
             self._kipy_item.start = Vector2.from_xy(self._start.x, self._start.y)
             self._kipy_item.mid = Vector2.from_xy(self._mid.x, self._mid.y)
@@ -299,14 +313,16 @@ class _ArcShim:
         a.mid = Vector2.from_xy(self._mid.x, self._mid.y)
         a.end = Vector2.from_xy(self._end.x, self._end.y)
         a.width = self._width
-        a.layer = _swig_to_kipy_layer(self._layer)
+        a.layer = self._layer + self._bl_f_cu if 0 <= self._layer <= 31 else self._layer
         if self._netcode in kipy_net_by_code:
             a.net = kipy_net_by_code[self._netcode]
         return a
 
 
 class _ViaShim:
-    def __init__(self, kipy_via, netcode):
+    def __init__(self, kipy_via, netcode, board_types_pb2):
+        bl_f_cu = board_types_pb2.BoardLayer.BL_F_Cu
+        bl_b_cu = board_types_pb2.BoardLayer.BL_B_Cu
         self._kipy_item = kipy_via
         self._pos = _Vector2I(kipy_via.position.x, kipy_via.position.y)
         self._netcode = netcode
@@ -314,9 +330,9 @@ class _ViaShim:
             cu_layers = list(range(32))
         else:
             cu_layers = [
-                _kipy_to_swig_layer(l)
+                l - bl_f_cu
                 for l in kipy_via.padstack.layers
-                if _BL_F_CU <= l <= _BL_B_CU
+                if bl_f_cu <= l <= bl_b_cu
             ]
         self._layerset = _LayerSet(cu_layers)
 
@@ -343,15 +359,17 @@ class _ViaShim:
 
 
 class _PadShim:
-    def __init__(self, kipy_pad, bbox, netcode):
+    def __init__(self, kipy_pad, bbox, netcode, board_types_pb2):
+        bl_f_cu = board_types_pb2.BoardLayer.BL_F_Cu
+        bl_b_cu = board_types_pb2.BoardLayer.BL_B_Cu
         self._kipy_item = kipy_pad
         self._bbox = _Box2(bbox)
         self._netcode = netcode
         self._attrib = kipy_pad.pad_type
         cu_layers = [
-            _kipy_to_swig_layer(l)
+            l - bl_f_cu
             for l in kipy_pad.padstack.layers
-            if _BL_F_CU <= l <= _BL_B_CU
+            if bl_f_cu <= l <= bl_b_cu
         ]
         self._layerset = _LayerSet(cu_layers)
 
@@ -374,9 +392,14 @@ class _PadShim:
 class _KipyBoardShim:
     """Minimal pcbnew.BOARD-compatible adapter backed by a kipy.board.Board."""
 
-    def __init__(self, kipy_board, filename):
+    def __init__(self, kipy_board, filename, board_types, Vector2, board_types_pb2):
         self._kipy_board = kipy_board
         self._filename = filename
+        self._board_types = board_types
+        self._Vector2 = Vector2
+
+        bl_f_cu = board_types_pb2.BoardLayer.BL_F_Cu
+        bl_b_cu = board_types_pb2.BoardLayer.BL_B_Cu
 
         kipy_nets = kipy_board.get_nets()
         netclass_by_net = (
@@ -404,17 +427,23 @@ class _KipyBoardShim:
         for item in kipy_board.get_tracks():
             code = self._code_for_net(item.net)
             if isinstance(item, board_types.ArcTrack):
-                self._tracks.append(_ArcShim(kipy_arc=item, netcode=code))
+                self._tracks.append(
+                    _ArcShim(kipy_arc=item, netcode=code, bl_f_cu=bl_f_cu, bl_b_cu=bl_b_cu)
+                )
             else:
-                self._tracks.append(_TrackShim(kipy_track=item, netcode=code))
+                self._tracks.append(
+                    _TrackShim(kipy_track=item, netcode=code, bl_f_cu=bl_f_cu, bl_b_cu=bl_b_cu)
+                )
 
         for via in kipy_board.get_vias():
-            self._tracks.append(_ViaShim(via, self._code_for_net(via.net)))
+            self._tracks.append(
+                _ViaShim(via, self._code_for_net(via.net), board_types_pb2)
+            )
 
         kipy_pads = kipy_board.get_pads()
         bboxes = kipy_board.get_item_bounding_box(kipy_pads) if kipy_pads else []
         self._pads = [
-            _PadShim(pad, bbox, self._code_for_net(pad.net))
+            _PadShim(pad, bbox, self._code_for_net(pad.net), board_types_pb2)
             for pad, bbox in zip(kipy_pads, bboxes)
         ]
 
@@ -467,7 +496,7 @@ class _KipyBoardShim:
             self._kipy_board.remove_items(removed_kipy)
 
         modified_kipy = [
-            item.to_kipy(self._kipy_net_by_code)
+            item.to_kipy(self._kipy_net_by_code, self._board_types, self._Vector2)
             for item in self._tracks
             if item._kipy_item is not None and getattr(item, "_modified", False)
         ]
@@ -475,7 +504,8 @@ class _KipyBoardShim:
             self._kipy_board.update_items(modified_kipy)
 
         created_kipy = [
-            item.to_kipy(self._kipy_net_by_code) for item in self._added
+            item.to_kipy(self._kipy_net_by_code, self._board_types, self._Vector2)
+            for item in self._added
         ]
         if created_kipy:
             self._kipy_board.create_items(created_kipy)
@@ -490,13 +520,16 @@ class _KipyBoardShim:
                 item._modified = False
 
 
-def _install_pcbnew_shim():
+def _install_pcbnew_shim(board_types_pb2):
     """Install a minimal pcbnew compatibility shim in sys.modules for the plugin."""
+    bl_f_cu = board_types_pb2.BoardLayer.BL_F_Cu
+    bl_b_cu = board_types_pb2.BoardLayer.BL_B_Cu
+
     mod = types.ModuleType("pcbnew")
     mod.FromMM = lambda mm: int(round(mm * 1_000_000))
     mod.VECTOR2I = _Vector2I
-    mod.PCB_TRACK = _TrackShim
-    mod.PCB_ARC = _ArcShim
+    mod.PCB_TRACK = lambda board=None: _TrackShim(board=board, bl_f_cu=bl_f_cu, bl_b_cu=bl_b_cu)
+    mod.PCB_ARC = lambda board=None: _ArcShim(board=board, bl_f_cu=bl_f_cu, bl_b_cu=bl_b_cu)
     mod.PAD_ATTRIB_PTH = board_types_pb2.PadType.PT_PTH
     mod.PAD_ATTRIB_NPTH = board_types_pb2.PadType.PT_NPTH
     mod.ActionPlugin = type("ActionPlugin", (), {})
@@ -504,8 +537,21 @@ def _install_pcbnew_shim():
     return mod
 
 
+def _kicad_cli_supports_api_server():
+    """Return True if `kicad-cli` exposes the `api-server` subcommand (KiCad 10.99/11+)."""
+    try:
+        result = subprocess.run(
+            ["kicad-cli", "--help"],
+            capture_output=True,
+            text=True,
+        )
+        return result.returncode == 0 and "api-server" in result.stdout
+    except FileNotFoundError:
+        return False
+
+
 @contextmanager
-def _open_kicad_api_board(pcb_path):
+def _open_kicad_api_board(kipy, pcb_path):
     """Run headless `kicad-cli api-server` for pcb_path and yield (kicad, board)."""
     sock_dir = tempfile.mkdtemp(prefix="kicad-api-")
     sock_path = os.path.join(sock_dir, "s.sock")
@@ -550,7 +596,7 @@ class _NullProgress:
         pass
 
 
-def _find_plugin_dir(explicit_dir=None, major_minor=None):
+def _find_plugin_dir(explicit_dir=None, major_minor=None, user_settings_path=None):
     """Locate the installed mitxela kicad-round-tracks plugin directory."""
     candidates = []
 
@@ -572,6 +618,13 @@ def _find_plugin_dir(explicit_dir=None, major_minor=None):
         candidates.extend([
             os.path.join(xdg_data_home, "kicad", major_minor, "3rdparty", "plugins", PLUGIN_DIR_NAME),
             os.path.join(xdg_data_home, "kicad", major_minor, "scripting", "plugins", PLUGIN_DIR_NAME),
+        ])
+    if user_settings_path:
+        candidates.append(
+            os.path.join(user_settings_path, "scripting", "plugins", PLUGIN_DIR_NAME)
+        )
+    if major_minor:
+        candidates.extend([
             os.path.expanduser(f"~/Documents/KiCad/{major_minor}/3rdparty/plugins/{PLUGIN_DIR_NAME}"),
             os.path.expanduser(f"~/Documents/KiCad/{major_minor}/scripting/plugins/{PLUGIN_DIR_NAME}"),
         ])
@@ -596,8 +649,6 @@ def _find_plugin_dir(explicit_dir=None, major_minor=None):
 
 def _load_round_tracks_module(plugin_dir):
     """Import round_tracks_action headless without requiring wxPython or a display."""
-    _install_pcbnew_shim()
-
     if "wx" not in sys.modules:
         wx_stub = types.ModuleType("wx")
         wx_stub.Dialog = object
@@ -626,7 +677,7 @@ def _load_round_tracks_module(plugin_dir):
 
 
 def _round_board_tracks(board, action_mod):
-    """Run RoundTracks on an already-loaded board shim using its config file."""
+    """Run RoundTracks on an already-loaded board (SWIG or kipy shim)."""
     rt = object.__new__(action_mod.RoundTracks)
     rt.board = board
     rt.basefilename = os.path.splitext(board.GetFileName())[0]
@@ -681,6 +732,61 @@ def _round_board_tracks(board, action_mod):
                     avoid_junctions=avoid_junctions,
                     msg=f", pass {i + 1}",
                 )
+
+
+def _round_with_ipc_api(input_pcb, tmp_pcb, explicit_plugin_dir):
+    """Round tracks using KiCad 10.99/11+ `kicad-cli api-server` + `kipy`."""
+    kipy, board_types, Vector2, board_types_pb2 = _import_kipy()
+    _install_pcbnew_shim(board_types_pb2)
+
+    with _open_kicad_api_board(kipy, input_pcb) as (kc, kipy_board):
+        ver = kc.get_version()
+        major_minor = f"{ver.major}.{ver.minor}"
+        plugin_dir = _find_plugin_dir(explicit_plugin_dir, major_minor=major_minor)
+        action_mod = _load_round_tracks_module(plugin_dir)
+
+        board = _KipyBoardShim(
+            kipy_board, input_pcb, board_types, Vector2, board_types_pb2
+        )
+        arcs_before = sum(1 for t in board.GetTracks() if t.GetClass() == "PCB_ARC")
+        _round_board_tracks(board, action_mod)
+        arcs_after = sum(1 for t in board.GetTracks() if t.GetClass() == "PCB_ARC")
+        print(f"Rounded tracks: {arcs_after - arcs_before} arcs added ({arcs_after} total).")
+
+        board.Save(tmp_pcb)
+
+
+def _round_with_swig_pcbnew(input_pcb, tmp_pcb, explicit_plugin_dir):
+    """Round tracks using legacy KiCad <= 10 SWIG `pcbnew` Python bindings."""
+    try:
+        import pcbnew
+    except ImportError as exc:
+        raise RuntimeError(
+            "KiCad <= 10 backend requires the SWIG 'pcbnew' Python module "
+            "(e.g. python3Packages.kicad), which could not be imported: "
+            f"{exc}"
+        ) from exc
+
+    plugin_dir = _find_plugin_dir(
+        explicit_plugin_dir,
+        major_minor=pcbnew.GetMajorMinorVersion(),
+        user_settings_path=pcbnew.SETTINGS_MANAGER.GetUserSettingsPath(),
+    )
+    action_mod = _load_round_tracks_module(plugin_dir)
+
+    board = pcbnew.LoadBoard(input_pcb)
+    if board is None:
+        raise RuntimeError(
+            f"pcbnew ({pcbnew.GetBuildVersion()}) failed to load '{input_pcb}'. "
+            "Check that the board file format is not newer than this KiCad version."
+        )
+
+    arcs_before = sum(1 for t in board.GetTracks() if t.GetClass() == "PCB_ARC")
+    _round_board_tracks(board, action_mod)
+    arcs_after = sum(1 for t in board.GetTracks() if t.GetClass() == "PCB_ARC")
+    print(f"Rounded tracks: {arcs_after - arcs_before} arcs added ({arcs_after} total).")
+
+    board.Save(tmp_pcb)
 
 
 def _format_finding(entry):
@@ -773,19 +879,10 @@ def main():
                 shutil.copyfile(src, dst)
                 copied_companions.append(dst)
 
-        with _open_kicad_api_board(input_pcb) as (kc, kipy_board):
-            ver = kc.get_version()
-            major_minor = f"{ver.major}.{ver.minor}"
-            plugin_dir = _find_plugin_dir(args.plugin_dir, major_minor=major_minor)
-            action_mod = _load_round_tracks_module(plugin_dir)
-
-            board = _KipyBoardShim(kipy_board, input_pcb)
-            arcs_before = sum(1 for t in board.GetTracks() if t.GetClass() == "PCB_ARC")
-            _round_board_tracks(board, action_mod)
-            arcs_after = sum(1 for t in board.GetTracks() if t.GetClass() == "PCB_ARC")
-            print(f"Rounded tracks: {arcs_after - arcs_before} arcs added ({arcs_after} total).")
-
-            board.Save(tmp_pcb)
+        if _kicad_cli_supports_api_server():
+            _round_with_ipc_api(input_pcb, tmp_pcb, args.plugin_dir)
+        else:
+            _round_with_swig_pcbnew(input_pcb, tmp_pcb, args.plugin_dir)
 
         drc_report = _run_drc(tmp_pcb, tmp_report)
 

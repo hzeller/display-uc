@@ -1,5 +1,11 @@
-{ pkgs ? import <nixpkgs> {} }:
+#{ pkgs ? import <nixpkgs> {} }:
+{ pkgs ? import /home/hzeller/src/my/nixpkgs {} }:
 let
+  kicadPkg = pkgs.kicad;  # or pkgs.kicad-unstable
+  kicadPython =
+    if pkgs.lib.hasPrefix "kicad-unstable" kicadPkg.pname || pkgs.lib.versionAtLeast kicadPkg.version "11"
+    then pkgs.python3Packages.kicad-python
+    else pkgs.python3Packages.kicad;
   kicad-round-tracks = pkgs.fetchFromGitHub {
     owner = "mitxela";
     repo = "kicad-round-tracks";
@@ -13,9 +19,9 @@ pkgs.mkShell {
       git
 
       # PCB
-      kicad
+      kicadPkg
       python3
-      python3Packages.kicad
+      kicadPython
       zip
 
       # alternative viewer
