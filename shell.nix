@@ -1,5 +1,4 @@
-#{ pkgs ? import <nixpkgs> {} }:
-{ pkgs ? import /home/hzeller/src/my/nixpkgs {} }:
+{ pkgs ? import <nixpkgs> {} }:
 let
   kicadPkg = pkgs.kicad;  # or pkgs.kicad-unstable
   kicadPython =
