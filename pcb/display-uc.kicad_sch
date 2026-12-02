@@ -10438,7 +10438,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_USB:USB_C_Receptacle_HRO_TYPE-C-31-M-17"
+		(property "Footprint" "display-uc:USB_C_Receptacle"
 			(at 33.02 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -10938,7 +10938,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_DFN_QFN:VQFN-20-1EP_3x3mm_P0.4mm_EP1.7x1.7mm"
+		(property "Footprint" "display-uc:VQFN-20-1EP_3x3mm_P0.4mm_EP1.7x1.7mm"
 			(at 106.68 115.57 0)
 			(hide yes)
 			(show_name no)
