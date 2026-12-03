@@ -4094,6 +4094,376 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Transistor_FET:FDG6335N"
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "Q"
+				(at 5.08 1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "FDG6335N"
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "Package_TO_SOT_SMD:SOT-363_SC-70-6"
+				(at 5.08 -1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+					(justify left)
+				)
+			)
+			(property "Datasheet" "http://www.gneic.com/product/datasheet/FDG6335N-1122853.pdf"
+				(at 5.08 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Description" "0.7A Id, 20V Vds, Dual N-Channel MOSFET, 300mOhm Ron, SC-70-6"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "Dual N-Channel MOSFET"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "SOT?363*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "FDG6335N_0_1"
+				(polyline
+					(pts
+						(xy 0.254 1.905) (xy 0.254 -1.905)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.254 0) (xy -2.54 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 2.286) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 0.508) (xy 0.762 -0.508)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 -1.27) (xy 0.762 -2.286)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 -1.778) (xy 3.302 -1.778) (xy 3.302 1.778) (xy 0.762 1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.016 0) (xy 2.032 0.381) (xy 2.032 -0.381) (xy 1.016 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(circle
+					(center 1.651 0)
+					(radius 2.794)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 2.54) (xy 2.54 1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.54 1.778)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(circle
+					(center 2.54 -1.778)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 -2.54) (xy 2.54 0) (xy 0.762 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.794 0.508) (xy 2.921 0.381) (xy 3.683 0.381) (xy 3.81 0.254)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.302 0.381) (xy 2.921 -0.254) (xy 3.683 -0.254) (xy 3.302 0.381)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "FDG6335N_1_1"
+				(pin passive line
+					(at 2.54 -5.08 90)
+					(length 2.54)
+					(name "S"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "G"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 5.08 270)
+					(length 2.54)
+					(name "D"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "FDG6335N_2_1"
+				(pin passive line
+					(at 2.54 5.08 270)
+					(length 2.54)
+					(name "D"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 -5.08 90)
+					(length 2.54)
+					(name "S"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "G"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "power:+BATT"
 			(power global)
 			(pin_numbers
@@ -5220,6 +5590,16 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "Alternative Configurations for T1/T2\n(only populate one)"
+		(exclude_from_sim no)
+		(at 78.74 154.94 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "40a264a7-8f6b-4f2d-b262-13bb06a617fc")
+	)
 	(text "or any 3.3V LDO with\nthis SOT23-3 pinout\n(e.g. ET5H133S)"
 		(exclude_from_sim no)
 		(at 220.98 62.23 0)
@@ -5241,6 +5621,16 @@
 		)
 		(uuid "715d17a6-c2ed-4cc2-9972-d6f77278f039")
 	)
+	(text "Transistor I/O\nSee below"
+		(exclude_from_sim no)
+		(at 69.85 127 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "802e5643-7e1d-41d0-b5f5-58c307e6238c")
+	)
 	(text "USB Battery Charge"
 		(exclude_from_sim no)
 		(at 39.37 20.32 0)
@@ -5250,6 +5640,17 @@
 			)
 		)
 		(uuid "881fa1eb-4eb8-4884-a054-5e6ac9a64b46")
+	)
+	(text "as OUTPUT: Dual Open Drain"
+		(exclude_from_sim no)
+		(at 80.01 160.02 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "9f8e59ef-6e0e-4cce-99bb-e19558c5108e")
 	)
 	(text "Switches: EVQ-P7L01P\nSide switch, SMD, with embossed taping"
 		(exclude_from_sim no)
@@ -5262,6 +5663,17 @@
 		)
 		(uuid "a01f3283-d808-4070-8b6b-4e3e2a896f12")
 	)
+	(text "as INPUT: Dual Transistor"
+		(exclude_from_sim no)
+		(at 76.2 160.02 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "c21743c4-b88f-4d5a-bef6-6ea04b9d50ee")
+	)
 	(text "Display needs a regulated VDD of not more than 3.3V\n(VBAT would be up to 4.2V)"
 		(exclude_from_sim no)
 		(at 200.66 42.545 0)
@@ -5271,6 +5683,17 @@
 			)
 		)
 		(uuid "cb02fb15-9b03-41e6-8649-f64f12356cf5")
+	)
+	(text ""
+		(exclude_from_sim no)
+		(at 67.31 161.29 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "cf5a9e5f-328f-424a-8fae-ca7dfa04c6f2")
 	)
 	(junction
 		(at 50.8 111.76)
@@ -5854,7 +6277,7 @@
 	)
 	(wire
 		(pts
-			(xy 52.07 128.27) (xy 66.04 128.27)
+			(xy 52.07 128.27) (xy 54.61 128.27)
 		)
 		(stroke
 			(width 0)
@@ -5864,7 +6287,7 @@
 	)
 	(wire
 		(pts
-			(xy 63.5 130.81) (xy 63.5 134.62)
+			(xy 66.04 130.81) (xy 66.04 134.62)
 		)
 		(stroke
 			(width 0)
@@ -5981,6 +6404,16 @@
 			(type default)
 		)
 		(uuid "3d8491d5-70f8-48a1-9425-70e6e0baedf7")
+	)
+	(wire
+		(pts
+			(xy 86.36 125.73) (xy 91.44 125.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3ec545eb-37b1-41eb-8d13-496c207928e6")
 	)
 	(wire
 		(pts
@@ -6144,7 +6577,7 @@
 	)
 	(wire
 		(pts
-			(xy 76.2 120.65) (xy 86.36 120.65)
+			(xy 62.23 163.83) (xy 68.58 163.83)
 		)
 		(stroke
 			(width 0)
@@ -6194,16 +6627,6 @@
 	)
 	(wire
 		(pts
-			(xy 86.36 120.65) (xy 86.36 125.73)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5c5e86cb-56e3-4557-a9f8-e9f6da826904")
-	)
-	(wire
-		(pts
 			(xy 182.88 60.96) (xy 196.85 60.96)
 		)
 		(stroke
@@ -6211,6 +6634,16 @@
 			(type default)
 		)
 		(uuid "5ca1897e-dffb-4493-9b72-e31143ac91e5")
+	)
+	(wire
+		(pts
+			(xy 88.9 179.07) (xy 93.98 179.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5d82cec9-8746-4244-ad6a-3dabbbff8011")
 	)
 	(wire
 		(pts
@@ -6311,16 +6744,6 @@
 			(type default)
 		)
 		(uuid "6b75aee8-1e4a-4094-857e-b30e69c35119")
-	)
-	(wire
-		(pts
-			(xy 86.36 125.73) (xy 91.44 125.73)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6ba5695b-90b3-4bb3-95bc-8349078a0d91")
 	)
 	(wire
 		(pts
@@ -6531,6 +6954,16 @@
 			(type default)
 		)
 		(uuid "906bf52c-dc41-440a-b710-5ed574f4fd76")
+	)
+	(wire
+		(pts
+			(xy 88.9 163.83) (xy 93.98 163.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "96b38f05-13e5-43b9-9d62-08d1ce5f976d")
 	)
 	(wire
 		(pts
@@ -6764,7 +7197,7 @@
 	)
 	(wire
 		(pts
-			(xy 76.2 135.89) (xy 86.36 135.89)
+			(xy 62.23 179.07) (xy 68.58 179.07)
 		)
 		(stroke
 			(width 0)
@@ -6784,17 +7217,7 @@
 	)
 	(wire
 		(pts
-			(xy 86.36 135.89) (xy 86.36 128.27)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b07a9a91-7be8-4b2d-942b-e801e4622f1a")
-	)
-	(wire
-		(pts
-			(xy 52.07 125.73) (xy 66.04 125.73)
+			(xy 52.07 125.73) (xy 54.61 125.73)
 		)
 		(stroke
 			(width 0)
@@ -6954,7 +7377,7 @@
 	)
 	(wire
 		(pts
-			(xy 52.07 130.81) (xy 63.5 130.81)
+			(xy 52.07 130.81) (xy 66.04 130.81)
 		)
 		(stroke
 			(width 0)
@@ -7124,16 +7547,6 @@
 	)
 	(wire
 		(pts
-			(xy 66.04 128.27) (xy 66.04 140.97)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e556f4e9-cd85-44b5-b036-37a63e00cde8")
-	)
-	(wire
-		(pts
 			(xy 124.46 93.98) (xy 124.46 97.79)
 		)
 		(stroke
@@ -7151,6 +7564,16 @@
 			(type default)
 		)
 		(uuid "e58314c0-2fd8-4fa0-8f0a-b01d2c3f0a34")
+	)
+	(polyline
+		(pts
+			(xy 78.74 158.75) (xy 78.74 196.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e5914d27-f949-4aa8-8bda-64783c67c967")
 	)
 	(wire
 		(pts
@@ -7520,6 +7943,30 @@
 			)
 		)
 	)
+	(global_label "T2uC"
+		(shape output)
+		(at 68.58 179.07 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "1a896424-4c2d-4c9e-85c8-90458b83d596")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 76.1613 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
 	(global_label "PA5"
 		(shape output)
 		(at 123.19 110.49 0)
@@ -7592,6 +8039,54 @@
 			)
 		)
 	)
+	(global_label "T1uC"
+		(shape bidirectional)
+		(at 86.36 125.73 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "4cbefde8-5a97-43d0-a291-d0cf5ea2042b")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 77.6674 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "T1uC"
+		(shape input)
+		(at 101.6 168.91 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "4fd744d9-63a7-4d79-a603-840dbd6adca2")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 109.1813 168.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
 	(global_label "PA6"
 		(shape input)
 		(at 54.61 140.97 0)
@@ -7616,6 +8111,30 @@
 			)
 		)
 	)
+	(global_label "T1"
+		(shape output)
+		(at 88.9 163.83 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "590c6152-67a1-4d19-ac26-c9c829960062")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 83.7377 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
 	(global_label "SW2"
 		(shape output)
 		(at 67.31 101.6 0)
@@ -7637,6 +8156,78 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+			)
+		)
+	)
+	(global_label "T2uC"
+		(shape bidirectional)
+		(at 86.36 128.27 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "65384c5d-271c-42e5-b8b9-4012b8f754f2")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 77.6674 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "T1uC"
+		(shape output)
+		(at 68.58 163.83 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "68b3716b-4656-41c9-94ee-a9bfac62deb3")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 76.1613 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "T1"
+		(shape input)
+		(at 52.07 168.91 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "699da37d-310a-4304-934e-72bd1d60b346")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 46.9077 168.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 	)
@@ -7688,6 +8279,30 @@
 			)
 		)
 	)
+	(global_label "T1"
+		(shape bidirectional)
+		(at 54.61 125.73 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "9138d382-42ba-4d8f-8305-c57e5b424c9d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 60.8836 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
 	(global_label "PB4"
 		(shape output)
 		(at 123.19 130.81 0)
@@ -7701,6 +8316,54 @@
 		(uuid "a2c4515b-cb3a-4006-a355-05b954fc3092")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 129.9247 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "T2"
+		(shape bidirectional)
+		(at 54.61 128.27 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "ba18ba7f-f060-4470-a601-868a57c69288")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 60.8836 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "T2uC"
+		(shape input)
+		(at 101.6 184.15 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "cd338864-2667-4633-98d3-5d3d0f128747")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 109.1813 184.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7784,6 +8447,30 @@
 			)
 		)
 	)
+	(global_label "T2"
+		(shape input)
+		(at 52.07 184.15 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "eead1837-2e8f-4bd1-bd68-6f938a0ff1b6")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 46.9077 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
 	(global_label "PA5"
 		(shape output)
 		(at 67.31 106.68 0)
@@ -7805,6 +8492,30 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+			)
+		)
+	)
+	(global_label "T2"
+		(shape output)
+		(at 88.9 179.07 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "f9f76dbd-2a0b-47c0-8221-5743fe25384f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 83.7377 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 	)
@@ -8773,7 +9484,7 @@
 	)
 	(symbol
 		(lib_id "Transistor_BJT:UMH3N")
-		(at 74.93 125.73 0)
+		(at 60.96 168.91 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8784,7 +9495,7 @@
 		(fields_autoplaced yes)
 		(uuid "404f06ae-b3bd-497b-9659-17b2734cd646")
 		(property "Reference" "Q4"
-			(at 79.375 124.4599 0)
+			(at 65.405 167.6399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8795,7 +9506,7 @@
 			)
 		)
 		(property "Value" "UMH3N"
-			(at 79.375 126.9999 0)
+			(at 65.405 170.1799 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8806,7 +9517,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-363_SC-70-6"
-			(at 75.057 136.906 0)
+			(at 61.087 180.086 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8817,7 +9528,7 @@
 			)
 		)
 		(property "Datasheet" "http://rohmfs.rohm.com/en/products/databook/datasheet/discrete/transistor/digital/emh3t2r-e.pdf"
-			(at 78.74 125.73 0)
+			(at 64.77 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8828,7 +9539,7 @@
 			)
 		)
 		(property "Description" "0.1A Ic, 50V Vce, Dual NPN Input Resistor Transistors, SOT-363"
-			(at 74.93 125.73 0)
+			(at 60.96 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8939,6 +9650,84 @@
 			(project "display-uc"
 				(path "/c755a0ee-88f9-4c5c-8e10-ec39a2860050"
 					(reference "R4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 93.98 189.23 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "448c7316-2d35-4ad4-be1e-00651c3f6364")
+		(property "Reference" "#PWR021"
+			(at 93.98 195.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 97.79 189.23 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 93.98 189.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 93.98 189.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 93.98 189.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0d883e57-13d5-4f75-90dc-b5e83573ab48")
+		)
+		(instances
+			(project "display-uc"
+				(path "/c755a0ee-88f9-4c5c-8e10-ec39a2860050"
+					(reference "#PWR021")
 					(unit 1)
 				)
 			)
@@ -9796,7 +10585,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 63.5 134.62 0)
+		(at 66.04 134.62 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -9807,7 +10596,7 @@
 		(dnp no)
 		(uuid "6ba5e38e-391b-4876-98b0-50a009f3b922")
 		(property "Reference" "#PWR018"
-			(at 63.5 140.97 0)
+			(at 66.04 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9818,7 +10607,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 63.5 138.43 0)
+			(at 66.04 138.43 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9828,7 +10617,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 63.5 134.62 0)
+			(at 66.04 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9839,7 +10628,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 63.5 134.62 0)
+			(at 66.04 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9850,7 +10639,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 63.5 134.62 0)
+			(at 66.04 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10534,6 +11323,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 93.98 173.99 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7a711d34-44ec-4938-9c87-70afd35a3f85")
+		(property "Reference" "#PWR022"
+			(at 93.98 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 97.79 173.99 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 93.98 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 93.98 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 93.98 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3f1cd846-e34a-40ef-9472-1fe104aab8d7")
+		)
+		(instances
+			(project "display-uc"
+				(path "/c755a0ee-88f9-4c5c-8e10-ec39a2860050"
+					(reference "#PWR022")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C_Small")
 		(at 209.55 85.09 270)
 		(mirror x)
@@ -10905,6 +11772,103 @@
 			(project "display-uc"
 				(path "/c755a0ee-88f9-4c5c-8e10-ec39a2860050"
 					(reference "U5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Transistor_FET:FDG6335N")
+		(at 96.52 184.15 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8b72e093-569c-4b7d-aff2-a44c94f6b20c")
+		(property "Reference" "Q2"
+			(at 90.17 182.8799 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "2N7002DW"
+			(at 107.95 180.34 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-363_SC-70-6"
+			(at 91.44 186.055 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 91.44 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" "0.7A Id, 20V Vds, Dual N-Channel MOSFET, 300mOhm Ron, SC-70-6"
+			(at 96.52 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "637694f5-c8b9-45bd-8177-21ed4e6797ec")
+		)
+		(pin "2"
+			(uuid "160f9964-da9f-4700-bff2-b26bea38ecf0")
+		)
+		(pin "4"
+			(uuid "8273e97c-fe62-42f7-9cda-ae6244397f98")
+		)
+		(pin "6"
+			(uuid "53fb6db6-c03c-4c1e-bc8e-2da29f38c7f6")
+		)
+		(pin "5"
+			(uuid "3552ae45-f3e0-4fd7-86d5-9a9e2c77e5c7")
+		)
+		(pin "3"
+			(uuid "45dec88a-bf3a-4c0b-8d0f-86c988bbacd2")
+		)
+		(instances
+			(project "display-uc"
+				(path "/c755a0ee-88f9-4c5c-8e10-ec39a2860050"
+					(reference "Q2")
 					(unit 1)
 				)
 			)
@@ -11464,6 +12428,103 @@
 		)
 	)
 	(symbol
+		(lib_id "Transistor_FET:FDG6335N")
+		(at 96.52 168.91 0)
+		(mirror y)
+		(unit 2)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b579dd2e-3fa2-473e-b0b9-201bc506ab9a")
+		(property "Reference" "Q2"
+			(at 90.17 167.6399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "2N7002DW"
+			(at 107.95 163.83 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-363_SC-70-6"
+			(at 91.44 170.815 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 91.44 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" "0.7A Id, 20V Vds, Dual N-Channel MOSFET, 300mOhm Ron, SC-70-6"
+			(at 96.52 168.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "637694f5-c8b9-45bd-8177-21ed4e6797ec")
+		)
+		(pin "2"
+			(uuid "160f9964-da9f-4700-bff2-b26bea38ecf0")
+		)
+		(pin "4"
+			(uuid "8273e97c-fe62-42f7-9cda-ae6244397f98")
+		)
+		(pin "6"
+			(uuid "53fb6db6-c03c-4c1e-bc8e-2da29f38c7f6")
+		)
+		(pin "5"
+			(uuid "3552ae45-f3e0-4fd7-86d5-9a9e2c77e5c7")
+		)
+		(pin "3"
+			(uuid "45dec88a-bf3a-4c0b-8d0f-86c988bbacd2")
+		)
+		(instances
+			(project "display-uc"
+				(path "/c755a0ee-88f9-4c5c-8e10-ec39a2860050"
+					(reference "Q2")
+					(unit 2)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Switch:SW_Push")
 		(at 59.69 106.68 0)
 		(unit 1)
@@ -12016,7 +13077,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 76.2 146.05 0)
+		(at 62.23 189.23 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -12027,7 +13088,7 @@
 		(dnp no)
 		(uuid "c647c49c-d7d8-4923-a8f3-3a85b0fed94c")
 		(property "Reference" "#PWR017"
-			(at 76.2 152.4 0)
+			(at 62.23 195.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12038,7 +13099,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 80.01 146.05 0)
+			(at 66.04 189.23 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12048,7 +13109,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 76.2 146.05 0)
+			(at 62.23 189.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12059,7 +13120,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 76.2 146.05 0)
+			(at 62.23 189.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12070,7 +13131,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 76.2 146.05 0)
+			(at 62.23 189.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12417,7 +13478,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 76.2 130.81 0)
+		(at 62.23 173.99 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -12428,7 +13489,7 @@
 		(dnp no)
 		(uuid "ecef5e62-4cb7-4555-b8e5-26778d88dea2")
 		(property "Reference" "#PWR016"
-			(at 76.2 137.16 0)
+			(at 62.23 180.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12439,7 +13500,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 80.01 130.81 0)
+			(at 66.04 173.99 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12449,7 +13510,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 76.2 130.81 0)
+			(at 62.23 173.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12460,7 +13521,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 76.2 130.81 0)
+			(at 62.23 173.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12471,7 +13532,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 76.2 130.81 0)
+			(at 62.23 173.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12653,7 +13714,7 @@
 	)
 	(symbol
 		(lib_id "Transistor_BJT:UMH3N")
-		(at 74.93 140.97 0)
+		(at 60.96 184.15 0)
 		(unit 2)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12664,7 +13725,7 @@
 		(fields_autoplaced yes)
 		(uuid "fb320436-1afb-4d42-8ddd-47f3f1898af6")
 		(property "Reference" "Q4"
-			(at 79.375 139.6999 0)
+			(at 65.405 182.8799 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12675,7 +13736,7 @@
 			)
 		)
 		(property "Value" "UMH3N"
-			(at 79.375 142.2399 0)
+			(at 65.405 185.4199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12686,7 +13747,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-363_SC-70-6"
-			(at 75.057 152.146 0)
+			(at 61.087 195.326 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12697,7 +13758,7 @@
 			)
 		)
 		(property "Datasheet" "http://rohmfs.rohm.com/en/products/databook/datasheet/discrete/transistor/digital/emh3t2r-e.pdf"
-			(at 78.74 140.97 0)
+			(at 64.77 184.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12708,7 +13769,7 @@
 			)
 		)
 		(property "Description" "0.1A Ic, 50V Vce, Dual NPN Input Resistor Transistors, SOT-363"
-			(at 74.93 140.97 0)
+			(at 60.96 184.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
