@@ -19,9 +19,9 @@ all : $(FABZIP) schematic-out/$(PROJECT_NAME).svg
 %-fab.kicad_pcb : %-rounded.kicad_pcb
 	sed "s/%%gitversion%%/`git log --date=short --pretty=format:'%h@%cd' -n 1 $*.kicad_pcb`/" < $^ > $@
 
-schematic-out/%.svg : %.kicad_sch
-	rm -rf schemati-out
-	kicad-cli sch export svg --output schematic-out $<
+schematic-print/%.svg : %.kicad_sch
+	rm -rf schematic-print/
+	kicad-cli sch export svg --output schematic-print $<
 
 clean:
-	rm -rf $(FABZIP) $(FABZIP:.zip=)/ *-rounded.kicad_* *-rounded-backups *-fab.kicad_*
+	rm -rf $(FABZIP) $(FABZIP:.zip=)/ schematic-print/ *-rounded.kicad_* *-rounded-backups *-fab.kicad_*
