@@ -4,7 +4,7 @@ PROJECT_NAME=modocle
 
 FABZIP=$(PROJECT_NAME)-fab.zip
 
-all : $(FABZIP) schematic-out/$(PROJECT_NAME).svg
+all : $(FABZIP) schematic-print/$(PROJECT_NAME).svg
 
 %.zip : %.kicad_pcb
 	./kicad-scripts/kicad-fab.sh $*
