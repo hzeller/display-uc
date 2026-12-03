@@ -183,7 +183,7 @@
 		(property ki_fp_filters "Pin* Test*")
 		(path "/1be5f98c-67d8-4846-94fa-a6be5bdbae96")
 		(sheetname "/")
-		(sheetfile "display-uc.kicad_sch")
+		(sheetfile "modocle.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -300,7 +300,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/802ae36e-bbb7-4abe-8810-de1dfd6aa37b")
 		(sheetname "/")
-		(sheetfile "display-uc.kicad_sch")
+		(sheetfile "modocle.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -450,7 +450,7 @@
 		(property ki_fp_filters "Pin* Test*")
 		(path "/73be9226-34fc-45cd-beeb-99fe3dc72fe0")
 		(sheetname "/")
-		(sheetfile "display-uc.kicad_sch")
+		(sheetfile "modocle.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -567,7 +567,7 @@
 		(property ki_fp_filters "SOT?363*")
 		(path "/fb320436-1afb-4d42-8ddd-47f3f1898af6")
 		(sheetname "/")
-		(sheetfile "display-uc.kicad_sch")
+		(sheetfile "modocle.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -933,7 +933,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/9ee46914-0f91-4c9b-a331-263cef386b9e")
 		(sheetname "/")
-		(sheetfile "display-uc.kicad_sch")
+		(sheetfile "modocle.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -1091,7 +1091,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/fe78c34d-6c28-4d10-8770-fe548e074026")
 		(sheetname "/")
-		(sheetfile "display-uc.kicad_sch")
+		(sheetfile "modocle.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -1184,7 +1184,7 @@
 			)
 		)
 	)
-	(footprint "display-uc:USB_C_Receptacle"
+	(footprint "modocle:USB_C_Receptacle"
 		(layer "F.Cu")
 		(uuid "1ef2107c-9628-49cb-8c82-9549144ea342")
 		(at 116.5 64.75 -90)
@@ -1241,7 +1241,7 @@
 		(property ki_fp_filters "USB*C*Receptacle*")
 		(path "/7715ebe4-2a7e-4416-8a6e-01b108883fa6")
 		(sheetname "/")
-		(sheetfile "display-uc.kicad_sch")
+		(sheetfile "modocle.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -1588,7 +1588,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/84f07896-ef0d-4a8f-bb3c-5f5c4dda729c")
 		(sheetname "/")
-		(sheetfile "display-uc.kicad_sch")
+		(sheetfile "modocle.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -1681,7 +1681,7 @@
 			)
 		)
 	)
-	(footprint "display-uc:SH1106"
+	(footprint "modocle:SH1106"
 		(layer "F.Cu")
 		(uuid "2d721fe8-194d-431f-8131-4fd46d246d97")
 		(at 130 72.975)
@@ -1737,7 +1737,7 @@
 		)
 		(path "/791e5d79-4394-4359-953f-103326b4534c")
 		(sheetname "/")
-		(sheetfile "display-uc.kicad_sch")
+		(sheetfile "modocle.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -2197,7 +2197,7 @@
 		(property ki_fp_filters "SOT?23*")
 		(path "/502dfb28-1dad-4951-9ec7-950b8d31976d")
 		(sheetname "/")
-		(sheetfile "display-uc.kicad_sch")
+		(sheetfile "modocle.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -2571,7 +2571,7 @@
 		(property ki_fp_filters "Pin* Test*")
 		(path "/c2e9695d-8ff3-4a26-a941-a983f8d3e3fd")
 		(sheetname "/")
-		(sheetfile "display-uc.kicad_sch")
+		(sheetfile "modocle.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -2688,7 +2688,7 @@
 		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/6eea1890-9790-4a0e-8992-acc6f78b7579")
 		(sheetname "/")
-		(sheetfile "display-uc.kicad_sch")
+		(sheetfile "modocle.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -3142,7 +3142,7 @@
 		(property ki_fp_filters "*Fuse*")
 		(path "/dd25d18c-3817-4105-9f46-e6f69054b666")
 		(sheetname "/")
-		(sheetfile "display-uc.kicad_sch")
+		(sheetfile "modocle.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -3300,7 +3300,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/006f7895-bc99-4dcf-91a9-3b11ab5ca57a")
 		(sheetname "/")
-		(sheetfile "display-uc.kicad_sch")
+		(sheetfile "modocle.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -3458,7 +3458,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/c590e9fd-a3fb-4267-ad33-e63a7e44d4ff")
 		(sheetname "/")
-		(sheetfile "display-uc.kicad_sch")
+		(sheetfile "modocle.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -3551,7 +3551,7 @@
 			)
 		)
 	)
-	(footprint "display-uc:IO-pins"
+	(footprint "modocle:IO-pins"
 		(layer "F.Cu")
 		(uuid "46f50a16-dc3d-43c3-a712-b5e0749119e1")
 		(at 136.05 53.35)
@@ -3608,7 +3608,7 @@
 		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/2a512fed-5617-47cb-be99-c3845d8871cb")
 		(sheetname "/")
-		(sheetfile "display-uc.kicad_sch")
+		(sheetfile "modocle.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -3846,7 +3846,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/c0b72a2e-c7e0-403d-9b5b-72047a3d233e")
 		(sheetname "/")
-		(sheetfile "display-uc.kicad_sch")
+		(sheetfile "modocle.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -4004,7 +4004,7 @@
 		(property ki_fp_filters "SOT?23*")
 		(path "/22ed3f4b-c3aa-4607-b9ad-7844b073ff01")
 		(sheetname "/")
-		(sheetfile "display-uc.kicad_sch")
+		(sheetfile "modocle.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -4398,7 +4398,7 @@
 		(property ki_fp_filters "Crystal*")
 		(path "/5433f1b9-cfc0-46d2-b41a-c5ba01aa9508")
 		(sheetname "/")
-		(sheetfile "display-uc.kicad_sch")
+		(sheetfile "modocle.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -4614,7 +4614,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/8dcaf139-ca63-463a-afb2-0e12eae8c99a")
 		(sheetname "/")
-		(sheetfile "display-uc.kicad_sch")
+		(sheetfile "modocle.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -4707,7 +4707,7 @@
 			)
 		)
 	)
-	(footprint "display-uc:VQFN-20-1EP_3x3mm_P0.4mm_EP1.7x1.7mm"
+	(footprint "modocle:VQFN-20-1EP_3x3mm_P0.4mm_EP1.7x1.7mm"
 		(layer "F.Cu")
 		(uuid "5bfdc69f-b49a-4bbb-9518-67537aa8c492")
 		(at 140.35 60.85 180)
@@ -4772,7 +4772,7 @@
 		(property ki_fp_filters "VQFN*1EP*3x3mm*P0.4mm*")
 		(path "/8793d375-8f18-4bdc-9cab-3a228ec447ad")
 		(sheetname "/")
-		(sheetfile "display-uc.kicad_sch")
+		(sheetfile "modocle.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -5503,7 +5503,7 @@
 		(property ki_fp_filters "SolderJumper*Open*")
 		(path "/58825d89-8bdf-4dd4-94b2-4b6764e79bfa")
 		(sheetname "/")
-		(sheetfile "display-uc.kicad_sch")
+		(sheetfile "modocle.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -5773,7 +5773,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/277a1509-d14c-4c1d-bddb-b64c1c2a09c3")
 		(sheetname "/")
-		(sheetfile "display-uc.kicad_sch")
+		(sheetfile "modocle.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -5931,7 +5931,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/6517c954-b629-4ea0-a0d2-0ae4d72a1e24")
 		(sheetname "/")
-		(sheetfile "display-uc.kicad_sch")
+		(sheetfile "modocle.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -6089,7 +6089,7 @@
 		(property ki_fp_filters "SOT?23?3*")
 		(path "/7707bea9-e591-41fc-bb8d-9c33f4881cd2")
 		(sheetname "/")
-		(sheetfile "display-uc.kicad_sch")
+		(sheetfile "modocle.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -6406,7 +6406,7 @@
 			)
 		)
 	)
-	(footprint "display-uc:EVQP7-Switch"
+	(footprint "modocle:EVQP7-Switch"
 		(layer "F.Cu")
 		(uuid "72ec261a-519f-4c2a-857d-5acd97fee032")
 		(at 116 81 180)
@@ -6457,7 +6457,7 @@
 		)
 		(path "/0056b5c0-9105-4fb7-afff-75bf96b02f7a")
 		(sheetname "/")
-		(sheetfile "display-uc.kicad_sch")
+		(sheetfile "modocle.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -6578,7 +6578,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "display-uc:UART"
+	(footprint "modocle:UART"
 		(layer "F.Cu")
 		(uuid "783c2342-b709-4302-84df-bd4c4862da0d")
 		(at 145.371765 63.646585 -90)
@@ -6635,7 +6635,7 @@
 		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/ce7c1f90-29e5-4714-8c08-3a1dd161042f")
 		(sheetname "/")
-		(sheetfile "display-uc.kicad_sch")
+		(sheetfile "modocle.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -6765,7 +6765,7 @@
 		(property ki_fp_filters "SolderJumper*Open*")
 		(path "/451ca940-a59f-4a4c-b7fb-31872506da36")
 		(sheetname "/")
-		(sheetfile "display-uc.kicad_sch")
+		(sheetfile "modocle.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -7035,7 +7035,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/8c68df87-1138-4422-86ce-480e67e4fe61")
 		(sheetname "/")
-		(sheetfile "display-uc.kicad_sch")
+		(sheetfile "modocle.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -7128,7 +7128,7 @@
 			)
 		)
 	)
-	(footprint "display-uc:UART"
+	(footprint "modocle:UART"
 		(layer "F.Cu")
 		(uuid "8b010ffb-be53-451b-9ab5-17852b1444e0")
 		(at 145.371765 74.9 -90)
@@ -7185,7 +7185,7 @@
 		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/ccc4dc43-5ddd-45a6-a7de-ea506670efdb")
 		(sheetname "/")
-		(sheetfile "display-uc.kicad_sch")
+		(sheetfile "modocle.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -7336,7 +7336,7 @@
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/0c75ac0b-e10b-4d9d-9ce3-8a2751b39bbb")
 		(sheetname "/")
-		(sheetfile "display-uc.kicad_sch")
+		(sheetfile "modocle.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -7480,7 +7480,7 @@
 			)
 		)
 	)
-	(footprint "display-uc:EVQP7-Switch"
+	(footprint "modocle:EVQP7-Switch"
 		(layer "F.Cu")
 		(uuid "98b89691-c71d-4c90-9cbf-2be354a306f0")
 		(at 145.58 56.5 -90)
@@ -7530,7 +7530,7 @@
 		)
 		(path "/fa63ba8c-1214-480d-b6b2-77bbd9190939")
 		(sheetname "/")
-		(sheetfile "display-uc.kicad_sch")
+		(sheetfile "modocle.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -7651,7 +7651,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "display-uc:EVQP7-Switch"
+	(footprint "modocle:EVQP7-Switch"
 		(layer "F.Cu")
 		(uuid "a33e84f1-f126-41d8-a28a-50f9dc3b6883")
 		(at 144 81 180)
@@ -7702,7 +7702,7 @@
 		)
 		(path "/f5631a9c-9501-4796-9809-dc39ccf53b27")
 		(sheetname "/")
-		(sheetfile "display-uc.kicad_sch")
+		(sheetfile "modocle.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -7888,7 +7888,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/217220c1-7976-463b-8b83-9fdac8831057")
 		(sheetname "/")
-		(sheetfile "display-uc.kicad_sch")
+		(sheetfile "modocle.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -8038,7 +8038,7 @@
 		(property ki_fp_filters "Pin* Test*")
 		(path "/23cae836-8b29-40da-8b81-f7ffb372880d")
 		(sheetname "/")
-		(sheetfile "display-uc.kicad_sch")
+		(sheetfile "modocle.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -8155,7 +8155,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/448078e0-9da2-4762-bac1-f3a9247fe63f")
 		(sheetname "/")
-		(sheetfile "display-uc.kicad_sch")
+		(sheetfile "modocle.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -8313,7 +8313,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/659c5f55-6202-457b-a35c-442f5c45c871")
 		(sheetname "/")
-		(sheetfile "display-uc.kicad_sch")
+		(sheetfile "modocle.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -8406,7 +8406,7 @@
 			)
 		)
 	)
-	(footprint "display-uc:sunflower-engineering"
+	(footprint "modocle:sunflower-engineering"
 		(locked yes)
 		(layer "F.Cu")
 		(uuid "ca41efb3-f0d6-4688-9578-09cb5f0d20ca")
@@ -9494,7 +9494,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/8e25b5d3-5a29-42ad-bf66-87fbfdbbd830")
 		(sheetname "/")
-		(sheetfile "display-uc.kicad_sch")
+		(sheetfile "modocle.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -9587,7 +9587,7 @@
 			)
 		)
 	)
-	(footprint "display-uc:EVQP7-Switch"
+	(footprint "modocle:EVQP7-Switch"
 		(layer "F.Cu")
 		(uuid "defc94b7-786d-442e-9841-c307c2654989")
 		(at 145.58 69.3 -90)
@@ -9637,7 +9637,7 @@
 		)
 		(path "/ba61f212-d817-491d-bae6-b66ab7ba236f")
 		(sheetname "/")
-		(sheetfile "display-uc.kicad_sch")
+		(sheetfile "modocle.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -9823,7 +9823,7 @@
 		(property ki_fp_filters "SOT?363*")
 		(path "/b579dd2e-3fa2-473e-b0b9-201bc506ab9a")
 		(sheetname "/")
-		(sheetfile "display-uc.kicad_sch")
+		(sheetfile "modocle.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -10583,7 +10583,7 @@
 			(justify bottom)
 		)
 	)
-	(gr_text "github.com/hzeller/display-uc"
+	(gr_text "github.com/hzeller/modocle"
 		(at 130 51 180)
 		(layer "B.SilkS")
 		(uuid "8f44d71e-760f-4501-b7cc-a4ea4f305dcf")
