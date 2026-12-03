@@ -8658,7 +8658,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "006f7895-bc99-4dcf-91a9-3b11ab5ca57a")
-		(property "Reference" "R3"
+		(property "Reference" "R5"
 			(at 146.05 76.2 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8711,6 +8711,17 @@
 				)
 			)
 		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 146.05 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "1756063f-ed32-42fc-9ece-9956f5ab4253")
 		)
@@ -8720,7 +8731,7 @@
 		(instances
 			(project "display-uc"
 				(path "/c755a0ee-88f9-4c5c-8e10-ec39a2860050"
-					(reference "R3")
+					(reference "R5")
 					(unit 1)
 				)
 			)
@@ -8959,6 +8970,17 @@
 				)
 			)
 		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 73.66 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "39405663-c2c3-4c10-b34d-f4b96ecd8b7b")
 		)
@@ -8986,7 +9008,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1be5f98c-67d8-4846-94fa-a6be5bdbae96")
-		(property "Reference" "TP1"
+		(property "Reference" "TP2"
 			(at 221.488 51.562 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9047,7 +9069,7 @@
 		(instances
 			(project "display-uc"
 				(path "/c755a0ee-88f9-4c5c-8e10-ec39a2860050"
-					(reference "TP1")
+					(reference "TP2")
 					(unit 1)
 				)
 			)
@@ -9065,7 +9087,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "217220c1-7976-463b-8b83-9fdac8831057")
-		(property "Reference" "R1"
+		(property "Reference" "R2"
 			(at 160.528 110.998 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9118,6 +9140,17 @@
 				)
 			)
 		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 157.48 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "8416acb2-434d-4d72-89c7-e889e1536283")
 		)
@@ -9127,7 +9160,7 @@
 		(instances
 			(project "display-uc"
 				(path "/c755a0ee-88f9-4c5c-8e10-ec39a2860050"
-					(reference "R1")
+					(reference "R2")
 					(unit 1)
 				)
 			)
@@ -9144,7 +9177,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "22ed3f4b-c3aa-4607-b9ad-7844b073ff01")
-		(property "Reference" "U2"
+		(property "Reference" "U1"
 			(at 59.944 53.34 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9201,6 +9234,17 @@
 				)
 			)
 		)
+		(property "KiLib_Generator" "package/gullwing"
+			(at 60.96 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "3"
 			(uuid "9a387f85-4e9d-4c43-beb4-4e64b26f023b")
 		)
@@ -9219,7 +9263,7 @@
 		(instances
 			(project "display-uc"
 				(path "/c755a0ee-88f9-4c5c-8e10-ec39a2860050"
-					(reference "U2")
+					(reference "U1")
 					(unit 1)
 				)
 			)
@@ -9237,7 +9281,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "23cae836-8b29-40da-8b81-f7ffb372880d")
-		(property "Reference" "TP3"
+		(property "Reference" "TP4"
 			(at 134.112 84.328 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9298,7 +9342,7 @@
 		(instances
 			(project "display-uc"
 				(path "/c755a0ee-88f9-4c5c-8e10-ec39a2860050"
-					(reference "TP3")
+					(reference "TP4")
 					(unit 1)
 				)
 			)
@@ -9316,7 +9360,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "277a1509-d14c-4c1d-bddb-b64c1c2a09c3")
-		(property "Reference" "R2"
+		(property "Reference" "R4"
 			(at 151.13 76.2 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9369,6 +9413,17 @@
 				)
 			)
 		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 151.13 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "f4ca74b0-e0b2-493c-94bb-bc1777fce30f")
 		)
@@ -9378,7 +9433,7 @@
 		(instances
 			(project "display-uc"
 				(path "/c755a0ee-88f9-4c5c-8e10-ec39a2860050"
-					(reference "R2")
+					(reference "R4")
 					(unit 1)
 				)
 			)
@@ -9396,7 +9451,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2a512fed-5617-47cb-be99-c3845d8871cb")
-		(property "Reference" "J5"
+		(property "Reference" "J3"
 			(at 47.625 148.59 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9476,7 +9531,7 @@
 		(instances
 			(project "display-uc"
 				(path "/c755a0ee-88f9-4c5c-8e10-ec39a2860050"
-					(reference "J5")
+					(reference "J3")
 					(unit 1)
 				)
 			)
@@ -9494,7 +9549,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "404f06ae-b3bd-497b-9659-17b2734cd646")
-		(property "Reference" "Q4"
+		(property "Reference" "Q1"
 			(at 65.405 167.6399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9549,6 +9604,17 @@
 				)
 			)
 		)
+		(property "KiLib_Generator" "package/gullwing"
+			(at 60.96 168.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "5"
 			(uuid "c00b0040-cf2a-4453-a314-2a1f5e6ae282")
 		)
@@ -9570,7 +9636,7 @@
 		(instances
 			(project "display-uc"
 				(path "/c755a0ee-88f9-4c5c-8e10-ec39a2860050"
-					(reference "Q4")
+					(reference "Q1")
 					(unit 1)
 				)
 			)
@@ -9587,7 +9653,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "448078e0-9da2-4762-bac1-f3a9247fe63f")
-		(property "Reference" "R4"
+		(property "Reference" "R3"
 			(at 49.53 59.69 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9640,6 +9706,17 @@
 				)
 			)
 		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 49.53 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "9d7a35f5-ebea-4e8e-9a50-f7058d955dc3")
 		)
@@ -9649,7 +9726,7 @@
 		(instances
 			(project "display-uc"
 				(path "/c755a0ee-88f9-4c5c-8e10-ec39a2860050"
-					(reference "R4")
+					(reference "R3")
 					(unit 1)
 				)
 			)
@@ -9797,28 +9874,6 @@
 				)
 			)
 		)
-		(property private "KLC_S5.1" "This is a generic symbol, it has fp-filter, but no default footprint"
-			(at 72.39 35.56 0)
-			(hide yes)
-			(show_name yes)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property private "KLC_S3.3" "Graphical-Symbol: thickness is 6mm, fill is background"
-			(at 69.85 35.56 0)
-			(hide yes)
-			(show_name yes)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "3"
 			(uuid "b55050e7-c0fd-40de-aea0-7969084f531a")
 		)
@@ -9927,7 +9982,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "502dfb28-1dad-4951-9ec7-950b8d31976d")
-		(property "Reference" "Q1"
+		(property "Reference" "Q3"
 			(at 184.658 53.848 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9985,6 +10040,17 @@
 				)
 			)
 		)
+		(property "KiLib_Generator" "package/gullwing"
+			(at 180.34 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "3"
 			(uuid "82b00ddb-c85c-4ffc-97bf-7fff7885fe14")
 		)
@@ -9997,7 +10063,7 @@
 		(instances
 			(project "display-uc"
 				(path "/c755a0ee-88f9-4c5c-8e10-ec39a2860050"
-					(reference "Q1")
+					(reference "Q3")
 					(unit 1)
 				)
 			)
@@ -10148,28 +10214,6 @@
 				)
 			)
 		)
-		(property private "KLC_S5.1" "This is a generic symbol, it has fp-filter, but no default footprint"
-			(at 115.57 35.56 0)
-			(hide yes)
-			(show_name yes)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property private "KLC_S3.3" "Graphical-Symbol: thickness is 6mm, fill is background"
-			(at 118.11 35.56 0)
-			(hide yes)
-			(show_name yes)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "3"
 			(uuid "7bcbe357-b0f9-47bf-9d1f-1fde3ee83581")
 		)
@@ -10278,7 +10322,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6517c954-b629-4ea0-a0d2-0ae4d72a1e24")
-		(property "Reference" "R6"
+		(property "Reference" "R1"
 			(at 69.85 38.1 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10331,6 +10375,17 @@
 				)
 			)
 		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 69.85 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "7c4ada06-8187-4ca6-a1f4-4a1a61902112")
 		)
@@ -10340,7 +10395,7 @@
 		(instances
 			(project "display-uc"
 				(path "/c755a0ee-88f9-4c5c-8e10-ec39a2860050"
-					(reference "R6")
+					(reference "R1")
 					(unit 1)
 				)
 			)
@@ -10358,7 +10413,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "659c5f55-6202-457b-a35c-442f5c45c871")
-		(property "Reference" "C7"
+		(property "Reference" "C3"
 			(at 218.694 66.802 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10411,6 +10466,17 @@
 				)
 			)
 		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 215.9 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "164547d8-ba65-4718-8934-4ca6bd00a0fb")
 		)
@@ -10420,7 +10486,7 @@
 		(instances
 			(project "display-uc"
 				(path "/c755a0ee-88f9-4c5c-8e10-ec39a2860050"
-					(reference "C7")
+					(reference "C3")
 					(unit 1)
 				)
 			)
@@ -10750,7 +10816,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6eea1890-9790-4a0e-8992-acc6f78b7579")
-		(property "Reference" "J2"
+		(property "Reference" "J1"
 			(at 93.218 15.24 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10805,6 +10871,17 @@
 				)
 			)
 		)
+		(property "KiLib_Generator" "connector/SMD_single_row_plus_mounting_pad"
+			(at 95.25 19.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "84b873e0-11cc-47c4-9ff9-06ad505d4e6d")
 		)
@@ -10814,7 +10891,7 @@
 		(instances
 			(project "display-uc"
 				(path "/c755a0ee-88f9-4c5c-8e10-ec39a2860050"
-					(reference "J2")
+					(reference "J1")
 					(unit 1)
 				)
 			)
@@ -10910,7 +10987,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "73be9226-34fc-45cd-beeb-99fe3dc72fe0")
-		(property "Reference" "TP2"
+		(property "Reference" "TP1"
 			(at 181.102 65.278 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10971,7 +11048,7 @@
 		(instances
 			(project "display-uc"
 				(path "/c755a0ee-88f9-4c5c-8e10-ec39a2860050"
-					(reference "TP2")
+					(reference "TP1")
 					(unit 1)
 				)
 			)
@@ -11043,6 +11120,17 @@
 				)
 			)
 		)
+		(property "KiLib_Generator" "package/gullwing"
+			(at 204.47 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "8e288e00-e002-4987-bd85-1f5d8792d058")
 		)
@@ -11073,7 +11161,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7715ebe4-2a7e-4416-8a6e-01b108883fa6")
-		(property "Reference" "J1"
+		(property "Reference" "J2"
 			(at 29.21 27.94 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11150,7 +11238,7 @@
 		(instances
 			(project "display-uc"
 				(path "/c755a0ee-88f9-4c5c-8e10-ec39a2860050"
-					(reference "J1")
+					(reference "J2")
 					(unit 1)
 				)
 			)
@@ -11168,8 +11256,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "791e5d79-4394-4359-953f-103326b4534c")
-		(property "Reference" "U1"
-			(at 175.6567 128.27 0)
+		(property "Reference" "U2"
+			(at 184.15 116.84 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11316,7 +11404,7 @@
 		(instances
 			(project "display-uc"
 				(path "/c755a0ee-88f9-4c5c-8e10-ec39a2860050"
-					(reference "U1")
+					(reference "U2")
 					(unit 1)
 				)
 			)
@@ -11412,7 +11500,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "802ae36e-bbb7-4abe-8810-de1dfd6aa37b")
-		(property "Reference" "C2"
+		(property "Reference" "C5"
 			(at 211.836 83.82 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11465,6 +11553,17 @@
 				)
 			)
 		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 209.55 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "bf04c7b0-c272-4049-bdbe-87a10b983f87")
 		)
@@ -11474,7 +11573,7 @@
 		(instances
 			(project "display-uc"
 				(path "/c755a0ee-88f9-4c5c-8e10-ec39a2860050"
-					(reference "C2")
+					(reference "C5")
 					(unit 1)
 				)
 			)
@@ -11492,7 +11591,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "84f07896-ef0d-4a8f-bb3c-5f5c4dda729c")
-		(property "Reference" "R8"
+		(property "Reference" "R6"
 			(at 215.9 105.41 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11545,6 +11644,17 @@
 				)
 			)
 		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 215.9 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "6dd8cbf8-6761-427a-8438-6c0876fa12fe")
 		)
@@ -11554,7 +11664,7 @@
 		(instances
 			(project "display-uc"
 				(path "/c755a0ee-88f9-4c5c-8e10-ec39a2860050"
-					(reference "R8")
+					(reference "R6")
 					(unit 1)
 				)
 			)
@@ -11649,7 +11759,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8793d375-8f18-4bdc-9cab-3a228ec447ad")
-		(property "Reference" "U5"
+		(property "Reference" "U4"
 			(at 105.41 110.49 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11695,6 +11805,17 @@
 			)
 		)
 		(property "Description" "20MHz, 16kB Flash, 2kB SRAM, 256B EEPROM, VQFN-20"
+			(at 106.68 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "package/no_lead"
 			(at 106.68 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -11771,7 +11892,7 @@
 		(instances
 			(project "display-uc"
 				(path "/c755a0ee-88f9-4c5c-8e10-ec39a2860050"
-					(reference "U5")
+					(reference "U4")
 					(unit 1)
 				)
 			)
@@ -11847,6 +11968,17 @@
 				)
 			)
 		)
+		(property "KiLib_Generator" "package/gullwing"
+			(at 96.52 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "637694f5-c8b9-45bd-8177-21ed4e6797ec")
 		)
@@ -11886,7 +12018,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8c68df87-1138-4422-86ce-480e67e4fe61")
-		(property "Reference" "C3"
+		(property "Reference" "C1"
 			(at 173.99 67.056 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11939,6 +12071,17 @@
 				)
 			)
 		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 171.45 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "cb46ee9b-3c8b-4ead-908e-e629d335c2ad")
 		)
@@ -11948,7 +12091,7 @@
 		(instances
 			(project "display-uc"
 				(path "/c755a0ee-88f9-4c5c-8e10-ec39a2860050"
-					(reference "C3")
+					(reference "C1")
 					(unit 1)
 				)
 			)
@@ -12009,6 +12152,17 @@
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 147.32 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 137.16 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12088,6 +12242,17 @@
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 127 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 137.16 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12202,7 +12367,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9ee46914-0f91-4c9b-a331-263cef386b9e")
-		(property "Reference" "C1"
+		(property "Reference" "C6"
 			(at 211.836 78.74 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12255,6 +12420,17 @@
 				)
 			)
 		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 209.55 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "40f3eeb8-0047-4119-a3b6-9ccbc7c441ad")
 		)
@@ -12264,7 +12440,7 @@
 		(instances
 			(project "display-uc"
 				(path "/c755a0ee-88f9-4c5c-8e10-ec39a2860050"
-					(reference "C1")
+					(reference "C6")
 					(unit 1)
 				)
 			)
@@ -12497,23 +12673,34 @@
 				)
 			)
 		)
+		(property "KiLib_Generator" "package/gullwing"
+			(at 96.52 168.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
-			(uuid "637694f5-c8b9-45bd-8177-21ed4e6797ec")
+			(uuid "637694f5-c8b9-45bd-8177-21ed4e6797ed")
 		)
 		(pin "2"
-			(uuid "160f9964-da9f-4700-bff2-b26bea38ecf0")
+			(uuid "160f9964-da9f-4700-bff2-b26bea38ecf1")
 		)
 		(pin "4"
-			(uuid "8273e97c-fe62-42f7-9cda-ae6244397f98")
+			(uuid "8273e97c-fe62-42f7-9cda-ae6244397f99")
 		)
 		(pin "6"
-			(uuid "53fb6db6-c03c-4c1e-bc8e-2da29f38c7f6")
+			(uuid "53fb6db6-c03c-4c1e-bc8e-2da29f38c7f7")
 		)
 		(pin "5"
-			(uuid "3552ae45-f3e0-4fd7-86d5-9a9e2c77e5c7")
+			(uuid "3552ae45-f3e0-4fd7-86d5-9a9e2c77e5c8")
 		)
 		(pin "3"
-			(uuid "45dec88a-bf3a-4c0b-8d0f-86c988bbacd2")
+			(uuid "45dec88a-bf3a-4c0b-8d0f-86c988bbacd3")
 		)
 		(instances
 			(project "display-uc"
@@ -12615,7 +12802,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c0b72a2e-c7e0-403d-9b5b-72047a3d233e")
-		(property "Reference" "C4"
+		(property "Reference" "C2"
 			(at 159.766 115.57 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12668,6 +12855,17 @@
 				)
 			)
 		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 157.48 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "85cf8167-94c3-44e4-88d7-777b8d60cb20")
 		)
@@ -12677,7 +12875,7 @@
 		(instances
 			(project "display-uc"
 				(path "/c755a0ee-88f9-4c5c-8e10-ec39a2860050"
-					(reference "C4")
+					(reference "C2")
 					(unit 1)
 				)
 			)
@@ -12929,7 +13127,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c2e9695d-8ff3-4a26-a941-a983f8d3e3fd")
-		(property "Reference" "TP4"
+		(property "Reference" "TP3"
 			(at 134.112 91.948 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12990,7 +13188,7 @@
 		(instances
 			(project "display-uc"
 				(path "/c755a0ee-88f9-4c5c-8e10-ec39a2860050"
-					(reference "TP4")
+					(reference "TP3")
 					(unit 1)
 				)
 			)
@@ -13007,7 +13205,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c590e9fd-a3fb-4267-ad33-e63a7e44d4ff")
-		(property "Reference" "C5"
+		(property "Reference" "C7"
 			(at 83.566 59.182 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13060,6 +13258,17 @@
 				)
 			)
 		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 86.36 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "28010cdb-a0c2-44c3-9afe-6a0dfcf77feb")
 		)
@@ -13069,7 +13278,7 @@
 		(instances
 			(project "display-uc"
 				(path "/c755a0ee-88f9-4c5c-8e10-ec39a2860050"
-					(reference "C5")
+					(reference "C7")
 					(unit 1)
 				)
 			)
@@ -13243,7 +13452,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ccc4dc43-5ddd-45a6-a7de-ea506670efdb")
-		(property "Reference" "J6"
+		(property "Reference" "J5"
 			(at 124.46 85.725 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13307,7 +13516,7 @@
 		(instances
 			(project "display-uc"
 				(path "/c755a0ee-88f9-4c5c-8e10-ec39a2860050"
-					(reference "J6")
+					(reference "J5")
 					(unit 1)
 				)
 			)
@@ -13451,6 +13660,17 @@
 			)
 		)
 		(property "Description" "Fuse, small symbol"
+			(at 86.36 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
 			(at 86.36 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -13724,7 +13944,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "fb320436-1afb-4d42-8ddd-47f3f1898af6")
-		(property "Reference" "Q4"
+		(property "Reference" "Q1"
 			(at 65.405 182.8799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13779,6 +13999,17 @@
 				)
 			)
 		)
+		(property "KiLib_Generator" "package/gullwing"
+			(at 60.96 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "5"
 			(uuid "c00b0040-cf2a-4453-a314-2a1f5e6ae283")
 		)
@@ -13800,7 +14031,7 @@
 		(instances
 			(project "display-uc"
 				(path "/c755a0ee-88f9-4c5c-8e10-ec39a2860050"
-					(reference "Q4")
+					(reference "Q1")
 					(unit 2)
 				)
 			)
@@ -13896,7 +14127,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fe78c34d-6c28-4d10-8770-fe548e074026")
-		(property "Reference" "C6"
+		(property "Reference" "C4"
 			(at 174.244 62.23 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13949,6 +14180,17 @@
 				)
 			)
 		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 171.45 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "245f1e2f-97ee-4b5a-8c57-d6bbe8202c79")
 		)
@@ -13958,7 +14200,7 @@
 		(instances
 			(project "display-uc"
 				(path "/c755a0ee-88f9-4c5c-8e10-ec39a2860050"
-					(reference "C6")
+					(reference "C4")
 					(unit 1)
 				)
 			)
