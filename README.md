@@ -1,11 +1,13 @@
-Little display with Microcontroller
-===================================
+Modocle
+=======
 
-In many projects, I needed a microcontroller with display, but also super-low
-power in deep sleep. This is the result of typical needs, compatible with many
-projects. All the features are provided on the board, but can be selectively
-not used (and thus: not populated), to make this a universal yet economical
-building block.
+A modular, ultra-low-power ATtiny + OLED user-interface building block.
+
+In many projects, you need a microcontroller with a display and buttons, paired
+with sub-microamp deep sleep (< 0.1 µA). Modocle provides a complete,
+compact front-end with a 1.3" power-gated OLED, 4 tactile buttons, LiPo
+charging, and flexible I/O; unused features can simply be left unpopulated
+to keep costs and power draw minimal.
 
 Features
   * Uses 20 pin attiny (e.g. [attiny806], [attiny816], [attiny1606],
