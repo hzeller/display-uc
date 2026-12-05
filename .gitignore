@@ -1,5 +1,8 @@
 *~
 .direnv/
 .envrc
+.history/
 *-rounded.kicad_*
 *-backups/
+*-fab*
+schematic-print/
