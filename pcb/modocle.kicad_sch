@@ -5595,7 +5595,7 @@
 	)
 	(text "Crystal+C optional\nif RTC needed"
 		(exclude_from_sim no)
-		(at 143.51 130.81 0)
+		(at 144.018 130.81 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5614,7 +5614,7 @@
 		)
 		(uuid "40a264a7-8f6b-4f2d-b262-13bb06a617fc")
 	)
-	(text "or any 3.3V LDO with\nthis SOT23-3 pinout\n(e.g. ET5H133S)"
+	(text "Jellybean: any 3.3V LDO with\nthis SOT23-3 pinout\n(e.g. ET5H133S)"
 		(exclude_from_sim no)
 		(at 220.98 62.23 0)
 		(effects
@@ -5644,6 +5644,17 @@
 			)
 		)
 		(uuid "802e5643-7e1d-41d0-b5f5-58c307e6238c")
+	)
+	(text "Jellybean: Choose low-gate voltage version\nsuch as BSD840N or DMN2004DWK"
+		(exclude_from_sim no)
+		(at 110.998 166.624 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "8641781b-7a97-4026-905a-281daa1ae3da")
 	)
 	(text "USB Battery Charge"
 		(exclude_from_sim no)
@@ -6345,16 +6356,6 @@
 	)
 	(wire
 		(pts
-			(xy 134.62 100.33) (xy 134.62 106.68)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "33394141-9073-4bf1-af7d-0ed173791fa2")
-	)
-	(wire
-		(pts
 			(xy 205.74 102.87) (xy 203.2 102.87)
 		)
 		(stroke
@@ -6495,7 +6496,7 @@
 	)
 	(wire
 		(pts
-			(xy 121.92 100.33) (xy 134.62 100.33)
+			(xy 121.92 100.33) (xy 127 100.33)
 		)
 		(stroke
 			(width 0)
@@ -6552,16 +6553,6 @@
 			(type default)
 		)
 		(uuid "51a09418-a4a4-45c5-83ab-1addc589b6a8")
-	)
-	(wire
-		(pts
-			(xy 132.08 102.87) (xy 132.08 106.68)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5237e197-56fa-4f84-b4ac-d616bb35916e")
 	)
 	(wire
 		(pts
@@ -7335,7 +7326,7 @@
 	)
 	(wire
 		(pts
-			(xy 121.92 102.87) (xy 132.08 102.87)
+			(xy 121.92 102.87) (xy 127 102.87)
 		)
 		(stroke
 			(width 0)
@@ -7834,12 +7825,12 @@
 		(uuid "624aee20-1d1c-4e75-a159-743533238945")
 	)
 	(label "RxD"
-		(at 132.08 103.505 270)
+		(at 123.19 102.87 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "6266969f-6b0e-4678-b441-1e09b8249dac")
 	)
@@ -7864,12 +7855,12 @@
 		(uuid "d0d74114-1361-4935-894d-4d379c7c086e")
 	)
 	(label "TxD"
-		(at 134.62 103.505 270)
+		(at 123.19 100.33 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "e72bb82a-fb2b-48eb-a29d-e0e4d09e3a32")
 	)
@@ -8847,7 +8838,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 127 97.79 0)
+			(at 130.302 96.774 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13528,7 +13519,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x02_Socket")
-		(at 132.08 111.76 90)
+		(at 132.08 102.87 0)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -13539,7 +13530,7 @@
 		(dnp no)
 		(uuid "ce7c1f90-29e5-4714-8c08-3a1dd161042f")
 		(property "Reference" "J4"
-			(at 134.62 116.84 90)
+			(at 130.81 104.648 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13550,7 +13541,7 @@
 			)
 		)
 		(property "Value" "UART"
-			(at 135.89 114.3 90)
+			(at 133.858 99.06 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13561,7 +13552,7 @@
 			)
 		)
 		(property "Footprint" "modocle:UART"
-			(at 132.08 111.76 0)
+			(at 132.08 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13572,7 +13563,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 132.08 111.76 0)
+			(at 132.08 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13583,7 +13574,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x02, script generated"
-			(at 132.08 111.76 0)
+			(at 132.08 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
